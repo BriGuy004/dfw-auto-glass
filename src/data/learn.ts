@@ -31,9 +31,9 @@ export const learnArticles: LearnData[] = [
     title: "Insurance & Windshield Replacement in Texas",
     h1: "Will Insurance Raise My Premiums for a Windshield Claim in Texas?",
     description:
-      "Texas law prohibits insurers from raising premiums for glass-only claims. Chip repair has $0 deductible. Full replacement requires meeting your deductible.",
+      "Short answer: no, a single Texas glass claim won't raise your rates. Full breakdown of deductibles, the full-glass endorsement, and a step-by-step claim guide for DFW drivers.",
     excerpt: "No, your premium will not go up. Here is exactly how Texas glass claims work.",
-    placeholder: true,
+    placeholder: false,
   },
   {
     slug: "adas-calibration-explained",
