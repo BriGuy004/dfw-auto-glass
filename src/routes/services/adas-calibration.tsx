@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Phone } from "lucide-react";
 import { buildSeo } from "@/lib/seo";
 import { siteConfig } from "@/config/site";
 import { QuoteForm } from "@/components/QuoteForm";
@@ -103,9 +104,14 @@ function ServicePage() {
           <div className="mt-7 flex flex-wrap gap-3">
             <a
               href={TEL}
-              className="rounded-md bg-brand px-6 py-3 text-lg font-bold text-brand-foreground shadow hover:opacity-90"
+              className="inline-flex items-center justify-center gap-3 rounded-lg bg-primary px-6 text-primary-foreground shadow-lg hover:bg-primary/90"
+              style={{ minHeight: "64px" }}
+              aria-label={`Call ${PHONE}`}
             >
-              Call {PHONE}
+              <Phone className="h-5 w-5" />
+              <span className="text-xl font-extrabold tracking-tight">
+                Call {PHONE}
+              </span>
             </a>
             <a
               href={SMS}

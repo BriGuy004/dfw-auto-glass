@@ -30,7 +30,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 w-full border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 md:h-20">
         <Link to="/" className="flex min-w-0 flex-1 items-center gap-2">
-          <span className="truncate text-sm font-bold tracking-tight sm:text-base md:text-lg">
+          <span className="truncate text-lg font-bold tracking-tight sm:text-xl md:text-2xl">
             {siteConfig.brandName}
           </span>
         </Link>
