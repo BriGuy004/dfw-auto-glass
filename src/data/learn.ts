@@ -40,9 +40,9 @@ export const learnArticles: LearnData[] = [
     title: "ADAS Calibration Explained | Dallas Auto Glass Guide",
     h1: "ADAS Calibration: Why It Matters After Windshield Replacement",
     description:
-      "Most 2018+ vehicles require ADAS calibration after windshield replacement. Lane assist, auto braking, adaptive cruise depend on cameras mounted to the glass. Skipping calibration is unsafe.",
+      "Skipping ADAS calibration after a windshield replacement is the #1 mistake cheap shops make. What it is, how it works, and how to make sure it gets done right in DFW.",
     excerpt: "Skipping calibration on a modern windshield is the #1 mistake cheap shops make.",
-    placeholder: true,
+    placeholder: false,
   },
   {
     slug: "how-long-windshield-replacement-takes",
