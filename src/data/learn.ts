@@ -13,9 +13,9 @@ export const learnArticles: LearnData[] = [
     title: "Windshield Repair vs Replacement | Dallas Guide",
     h1: "Windshield Repair vs Replacement: When to Choose Each",
     description:
-      "Repair small chips and cracks; replace longer cracks and damage in the driver line of sight. Here is how to know which your windshield needs.",
+      "Repair or replace your windshield? Three simple rules — size, location, and spread — tell you which. Plain-English guide for Dallas drivers.",
     excerpt: "Repair or replace? Three rules tell you which.",
-    placeholder: true,
+    placeholder: false,
   },
   {
     slug: "texas-windshield-laws",
