@@ -49,9 +49,9 @@ export const learnArticles: LearnData[] = [
     title: "How Long Does Windshield Replacement Take?",
     h1: "How Long Does a Windshield Replacement Take?",
     description:
-      "Windshield replacement typically takes 60-90 minutes plus 1 hour Safe Drive-Away Time. ADAS-equipped vehicles add 30-60 minutes for calibration.",
+      "Standard windshield replacement: ~60 min install plus 1 hour safe drive time. Full timeline including ADAS recalibration and same-day options in Dallas.",
     excerpt: "Most replacements: 60-90 min install plus 1 hour cure time. Here is the full breakdown.",
-    placeholder: true,
+    placeholder: false,
   },
   {
     slug: "windshield-replacement-cost-dallas",
