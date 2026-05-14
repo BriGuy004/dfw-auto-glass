@@ -22,9 +22,9 @@ export const learnArticles: LearnData[] = [
     title: "Texas Windshield Laws | Driving with Cracked Glass",
     h1: "Texas Windshield Laws: What Drivers Need to Know",
     description:
-      "Texas Transportation Code requires windshields free of cracks that obstruct vision. Severely cracked windshields fail state inspection. Glass-only insurance claims do not raise premiums.",
+      "What Texas law actually says about cracked windshields, window tint, and the 2025 inspection changes. Plain-English guide for Dallas drivers.",
     excerpt: "Cracked windshield in Texas? Here is what the law actually says.",
-    placeholder: true,
+    placeholder: false,
   },
   {
     slug: "insurance-windshield-replacement-texas",
