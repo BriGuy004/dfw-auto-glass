@@ -91,12 +91,12 @@ export const learnArticles: LearnData[] = [
   },
   {
     slug: "cracked-windshield-how-long-drive",
-    title: "How Long Can I Drive with a Cracked Windshield in Texas?",
+    title: "How Long Can You Drive with a Cracked Windshield in Texas?",
     h1: "How Long Can You Drive with a Cracked Windshield in Texas?",
     description:
-      "Texas allows driving with minor cracks but illegal for cracks obstructing the driver view. Cracks spread fast in Texas heat. Repair early to avoid full replacement.",
+      "How long can you drive with a cracked windshield in Texas? Legally — until it blocks your view. Practically — DFW heat turns small cracks into full replacements fast.",
     excerpt: "Legally? Depends on the crack location. Practically? Cracks spread fast in Texas heat.",
-    placeholder: true,
+    placeholder: false,
   },
   {
     slug: "hail-damage-windshield-options",
