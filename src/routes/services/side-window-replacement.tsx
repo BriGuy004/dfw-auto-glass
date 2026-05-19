@@ -22,7 +22,7 @@ const TEL = `tel:${siteConfig.phone.tel}`;
 const SMS = `sms:${siteConfig.phone.tel}`;
 
 const SERVICE_DESCRIPTION =
-  "Side window and door glass replacement across DFW — Dallas, Plano, Frisco, Garland, Irving. Mobile service, glass vacuum, often same day. Call or text (214) 555-0100.";
+  "Side window and door glass replacement across DFW — Dallas, Plano, Frisco, Garland, Irving. Mobile service, glass vacuum, often same day. Call or text (972) 833-8883.";
 
 const FAQS = [
   {

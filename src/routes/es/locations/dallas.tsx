@@ -53,7 +53,7 @@ const INTRO1 =
   "Dallas se sitúa donde el Dallas North Tollway se encuentra con la I-30, la I-35E y la US-75 (Central Expressway), con la LBJ (I-635) rodeando el lado norte y Woodall Rodgers cortando por el centro. Esa combinación de autopistas interestatales de alto tráfico, camiones de carga de grava moviendo material de construcción en la US-75 y la I-35E, y el movimiento constante de mercancía en la I-30 crea una exposición constante a piedras voladoras y desechos del camino — la razón cotidiana por la que los conductores de Dallas terminan necesitando reparación de parabrisas.";
 
 const INTRO2 =
-  "La temporada de granizo corre de marzo a junio en el Norte de Texas, y una sola supercélula puede dañar parabrisas en múltiples vecindarios de Dallas en una tarde. El calor del verano de junio a septiembre empuja las temperaturas del pavimento más allá de 150°F, lo suficiente para convertir una astilla pequeña en una grieta de extremo a extremo en horas. La combinación mantiene la demanda constante tanto para reparación móvil de astillas como para reemplazo completo de parabrisas, con opciones asistidas por seguro y de pago en efectivo ambas comunes en el mercado de Dallas. Llame al (214) 555-0100 para confirmar la cobertura de su dirección.";
+  "La temporada de granizo corre de marzo a junio en el Norte de Texas, y una sola supercélula puede dañar parabrisas en múltiples vecindarios de Dallas en una tarde. El calor del verano de junio a septiembre empuja las temperaturas del pavimento más allá de 150°F, lo suficiente para convertir una astilla pequeña en una grieta de extremo a extremo en horas. La combinación mantiene la demanda constante tanto para reparación móvil de astillas como para reemplazo completo de parabrisas, con opciones asistidas por seguro y de pago en efectivo ambas comunes en el mercado de Dallas. Llame al (972) 833-8883 para confirmar la cobertura de su dirección.";
 
 const FAQS = [
   ...standardCityFaqs("Dallas").slice(0, 1),
@@ -66,7 +66,7 @@ const FAQS = [
 ];
 
 const DESCRIPTION =
-  "Servicio móvil de vidrio automotriz en Dallas, TX — Uptown, Lakewood, Oak Cliff, Norte de Dallas. Reemplazo y reparación de parabrisas en su casa u oficina. Llame o envíe un mensaje al (214) 555-0100.";
+  "Servicio móvil de vidrio automotriz en Dallas, TX — Uptown, Lakewood, Oak Cliff, Norte de Dallas. Reemplazo y reparación de parabrisas en su casa u oficina. Llame o envíe un mensaje al (972) 833-8883.";
 
 export const Route = createFileRoute("/es/locations/dallas")({
   component: LocationPage,

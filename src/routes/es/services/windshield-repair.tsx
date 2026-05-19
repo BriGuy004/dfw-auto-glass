@@ -22,7 +22,7 @@ const TEL = `tel:${siteConfig.phone.tel}`;
 const SMS = `sms:${siteConfig.phone.tel}`;
 
 const SERVICE_DESCRIPTION =
-  "Reparación de astillas y grietas de parabrisas en todo DFW — Dallas, Plano, Frisco, Garland, Irving. Servicio móvil, el seguro a menudo ayuda según la póliza. Llame o envíe un mensaje al (214) 555-0100.";
+  "Reparación de astillas y grietas de parabrisas en todo DFW — Dallas, Plano, Frisco, Garland, Irving. Servicio móvil, el seguro a menudo ayuda según la póliza. Llame o envíe un mensaje al (972) 833-8883.";
 
 const FAQS = [
   {

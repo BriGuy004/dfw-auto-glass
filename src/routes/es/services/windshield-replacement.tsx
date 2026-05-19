@@ -22,7 +22,7 @@ const TEL = `tel:${siteConfig.phone.tel}`;
 const SMS = `sms:${siteConfig.phone.tel}`;
 
 const SERVICE_DESCRIPTION =
-  "Reemplazo de parabrisas en todo DFW — Dallas, Plano, Frisco, Garland, Irving. Servicio móvil, recalibración ADAS cuando su vehículo lo requiera. Llame o envíe un mensaje al (214) 555-0100.";
+  "Reemplazo de parabrisas en todo DFW — Dallas, Plano, Frisco, Garland, Irving. Servicio móvil, recalibración ADAS cuando su vehículo lo requiera. Llame o envíe un mensaje al (972) 833-8883.";
 
 const FAQS = [
   {

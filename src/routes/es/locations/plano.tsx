@@ -34,7 +34,7 @@ const INTRO1 =
   "Plano se sitúa donde el Dallas North Tollway se encuentra con el Sam Rayburn Tollway (SH-121), con la US-75 (Central Expressway) corriendo por el lado este y el President George Bush Turnpike cortando por el sur. El tráfico corporativo pesado se mueve diariamente por Legacy West y el campus de la sede de Toyota, y las zonas de construcción que se extienden hacia el norte por el Tollway hacia Frisco producen daño regular por desechos voladores en los corredores de autopista.";
 
 const INTRO2 =
-  "La temporada de granizo corre de marzo a junio en todo el Condado de Collin, y Plano se ubica directamente dentro del cinturón de granizo del Norte de Texas — una sola tormenta puede producir cientos de parabrisas dañados en West Plano y Willow Bend en una tarde. El calor del verano de junio a septiembre empuja las temperaturas del pavimento más allá de 150°F, lo suficiente para convertir una astilla pequeña en una grieta de extremo a extremo en horas. Tanto la reparación móvil de astillas como el reemplazo completo de parabrisas tienen demanda constante en Plano, con opciones asistidas por seguro y de pago en efectivo ambas comunes. Llame al (214) 555-0100 para confirmar la cobertura de su dirección.";
+  "La temporada de granizo corre de marzo a junio en todo el Condado de Collin, y Plano se ubica directamente dentro del cinturón de granizo del Norte de Texas — una sola tormenta puede producir cientos de parabrisas dañados en West Plano y Willow Bend en una tarde. El calor del verano de junio a septiembre empuja las temperaturas del pavimento más allá de 150°F, lo suficiente para convertir una astilla pequeña en una grieta de extremo a extremo en horas. Tanto la reparación móvil de astillas como el reemplazo completo de parabrisas tienen demanda constante en Plano, con opciones asistidas por seguro y de pago en efectivo ambas comunes. Llame al (972) 833-8883 para confirmar la cobertura de su dirección.";
 
 const FAQS = [
   ...standardCityFaqs("Plano").slice(0, 1),
@@ -47,7 +47,7 @@ const FAQS = [
 ];
 
 const DESCRIPTION =
-  "Servicio móvil de vidrio automotriz en Plano, TX — Legacy West, Willow Bend, West Plano, Russwood Acres. Reemplazo y reparación de parabrisas en su casa u oficina. Llame o envíe un mensaje al (214) 555-0100.";
+  "Servicio móvil de vidrio automotriz en Plano, TX — Legacy West, Willow Bend, West Plano, Russwood Acres. Reemplazo y reparación de parabrisas en su casa u oficina. Llame o envíe un mensaje al (972) 833-8883.";
 
 export const Route = createFileRoute("/es/locations/plano")({
   component: LocationPage,

@@ -193,7 +193,7 @@ export const Route = createFileRoute("/es/")({
     buildSeo({
       title: "Reemplazo y Reparación de Parabrisas en Dallas, TX",
       description:
-        "Servicio móvil de vidrio automotriz en todo DFW: Dallas, Plano, Frisco, Garland, Irving. Reemplazo de parabrisas, reparación, recalibración ADAS. Llame o envíe un mensaje al (214) 555-0100 para una consulta telefónica gratis.",
+        "Servicio móvil de vidrio automotriz en todo DFW: Dallas, Plano, Frisco, Garland, Irving. Reemplazo de parabrisas, reparación, recalibración ADAS. Llame o envíe un mensaje al (972) 833-8883 para una consulta telefónica gratis.",
       canonical: "/es",
       schema: [buildFAQPageSchema({ faqs: FAQS })],
     }),

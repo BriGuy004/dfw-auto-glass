@@ -22,7 +22,7 @@ const TEL = `tel:${siteConfig.phone.tel}`;
 const SMS = `sms:${siteConfig.phone.tel}`;
 
 const SERVICE_DESCRIPTION =
-  "Reemplazo de ventana lateral y vidrio de puerta en todo DFW — Dallas, Plano, Frisco, Garland, Irving. Servicio móvil, aspirado de vidrio, a menudo el mismo día. Llame o envíe un mensaje al (214) 555-0100.";
+  "Reemplazo de ventana lateral y vidrio de puerta en todo DFW — Dallas, Plano, Frisco, Garland, Irving. Servicio móvil, aspirado de vidrio, a menudo el mismo día. Llame o envíe un mensaje al (972) 833-8883.";
 
 const FAQS = [
   {

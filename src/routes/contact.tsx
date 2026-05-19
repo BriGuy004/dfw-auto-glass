@@ -9,7 +9,7 @@ export const Route = createFileRoute("/contact")({
   component: ContactPage,
   head: () =>
     buildSeo({
-      title: "Contact Dallas Windshield and Auto Glass Pros",
+      title: "Contact Dallas Auto Glass Pros",
       description:
         "Contact Dallas Windshield and Auto Glass Pros for a free auto glass quote — same-day mobile windshield replacement and repair across the DFW Metroplex.",
       canonical: "/contact",

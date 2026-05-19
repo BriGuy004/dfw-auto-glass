@@ -1,10 +1,10 @@
 import { siteConfig } from "@/config/site";
 import type { Locale } from "@/lib/i18n";
 
-// Brand suffix is 36 chars; we prefer "{title} | {brand}" but fall back to
-// "{title} | {brandAbbr}" if the full version pushes title past ~65 chars.
+// Brand suffix is brandShort (22 chars); fall back to brandAbbr if the full
+// version still pushes the title past ~65 chars.
 function buildTitle(title: string): string {
-  const full = `${title} | ${siteConfig.shortName}`;
+  const full = `${title} | ${siteConfig.brandShort}`;
   if (full.length <= 65) return full;
   return `${title} | ${siteConfig.brandAbbr}`;
 }
@@ -54,7 +54,7 @@ export function buildSeo({
 
   const fullTitle = title
     ? buildTitle(title)
-    : `${siteConfig.brandName} | ${siteConfig.tagline}`;
+    : `${siteConfig.brandShort} | ${siteConfig.tagline}`;
 
   const desc = description ?? siteConfig.description;
   const canonicalUrl = `${siteConfig.domain}${canonicalPath}`;
@@ -90,7 +90,7 @@ export function buildSeo({
       // Open Graph
       { property: "og:type", content: "website" },
       { property: "og:locale", content: ogLocale },
-      { property: "og:site_name", content: siteConfig.brandName },
+      { property: "og:site_name", content: siteConfig.brandShort },
       { property: "og:title", content: fullTitle },
       { property: "og:description", content: desc },
       { property: "og:url", content: canonicalUrl },

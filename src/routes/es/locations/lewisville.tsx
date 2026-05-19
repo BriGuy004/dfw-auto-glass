@@ -34,12 +34,12 @@ const INTRO1 =
   "Lewisville se sitúa en la intersección de la I-35E (Stemmons Freeway) y el Sam Rayburn Tollway (SH-121), con la FM 1171 (Main Street) corriendo este-oeste por el núcleo más antiguo y la FM 3040 (Round Grove Road) cargando tráfico entre Old Town y Castle Hills. La combinación de tráfico pesado de camiones norte-sur en la I-35E, tráfico recreativo hacia el lago los fines de semana, y el flujo constante de pasajeros de la SH-121 entre Lewisville y Plano produce una de las exposiciones más constantes a desechos del camino en el perímetro norte del metroplex.";
 
 const INTRO2 =
-  "La temporada de granizo corre de marzo a junio en el Norte de Texas, y Lewisville se sitúa en un corredor activo de granizo que atrapa tormentas moviéndose al este desde el Condado de Denton — una sola supercélula puede dañar parabrisas en Vista Ridge y los vecindarios de Lake Lewisville en una tarde. El calor del verano de junio a septiembre empuja las temperaturas del pavimento más allá de 150°F, lo suficiente para convertir una astilla pequeña en una grieta de extremo a extremo en horas. La combinación mantiene la demanda constante tanto para reparación móvil de astillas como para reemplazo completo de parabrisas, con opciones asistidas por seguro y de pago en efectivo ambas comunes en el mercado de Lewisville. Llame al (214) 555-0100 para confirmar la cobertura de su dirección.";
+  "La temporada de granizo corre de marzo a junio en el Norte de Texas, y Lewisville se sitúa en un corredor activo de granizo que atrapa tormentas moviéndose al este desde el Condado de Denton — una sola supercélula puede dañar parabrisas en Vista Ridge y los vecindarios de Lake Lewisville en una tarde. El calor del verano de junio a septiembre empuja las temperaturas del pavimento más allá de 150°F, lo suficiente para convertir una astilla pequeña en una grieta de extremo a extremo en horas. La combinación mantiene la demanda constante tanto para reparación móvil de astillas como para reemplazo completo de parabrisas, con opciones asistidas por seguro y de pago en efectivo ambas comunes en el mercado de Lewisville. Llame al (972) 833-8883 para confirmar la cobertura de su dirección.";
 
 const FAQS = standardCityFaqs("Lewisville");
 
 const DESCRIPTION =
-  "Servicio móvil de vidrio automotriz en Lewisville, TX — Old Town Lewisville, Lakeside, Vista Ridge, Castle Hills. Reemplazo y reparación de parabrisas en su casa u oficina. Llame o envíe un mensaje al (214) 555-0100.";
+  "Servicio móvil de vidrio automotriz en Lewisville, TX — Old Town Lewisville, Lakeside, Vista Ridge, Castle Hills. Reemplazo y reparación de parabrisas en su casa u oficina. Llame o envíe un mensaje al (972) 833-8883.";
 
 export const Route = createFileRoute("/es/locations/lewisville")({
   component: LocationPage,

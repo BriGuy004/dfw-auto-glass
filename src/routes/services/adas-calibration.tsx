@@ -22,7 +22,7 @@ const TEL = `tel:${siteConfig.phone.tel}`;
 const SMS = `sms:${siteConfig.phone.tel}`;
 
 const SERVICE_DESCRIPTION =
-  "ADAS recalibration after windshield replacement across DFW — Dallas, Plano, Frisco, Garland, Irving. Lane assist, automatic braking, adaptive cruise. Call or text (214) 555-0100.";
+  "ADAS recalibration after windshield replacement across DFW — Dallas, Plano, Frisco, Garland, Irving. Lane assist, automatic braking, adaptive cruise. Call or text (972) 833-8883.";
 
 const FAQS = [
   {

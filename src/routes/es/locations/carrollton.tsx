@@ -34,12 +34,12 @@ const INTRO1 =
   "Carrollton se sitúa a lo largo de la I-35E (Stemmons Freeway), con el President George Bush Turnpike cortando este-oeste por el corazón de la ciudad y Belt Line Road cargando el tráfico de pasajeros más antiguo a través de los vecindarios más viejos. El Sam Rayburn Tollway (SH-121) corre justo al norte a lo largo de la línea de Lewisville, y el tráfico de camiones y carga moviéndose por la I-35E hacia Lewisville y Denton es uno de los productores más confiables de daño por desechos voladores en el norte del metro.";
 
 const INTRO2 =
-  "La temporada de granizo corre de marzo a junio en el Norte de Texas, y Carrollton se sitúa en un corredor activo de granizo — las tormentas moviéndose al este por la I-35E pueden dañar parabrisas en Hebron y Trinity Mills en una sola tarde. El calor del verano de junio a septiembre empuja las temperaturas del pavimento más allá de 150°F, lo suficiente para convertir una astilla pequeña en una grieta de extremo a extremo en horas. La combinación mantiene la demanda constante tanto para reparación móvil de astillas como para reemplazo completo de parabrisas, con opciones asistidas por seguro y de pago en efectivo ambas comunes en el mercado de Carrollton. Llame al (214) 555-0100 para confirmar la cobertura de su dirección.";
+  "La temporada de granizo corre de marzo a junio en el Norte de Texas, y Carrollton se sitúa en un corredor activo de granizo — las tormentas moviéndose al este por la I-35E pueden dañar parabrisas en Hebron y Trinity Mills en una sola tarde. El calor del verano de junio a septiembre empuja las temperaturas del pavimento más allá de 150°F, lo suficiente para convertir una astilla pequeña en una grieta de extremo a extremo en horas. La combinación mantiene la demanda constante tanto para reparación móvil de astillas como para reemplazo completo de parabrisas, con opciones asistidas por seguro y de pago en efectivo ambas comunes en el mercado de Carrollton. Llame al (972) 833-8883 para confirmar la cobertura de su dirección.";
 
 const FAQS = standardCityFaqs("Carrollton");
 
 const DESCRIPTION =
-  "Servicio móvil de vidrio automotriz en Carrollton, TX — Old Downtown Carrollton, Hebron, Trinity Mills, Indian Creek. Reemplazo y reparación de parabrisas en su casa u oficina. Llame o envíe un mensaje al (214) 555-0100.";
+  "Servicio móvil de vidrio automotriz en Carrollton, TX — Old Downtown Carrollton, Hebron, Trinity Mills, Indian Creek. Reemplazo y reparación de parabrisas en su casa u oficina. Llame o envíe un mensaje al (972) 833-8883.";
 
 export const Route = createFileRoute("/es/locations/carrollton")({
   component: LocationPage,

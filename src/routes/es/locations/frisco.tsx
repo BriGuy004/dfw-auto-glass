@@ -34,12 +34,12 @@ const INTRO1 =
   "Frisco se sitúa en la intersección del Dallas North Tollway y el Sam Rayburn Tollway (SH-121), con Preston Road cargando el tráfico norte-sur por el corazón de la ciudad y Main Street (FM 720) cortando este-oeste por el núcleo más antiguo. El corredor del Tollway en particular ve actividad de construcción sin parar mientras Frisco continúa expandiéndose al norte, y los camiones de carga de grava y camiones de concreto que alimentan esos proyectos producen un flujo constante de daño por desechos voladores en los corredores de autopista.";
 
 const INTRO2 =
-  "La temporada de granizo corre de marzo a junio en todo el Condado de Collin, y Frisco se ubica directamente dentro del cinturón de granizo del Norte de Texas — una sola tormenta puede producir cientos de parabrisas dañados en Phillips Creek Ranch y Stonebriar en una tarde. El calor del verano de junio a septiembre empuja las temperaturas del pavimento más allá de 150°F, lo suficiente para convertir una astilla pequeña en una grieta de extremo a extremo en horas. Tanto la reparación móvil de astillas como el reemplazo completo de parabrisas tienen demanda constante en Frisco, con opciones asistidas por seguro y de pago en efectivo ambas comunes. Llame al (214) 555-0100 para confirmar la cobertura de su dirección.";
+  "La temporada de granizo corre de marzo a junio en todo el Condado de Collin, y Frisco se ubica directamente dentro del cinturón de granizo del Norte de Texas — una sola tormenta puede producir cientos de parabrisas dañados en Phillips Creek Ranch y Stonebriar en una tarde. El calor del verano de junio a septiembre empuja las temperaturas del pavimento más allá de 150°F, lo suficiente para convertir una astilla pequeña en una grieta de extremo a extremo en horas. Tanto la reparación móvil de astillas como el reemplazo completo de parabrisas tienen demanda constante en Frisco, con opciones asistidas por seguro y de pago en efectivo ambas comunes. Llame al (972) 833-8883 para confirmar la cobertura de su dirección.";
 
 const FAQS = standardCityFaqs("Frisco");
 
 const DESCRIPTION =
-  "Servicio móvil de vidrio automotriz en Frisco, TX — Star District, Stonebriar, Phillips Creek Ranch, Frisco Square. Reemplazo y reparación de parabrisas en su casa u oficina. Llame o envíe un mensaje al (214) 555-0100.";
+  "Servicio móvil de vidrio automotriz en Frisco, TX — Star District, Stonebriar, Phillips Creek Ranch, Frisco Square. Reemplazo y reparación de parabrisas en su casa u oficina. Llame o envíe un mensaje al (972) 833-8883.";
 
 export const Route = createFileRoute("/es/locations/frisco")({
   component: LocationPage,

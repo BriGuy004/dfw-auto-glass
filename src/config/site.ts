@@ -2,6 +2,7 @@ export const siteConfig = {
   domain: 'https://www.windshieldprosdallas.com',
   brandName: 'Dallas Windshield and Auto Glass Pros',
   shortName: 'Dallas Windshield and Auto Glass Pros',
+  brandShort: 'Dallas Auto Glass Pros',
   brandAbbr: 'DWAG Pros',
   tagline: 'Same-day windshield replacement & repair across Dallas-Fort Worth',
   description: 'Cracked windshield in Dallas? Get same-day windshield replacement and repair across DFW. Mobile service, ADAS calibration, no insurance required. Free quotes.',
@@ -11,10 +12,10 @@ export const siteConfig = {
     formId: 'xvzlnjpd',
   },
 
-  // Phone (placeholder until Quo verification completes)
+  // Phone (Quo-verified business line)
   phone: {
-    display: '(214) 555-0100',
-    tel: '+12145550100',
+    display: '(972) 833-8883',
+    tel: '+19728338883',
   },
 
   // Service area

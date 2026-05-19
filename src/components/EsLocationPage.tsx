@@ -311,7 +311,7 @@ export function standardCityFaqs(cityName: string) {
   return [
     {
       question: `¿Qué tan rápido puede salir alguien en ${cityName}?`,
-      answer: `El servicio móvil el mismo día está disponible para muchas direcciones en ${cityName}, dependiendo del vehículo, la disponibilidad del vidrio y la hora que llame. Las llamadas antes de media mañana tienen la mayor flexibilidad para programación el mismo día. Llame al (214) 555-0100 y le diremos cómo se ve su trabajo específico.`,
+      answer: `El servicio móvil el mismo día está disponible para muchas direcciones en ${cityName}, dependiendo del vehículo, la disponibilidad del vidrio y la hora que llame. Las llamadas antes de media mañana tienen la mayor flexibilidad para programación el mismo día. Llame al (972) 833-8883 y le diremos cómo se ve su trabajo específico.`,
     },
     {
       question: "¿Mi seguro lo cubrirá?",
@@ -325,7 +325,7 @@ export function standardCityFaqs(cityName: string) {
     },
     {
       question: `¿Hacen servicio el mismo día en ${cityName}?`,
-      answer: `Para vehículos comunes y vidrio común, sí — el servicio móvil el mismo día es la opción por defecto en lugar de un costo adicional. Los vehículos especializados, carros más antiguos y modelos más nuevos con mucho ADAS a veces necesitan que se pidan partes, lo que puede agregar un día. Llame al (214) 555-0100 y le diremos si su vehículo es un candidato para el mismo día.`,
+      answer: `Para vehículos comunes y vidrio común, sí — el servicio móvil el mismo día es la opción por defecto en lugar de un costo adicional. Los vehículos especializados, carros más antiguos y modelos más nuevos con mucho ADAS a veces necesitan que se pidan partes, lo que puede agregar un día. Llame al (972) 833-8883 y le diremos si su vehículo es un candidato para el mismo día.`,
     },
     {
       question: `¿Los operadores de vidrio automotriz en ${cityName} están con licencia y asegurados?`,

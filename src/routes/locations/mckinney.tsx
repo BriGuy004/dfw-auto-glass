@@ -100,7 +100,7 @@ const FAQS = [
   {
     question: "How fast can someone come out in McKinney?",
     answer:
-      "Same-day mobile service is available for many McKinney addresses, depending on the vehicle, glass availability, and what time you call. Calls before mid-morning have the most flexibility for same-day scheduling. Call (214) 555-0100 and we will tell you what your specific job looks like.",
+      "Same-day mobile service is available for many McKinney addresses, depending on the vehicle, glass availability, and what time you call. Calls before mid-morning have the most flexibility for same-day scheduling. Call (972) 833-8883 and we will tell you what your specific job looks like.",
   },
   {
     question: "Do you service Historic Downtown McKinney and Stonebridge Ranch?",
@@ -120,7 +120,7 @@ const FAQS = [
   {
     question: "Do you do same-day service in McKinney?",
     answer:
-      "For common vehicles and common glass, yes — same-day mobile service is the default rather than an upcharge. Specialty vehicles, older cars, and ADAS-heavy newer models sometimes need parts ordered, which can add a day. Call (214) 555-0100 and we will tell you whether your vehicle is a same-day candidate.",
+      "For common vehicles and common glass, yes — same-day mobile service is the default rather than an upcharge. Specialty vehicles, older cars, and ADAS-heavy newer models sometimes need parts ordered, which can add a day. Call (972) 833-8883 and we will tell you whether your vehicle is a same-day candidate.",
   },
   {
     question: "Are auto glass operators in McKinney licensed and insured?",
@@ -135,7 +135,7 @@ const FAQS = [
 ];
 
 const DESCRIPTION =
-  "Mobile auto glass service in McKinney, TX — Historic Downtown McKinney, Stonebridge Ranch, Adriatica Village, Craig Ranch. Windshield replacement and repair at your home or office. Call or text (214) 555-0100.";
+  "Mobile auto glass service in McKinney, TX — Historic Downtown McKinney, Stonebridge Ranch, Adriatica Village, Craig Ranch. Windshield replacement and repair at your home or office. Call or text (972) 833-8883.";
 
 export const Route = createFileRoute("/locations/mckinney")({
   component: LocationPage,

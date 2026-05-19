@@ -22,7 +22,7 @@ const TEL = `tel:${siteConfig.phone.tel}`;
 const SMS = `sms:${siteConfig.phone.tel}`;
 
 const SERVICE_DESCRIPTION =
-  "Servicio móvil de vidrio automotriz en su casa, oficina o cochera en Dallas, Plano, Frisco, Garland, Irving. El mismo día en muchos casos. Llame o envíe un mensaje al (214) 555-0100.";
+  "Servicio móvil de vidrio automotriz en su casa, oficina o cochera en Dallas, Plano, Frisco, Garland, Irving. El mismo día en muchos casos. Llame o envíe un mensaje al (972) 833-8883.";
 
 const FAQS = [
   {

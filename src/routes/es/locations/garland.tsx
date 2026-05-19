@@ -34,12 +34,12 @@ const INTRO1 =
   "Garland se sitúa en el punto de encuentro de la I-635 (LBJ Freeway), I-30 y el President George Bush Turnpike, con la Northwest Highway (Loop 12) alimentando tráfico desde el oeste de Dallas. Esa combinación de tráfico de carga del lado norte de la LBJ, flujo de pasajeros este-oeste por la I-30 hacia Lake Ray Hubbard, y el volumen pesado de camiones en el Bush Turnpike genera exposición constante a piedras voladoras y desechos del camino — la causa cotidiana de las astillas y grietas que los conductores de Garland terminan trayéndonos.";
 
 const INTRO2 =
-  "La temporada de granizo corre de marzo a junio en el Norte de Texas, y Garland se sitúa en uno de los corredores de granizo más activos al este de Dallas — una sola supercélula entrando por la I-30 puede dañar parabrisas en Firewheel y los vecindarios de Lake Ray Hubbard en una sola tarde. El calor del verano de junio a septiembre empuja las temperaturas del pavimento más allá de 150°F, lo suficiente para convertir una astilla pequeña en una grieta de extremo a extremo en horas. La combinación mantiene la demanda constante tanto para reparación móvil de astillas como para reemplazo completo de parabrisas, con opciones asistidas por seguro y de pago en efectivo ambas comunes en el mercado de Garland. Llame al (214) 555-0100 para confirmar la cobertura de su dirección.";
+  "La temporada de granizo corre de marzo a junio en el Norte de Texas, y Garland se sitúa en uno de los corredores de granizo más activos al este de Dallas — una sola supercélula entrando por la I-30 puede dañar parabrisas en Firewheel y los vecindarios de Lake Ray Hubbard en una sola tarde. El calor del verano de junio a septiembre empuja las temperaturas del pavimento más allá de 150°F, lo suficiente para convertir una astilla pequeña en una grieta de extremo a extremo en horas. La combinación mantiene la demanda constante tanto para reparación móvil de astillas como para reemplazo completo de parabrisas, con opciones asistidas por seguro y de pago en efectivo ambas comunes en el mercado de Garland. Llame al (972) 833-8883 para confirmar la cobertura de su dirección.";
 
 const FAQS = standardCityFaqs("Garland");
 
 const DESCRIPTION =
-  "Servicio móvil de vidrio automotriz en Garland, TX — Firewheel, Downtown Garland, área de Lake Ray Hubbard, Duck Creek. Reemplazo y reparación de parabrisas en su casa u oficina. Llame o envíe un mensaje al (214) 555-0100.";
+  "Servicio móvil de vidrio automotriz en Garland, TX — Firewheel, Downtown Garland, área de Lake Ray Hubbard, Duck Creek. Reemplazo y reparación de parabrisas en su casa u oficina. Llame o envíe un mensaje al (972) 833-8883.";
 
 export const Route = createFileRoute("/es/locations/garland")({
   component: LocationPage,
