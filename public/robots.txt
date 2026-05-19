@@ -4,6 +4,3 @@ Allow: /
 # Update this URL when cloning template to a new domain
 Sitemap: https://www.windshieldprosdallas.com/sitemap.xml
 
-# Spanish legal pages are still stubs — keep them out of the index until they are real content.
-Disallow: /es/privacy
-Disallow: /es/terms
