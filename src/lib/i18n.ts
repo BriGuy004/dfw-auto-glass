@@ -47,7 +47,7 @@ export const T = {
   en: {
     // Header nav
     nav_services: "Services",
-    nav_locations: "Locations",
+    nav_locations: "Service Areas",
     nav_learn: "Learn",
     nav_about: "About",
     nav_more: "More",
@@ -66,7 +66,7 @@ export const T = {
     footer_quick_links: "Quick Links",
     footer_home: "Home",
     footer_services: "Services",
-    footer_locations: "Locations",
+    footer_locations: "Service Areas",
     footer_learn: "Learn",
     footer_contact: "Contact",
     footer_about: "About",

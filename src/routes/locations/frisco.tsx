@@ -150,7 +150,7 @@ export const Route = createFileRoute("/locations/frisco")({
         buildBreadcrumbListSchema({
           items: [
             { name: "Home", url: "/", position: 1 },
-            { name: "Locations", url: "/locations", position: 2 },
+            { name: "Service Areas", url: "/locations", position: 2 },
             { name: "Frisco", url: "/locations/frisco", position: 3 },
           ],
         }),
