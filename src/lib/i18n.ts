@@ -71,7 +71,7 @@ export const T = {
     footer_contact: "Contact",
     footer_about: "About",
     footer_disclosure:
-      "Dallas Windshield and Auto Glass Pros shares information with local, licensed, and insured auto glass vendors who will reach out and contact you the consumer with the information provided here.",
+      "Operated by Jumpstart. Dallas Windshield and Auto Glass Pros shares information with local, licensed, and insured auto glass vendors who will reach out and contact you the consumer with the information provided here.",
     footer_rights: "All rights reserved.",
     // Quote form
     form_required: "indicates required",
@@ -131,7 +131,7 @@ export const T = {
     footer_contact: "Contáctenos",
     footer_about: "Acerca de",
     footer_disclosure:
-      "Este sitio web comparte información con proveedores locales con licencia y asegurados, quienes se comunicarán con usted el consumidor con la información proporcionada aquí.",
+      "Operado por Jumpstart. Este sitio web comparte información con proveedores locales con licencia y asegurados, quienes se comunicarán con usted el consumidor con la información proporcionada aquí.",
     footer_rights: "Todos los derechos reservados.",
     // Quote form
     form_required: "indica obligatorio",
