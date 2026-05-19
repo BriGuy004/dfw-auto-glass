@@ -17,6 +17,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as ServicesIndexRouteImport } from './routes/services/index'
 import { Route as LocationsIndexRouteImport } from './routes/locations/index'
 import { Route as LearnIndexRouteImport } from './routes/learn/index'
+import { Route as EsIndexRouteImport } from './routes/es/index'
 import { Route as ServicesWindshieldReplacementRouteImport } from './routes/services/windshield-replacement'
 import { Route as ServicesWindshieldRepairRouteImport } from './routes/services/windshield-repair'
 import { Route as ServicesSunroofGlassRepairRouteImport } from './routes/services/sunroof-glass-repair'
@@ -52,6 +53,48 @@ import { Route as LearnHowLongWindshieldReplacementTakesRouteImport } from './ro
 import { Route as LearnHailDamageWindshieldOptionsRouteImport } from './routes/learn/hail-damage-windshield-options'
 import { Route as LearnCrackedWindshieldHowLongDriveRouteImport } from './routes/learn/cracked-windshield-how-long-drive'
 import { Route as LearnAdasCalibrationExplainedRouteImport } from './routes/learn/adas-calibration-explained'
+import { Route as EsTermsRouteImport } from './routes/es/terms'
+import { Route as EsPrivacyRouteImport } from './routes/es/privacy'
+import { Route as EsContactRouteImport } from './routes/es/contact'
+import { Route as EsAboutRouteImport } from './routes/es/about'
+import { Route as EsServicesIndexRouteImport } from './routes/es/services/index'
+import { Route as EsLocationsIndexRouteImport } from './routes/es/locations/index'
+import { Route as EsLearnIndexRouteImport } from './routes/es/learn/index'
+import { Route as EsServicesWindshieldReplacementRouteImport } from './routes/es/services/windshield-replacement'
+import { Route as EsServicesWindshieldRepairRouteImport } from './routes/es/services/windshield-repair'
+import { Route as EsServicesSunroofGlassRepairRouteImport } from './routes/es/services/sunroof-glass-repair'
+import { Route as EsServicesSideWindowReplacementRouteImport } from './routes/es/services/side-window-replacement'
+import { Route as EsServicesSameDayServiceRouteImport } from './routes/es/services/same-day-service'
+import { Route as EsServicesMobileAutoGlassRouteImport } from './routes/es/services/mobile-auto-glass'
+import { Route as EsServicesCommercialFleetGlassRouteImport } from './routes/es/services/commercial-fleet-glass'
+import { Route as EsServicesClassicCarGlassRouteImport } from './routes/es/services/classic-car-glass'
+import { Route as EsServicesBackWindowReplacementRouteImport } from './routes/es/services/back-window-replacement'
+import { Route as EsServicesAdasCalibrationRouteImport } from './routes/es/services/adas-calibration'
+import { Route as EsLocationsRichardsonRouteImport } from './routes/es/locations/richardson'
+import { Route as EsLocationsPlanoRouteImport } from './routes/es/locations/plano'
+import { Route as EsLocationsMesquiteRouteImport } from './routes/es/locations/mesquite'
+import { Route as EsLocationsMckinneyRouteImport } from './routes/es/locations/mckinney'
+import { Route as EsLocationsLewisvilleRouteImport } from './routes/es/locations/lewisville'
+import { Route as EsLocationsIrvingRouteImport } from './routes/es/locations/irving'
+import { Route as EsLocationsGarlandRouteImport } from './routes/es/locations/garland'
+import { Route as EsLocationsFriscoRouteImport } from './routes/es/locations/frisco'
+import { Route as EsLocationsDallasRouteImport } from './routes/es/locations/dallas'
+import { Route as EsLocationsCarrolltonRouteImport } from './routes/es/locations/carrollton'
+import { Route as EsLearnWindshieldWiperIssuesAfterReplacementRouteImport } from './routes/es/learn/windshield-wiper-issues-after-replacement'
+import { Route as EsLearnWindshieldReplacementCostDallasRouteImport } from './routes/es/learn/windshield-replacement-cost-dallas'
+import { Route as EsLearnWindshieldRepairVsReplacementRouteImport } from './routes/es/learn/windshield-repair-vs-replacement'
+import { Route as EsLearnWhySomeClaimsNotFullyCoveredRouteImport } from './routes/es/learn/why-some-claims-not-fully-covered'
+import { Route as EsLearnTexasWindshieldLawsRouteImport } from './routes/es/learn/texas-windshield-laws'
+import { Route as EsLearnSideWindowReplacementProcessRouteImport } from './routes/es/learn/side-window-replacement-process'
+import { Route as EsLearnQualityAutoGlassInstallerSignsRouteImport } from './routes/es/learn/quality-auto-glass-installer-signs'
+import { Route as EsLearnOemVsAftermarketWindshieldRouteImport } from './routes/es/learn/oem-vs-aftermarket-windshield'
+import { Route as EsLearnNewWindshieldCureTimeRouteImport } from './routes/es/learn/new-windshield-cure-time'
+import { Route as EsLearnMobileAutoGlassServiceExplainedRouteImport } from './routes/es/learn/mobile-auto-glass-service-explained'
+import { Route as EsLearnInsuranceWindshieldReplacementTexasRouteImport } from './routes/es/learn/insurance-windshield-replacement-texas'
+import { Route as EsLearnHowLongWindshieldReplacementTakesRouteImport } from './routes/es/learn/how-long-windshield-replacement-takes'
+import { Route as EsLearnHailDamageWindshieldOptionsRouteImport } from './routes/es/learn/hail-damage-windshield-options'
+import { Route as EsLearnCrackedWindshieldHowLongDriveRouteImport } from './routes/es/learn/cracked-windshield-how-long-drive'
+import { Route as EsLearnAdasCalibrationExplainedRouteImport } from './routes/es/learn/adas-calibration-explained'
 
 const TermsRoute = TermsRouteImport.update({
   id: '/terms',
@@ -91,6 +134,11 @@ const LocationsIndexRoute = LocationsIndexRouteImport.update({
 const LearnIndexRoute = LearnIndexRouteImport.update({
   id: '/learn/',
   path: '/learn/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsIndexRoute = EsIndexRouteImport.update({
+  id: '/es/',
+  path: '/es/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ServicesWindshieldReplacementRoute =
@@ -289,6 +337,241 @@ const LearnAdasCalibrationExplainedRoute =
     path: '/learn/adas-calibration-explained',
     getParentRoute: () => rootRouteImport,
   } as any)
+const EsTermsRoute = EsTermsRouteImport.update({
+  id: '/es/terms',
+  path: '/es/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsPrivacyRoute = EsPrivacyRouteImport.update({
+  id: '/es/privacy',
+  path: '/es/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsContactRoute = EsContactRouteImport.update({
+  id: '/es/contact',
+  path: '/es/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsAboutRoute = EsAboutRouteImport.update({
+  id: '/es/about',
+  path: '/es/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsServicesIndexRoute = EsServicesIndexRouteImport.update({
+  id: '/es/services/',
+  path: '/es/services/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsLocationsIndexRoute = EsLocationsIndexRouteImport.update({
+  id: '/es/locations/',
+  path: '/es/locations/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsLearnIndexRoute = EsLearnIndexRouteImport.update({
+  id: '/es/learn/',
+  path: '/es/learn/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsServicesWindshieldReplacementRoute =
+  EsServicesWindshieldReplacementRouteImport.update({
+    id: '/es/services/windshield-replacement',
+    path: '/es/services/windshield-replacement',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsServicesWindshieldRepairRoute =
+  EsServicesWindshieldRepairRouteImport.update({
+    id: '/es/services/windshield-repair',
+    path: '/es/services/windshield-repair',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsServicesSunroofGlassRepairRoute =
+  EsServicesSunroofGlassRepairRouteImport.update({
+    id: '/es/services/sunroof-glass-repair',
+    path: '/es/services/sunroof-glass-repair',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsServicesSideWindowReplacementRoute =
+  EsServicesSideWindowReplacementRouteImport.update({
+    id: '/es/services/side-window-replacement',
+    path: '/es/services/side-window-replacement',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsServicesSameDayServiceRoute =
+  EsServicesSameDayServiceRouteImport.update({
+    id: '/es/services/same-day-service',
+    path: '/es/services/same-day-service',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsServicesMobileAutoGlassRoute =
+  EsServicesMobileAutoGlassRouteImport.update({
+    id: '/es/services/mobile-auto-glass',
+    path: '/es/services/mobile-auto-glass',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsServicesCommercialFleetGlassRoute =
+  EsServicesCommercialFleetGlassRouteImport.update({
+    id: '/es/services/commercial-fleet-glass',
+    path: '/es/services/commercial-fleet-glass',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsServicesClassicCarGlassRoute =
+  EsServicesClassicCarGlassRouteImport.update({
+    id: '/es/services/classic-car-glass',
+    path: '/es/services/classic-car-glass',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsServicesBackWindowReplacementRoute =
+  EsServicesBackWindowReplacementRouteImport.update({
+    id: '/es/services/back-window-replacement',
+    path: '/es/services/back-window-replacement',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsServicesAdasCalibrationRoute =
+  EsServicesAdasCalibrationRouteImport.update({
+    id: '/es/services/adas-calibration',
+    path: '/es/services/adas-calibration',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsLocationsRichardsonRoute = EsLocationsRichardsonRouteImport.update({
+  id: '/es/locations/richardson',
+  path: '/es/locations/richardson',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsLocationsPlanoRoute = EsLocationsPlanoRouteImport.update({
+  id: '/es/locations/plano',
+  path: '/es/locations/plano',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsLocationsMesquiteRoute = EsLocationsMesquiteRouteImport.update({
+  id: '/es/locations/mesquite',
+  path: '/es/locations/mesquite',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsLocationsMckinneyRoute = EsLocationsMckinneyRouteImport.update({
+  id: '/es/locations/mckinney',
+  path: '/es/locations/mckinney',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsLocationsLewisvilleRoute = EsLocationsLewisvilleRouteImport.update({
+  id: '/es/locations/lewisville',
+  path: '/es/locations/lewisville',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsLocationsIrvingRoute = EsLocationsIrvingRouteImport.update({
+  id: '/es/locations/irving',
+  path: '/es/locations/irving',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsLocationsGarlandRoute = EsLocationsGarlandRouteImport.update({
+  id: '/es/locations/garland',
+  path: '/es/locations/garland',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsLocationsFriscoRoute = EsLocationsFriscoRouteImport.update({
+  id: '/es/locations/frisco',
+  path: '/es/locations/frisco',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsLocationsDallasRoute = EsLocationsDallasRouteImport.update({
+  id: '/es/locations/dallas',
+  path: '/es/locations/dallas',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsLocationsCarrolltonRoute = EsLocationsCarrolltonRouteImport.update({
+  id: '/es/locations/carrollton',
+  path: '/es/locations/carrollton',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EsLearnWindshieldWiperIssuesAfterReplacementRoute =
+  EsLearnWindshieldWiperIssuesAfterReplacementRouteImport.update({
+    id: '/es/learn/windshield-wiper-issues-after-replacement',
+    path: '/es/learn/windshield-wiper-issues-after-replacement',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsLearnWindshieldReplacementCostDallasRoute =
+  EsLearnWindshieldReplacementCostDallasRouteImport.update({
+    id: '/es/learn/windshield-replacement-cost-dallas',
+    path: '/es/learn/windshield-replacement-cost-dallas',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsLearnWindshieldRepairVsReplacementRoute =
+  EsLearnWindshieldRepairVsReplacementRouteImport.update({
+    id: '/es/learn/windshield-repair-vs-replacement',
+    path: '/es/learn/windshield-repair-vs-replacement',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsLearnWhySomeClaimsNotFullyCoveredRoute =
+  EsLearnWhySomeClaimsNotFullyCoveredRouteImport.update({
+    id: '/es/learn/why-some-claims-not-fully-covered',
+    path: '/es/learn/why-some-claims-not-fully-covered',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsLearnTexasWindshieldLawsRoute =
+  EsLearnTexasWindshieldLawsRouteImport.update({
+    id: '/es/learn/texas-windshield-laws',
+    path: '/es/learn/texas-windshield-laws',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsLearnSideWindowReplacementProcessRoute =
+  EsLearnSideWindowReplacementProcessRouteImport.update({
+    id: '/es/learn/side-window-replacement-process',
+    path: '/es/learn/side-window-replacement-process',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsLearnQualityAutoGlassInstallerSignsRoute =
+  EsLearnQualityAutoGlassInstallerSignsRouteImport.update({
+    id: '/es/learn/quality-auto-glass-installer-signs',
+    path: '/es/learn/quality-auto-glass-installer-signs',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsLearnOemVsAftermarketWindshieldRoute =
+  EsLearnOemVsAftermarketWindshieldRouteImport.update({
+    id: '/es/learn/oem-vs-aftermarket-windshield',
+    path: '/es/learn/oem-vs-aftermarket-windshield',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsLearnNewWindshieldCureTimeRoute =
+  EsLearnNewWindshieldCureTimeRouteImport.update({
+    id: '/es/learn/new-windshield-cure-time',
+    path: '/es/learn/new-windshield-cure-time',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsLearnMobileAutoGlassServiceExplainedRoute =
+  EsLearnMobileAutoGlassServiceExplainedRouteImport.update({
+    id: '/es/learn/mobile-auto-glass-service-explained',
+    path: '/es/learn/mobile-auto-glass-service-explained',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsLearnInsuranceWindshieldReplacementTexasRoute =
+  EsLearnInsuranceWindshieldReplacementTexasRouteImport.update({
+    id: '/es/learn/insurance-windshield-replacement-texas',
+    path: '/es/learn/insurance-windshield-replacement-texas',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsLearnHowLongWindshieldReplacementTakesRoute =
+  EsLearnHowLongWindshieldReplacementTakesRouteImport.update({
+    id: '/es/learn/how-long-windshield-replacement-takes',
+    path: '/es/learn/how-long-windshield-replacement-takes',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsLearnHailDamageWindshieldOptionsRoute =
+  EsLearnHailDamageWindshieldOptionsRouteImport.update({
+    id: '/es/learn/hail-damage-windshield-options',
+    path: '/es/learn/hail-damage-windshield-options',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsLearnCrackedWindshieldHowLongDriveRoute =
+  EsLearnCrackedWindshieldHowLongDriveRouteImport.update({
+    id: '/es/learn/cracked-windshield-how-long-drive',
+    path: '/es/learn/cracked-windshield-how-long-drive',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EsLearnAdasCalibrationExplainedRoute =
+  EsLearnAdasCalibrationExplainedRouteImport.update({
+    id: '/es/learn/adas-calibration-explained',
+    path: '/es/learn/adas-calibration-explained',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -296,6 +579,10 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
+  '/es/about': typeof EsAboutRoute
+  '/es/contact': typeof EsContactRoute
+  '/es/privacy': typeof EsPrivacyRoute
+  '/es/terms': typeof EsTermsRoute
   '/learn/adas-calibration-explained': typeof LearnAdasCalibrationExplainedRoute
   '/learn/cracked-windshield-how-long-drive': typeof LearnCrackedWindshieldHowLongDriveRoute
   '/learn/hail-damage-windshield-options': typeof LearnHailDamageWindshieldOptionsRoute
@@ -331,9 +618,48 @@ export interface FileRoutesByFullPath {
   '/services/sunroof-glass-repair': typeof ServicesSunroofGlassRepairRoute
   '/services/windshield-repair': typeof ServicesWindshieldRepairRoute
   '/services/windshield-replacement': typeof ServicesWindshieldReplacementRoute
+  '/es/': typeof EsIndexRoute
   '/learn/': typeof LearnIndexRoute
   '/locations/': typeof LocationsIndexRoute
   '/services/': typeof ServicesIndexRoute
+  '/es/learn/adas-calibration-explained': typeof EsLearnAdasCalibrationExplainedRoute
+  '/es/learn/cracked-windshield-how-long-drive': typeof EsLearnCrackedWindshieldHowLongDriveRoute
+  '/es/learn/hail-damage-windshield-options': typeof EsLearnHailDamageWindshieldOptionsRoute
+  '/es/learn/how-long-windshield-replacement-takes': typeof EsLearnHowLongWindshieldReplacementTakesRoute
+  '/es/learn/insurance-windshield-replacement-texas': typeof EsLearnInsuranceWindshieldReplacementTexasRoute
+  '/es/learn/mobile-auto-glass-service-explained': typeof EsLearnMobileAutoGlassServiceExplainedRoute
+  '/es/learn/new-windshield-cure-time': typeof EsLearnNewWindshieldCureTimeRoute
+  '/es/learn/oem-vs-aftermarket-windshield': typeof EsLearnOemVsAftermarketWindshieldRoute
+  '/es/learn/quality-auto-glass-installer-signs': typeof EsLearnQualityAutoGlassInstallerSignsRoute
+  '/es/learn/side-window-replacement-process': typeof EsLearnSideWindowReplacementProcessRoute
+  '/es/learn/texas-windshield-laws': typeof EsLearnTexasWindshieldLawsRoute
+  '/es/learn/why-some-claims-not-fully-covered': typeof EsLearnWhySomeClaimsNotFullyCoveredRoute
+  '/es/learn/windshield-repair-vs-replacement': typeof EsLearnWindshieldRepairVsReplacementRoute
+  '/es/learn/windshield-replacement-cost-dallas': typeof EsLearnWindshieldReplacementCostDallasRoute
+  '/es/learn/windshield-wiper-issues-after-replacement': typeof EsLearnWindshieldWiperIssuesAfterReplacementRoute
+  '/es/locations/carrollton': typeof EsLocationsCarrolltonRoute
+  '/es/locations/dallas': typeof EsLocationsDallasRoute
+  '/es/locations/frisco': typeof EsLocationsFriscoRoute
+  '/es/locations/garland': typeof EsLocationsGarlandRoute
+  '/es/locations/irving': typeof EsLocationsIrvingRoute
+  '/es/locations/lewisville': typeof EsLocationsLewisvilleRoute
+  '/es/locations/mckinney': typeof EsLocationsMckinneyRoute
+  '/es/locations/mesquite': typeof EsLocationsMesquiteRoute
+  '/es/locations/plano': typeof EsLocationsPlanoRoute
+  '/es/locations/richardson': typeof EsLocationsRichardsonRoute
+  '/es/services/adas-calibration': typeof EsServicesAdasCalibrationRoute
+  '/es/services/back-window-replacement': typeof EsServicesBackWindowReplacementRoute
+  '/es/services/classic-car-glass': typeof EsServicesClassicCarGlassRoute
+  '/es/services/commercial-fleet-glass': typeof EsServicesCommercialFleetGlassRoute
+  '/es/services/mobile-auto-glass': typeof EsServicesMobileAutoGlassRoute
+  '/es/services/same-day-service': typeof EsServicesSameDayServiceRoute
+  '/es/services/side-window-replacement': typeof EsServicesSideWindowReplacementRoute
+  '/es/services/sunroof-glass-repair': typeof EsServicesSunroofGlassRepairRoute
+  '/es/services/windshield-repair': typeof EsServicesWindshieldRepairRoute
+  '/es/services/windshield-replacement': typeof EsServicesWindshieldReplacementRoute
+  '/es/learn/': typeof EsLearnIndexRoute
+  '/es/locations/': typeof EsLocationsIndexRoute
+  '/es/services/': typeof EsServicesIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -341,6 +667,10 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
+  '/es/about': typeof EsAboutRoute
+  '/es/contact': typeof EsContactRoute
+  '/es/privacy': typeof EsPrivacyRoute
+  '/es/terms': typeof EsTermsRoute
   '/learn/adas-calibration-explained': typeof LearnAdasCalibrationExplainedRoute
   '/learn/cracked-windshield-how-long-drive': typeof LearnCrackedWindshieldHowLongDriveRoute
   '/learn/hail-damage-windshield-options': typeof LearnHailDamageWindshieldOptionsRoute
@@ -376,9 +706,48 @@ export interface FileRoutesByTo {
   '/services/sunroof-glass-repair': typeof ServicesSunroofGlassRepairRoute
   '/services/windshield-repair': typeof ServicesWindshieldRepairRoute
   '/services/windshield-replacement': typeof ServicesWindshieldReplacementRoute
+  '/es': typeof EsIndexRoute
   '/learn': typeof LearnIndexRoute
   '/locations': typeof LocationsIndexRoute
   '/services': typeof ServicesIndexRoute
+  '/es/learn/adas-calibration-explained': typeof EsLearnAdasCalibrationExplainedRoute
+  '/es/learn/cracked-windshield-how-long-drive': typeof EsLearnCrackedWindshieldHowLongDriveRoute
+  '/es/learn/hail-damage-windshield-options': typeof EsLearnHailDamageWindshieldOptionsRoute
+  '/es/learn/how-long-windshield-replacement-takes': typeof EsLearnHowLongWindshieldReplacementTakesRoute
+  '/es/learn/insurance-windshield-replacement-texas': typeof EsLearnInsuranceWindshieldReplacementTexasRoute
+  '/es/learn/mobile-auto-glass-service-explained': typeof EsLearnMobileAutoGlassServiceExplainedRoute
+  '/es/learn/new-windshield-cure-time': typeof EsLearnNewWindshieldCureTimeRoute
+  '/es/learn/oem-vs-aftermarket-windshield': typeof EsLearnOemVsAftermarketWindshieldRoute
+  '/es/learn/quality-auto-glass-installer-signs': typeof EsLearnQualityAutoGlassInstallerSignsRoute
+  '/es/learn/side-window-replacement-process': typeof EsLearnSideWindowReplacementProcessRoute
+  '/es/learn/texas-windshield-laws': typeof EsLearnTexasWindshieldLawsRoute
+  '/es/learn/why-some-claims-not-fully-covered': typeof EsLearnWhySomeClaimsNotFullyCoveredRoute
+  '/es/learn/windshield-repair-vs-replacement': typeof EsLearnWindshieldRepairVsReplacementRoute
+  '/es/learn/windshield-replacement-cost-dallas': typeof EsLearnWindshieldReplacementCostDallasRoute
+  '/es/learn/windshield-wiper-issues-after-replacement': typeof EsLearnWindshieldWiperIssuesAfterReplacementRoute
+  '/es/locations/carrollton': typeof EsLocationsCarrolltonRoute
+  '/es/locations/dallas': typeof EsLocationsDallasRoute
+  '/es/locations/frisco': typeof EsLocationsFriscoRoute
+  '/es/locations/garland': typeof EsLocationsGarlandRoute
+  '/es/locations/irving': typeof EsLocationsIrvingRoute
+  '/es/locations/lewisville': typeof EsLocationsLewisvilleRoute
+  '/es/locations/mckinney': typeof EsLocationsMckinneyRoute
+  '/es/locations/mesquite': typeof EsLocationsMesquiteRoute
+  '/es/locations/plano': typeof EsLocationsPlanoRoute
+  '/es/locations/richardson': typeof EsLocationsRichardsonRoute
+  '/es/services/adas-calibration': typeof EsServicesAdasCalibrationRoute
+  '/es/services/back-window-replacement': typeof EsServicesBackWindowReplacementRoute
+  '/es/services/classic-car-glass': typeof EsServicesClassicCarGlassRoute
+  '/es/services/commercial-fleet-glass': typeof EsServicesCommercialFleetGlassRoute
+  '/es/services/mobile-auto-glass': typeof EsServicesMobileAutoGlassRoute
+  '/es/services/same-day-service': typeof EsServicesSameDayServiceRoute
+  '/es/services/side-window-replacement': typeof EsServicesSideWindowReplacementRoute
+  '/es/services/sunroof-glass-repair': typeof EsServicesSunroofGlassRepairRoute
+  '/es/services/windshield-repair': typeof EsServicesWindshieldRepairRoute
+  '/es/services/windshield-replacement': typeof EsServicesWindshieldReplacementRoute
+  '/es/learn': typeof EsLearnIndexRoute
+  '/es/locations': typeof EsLocationsIndexRoute
+  '/es/services': typeof EsServicesIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -387,6 +756,10 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
+  '/es/about': typeof EsAboutRoute
+  '/es/contact': typeof EsContactRoute
+  '/es/privacy': typeof EsPrivacyRoute
+  '/es/terms': typeof EsTermsRoute
   '/learn/adas-calibration-explained': typeof LearnAdasCalibrationExplainedRoute
   '/learn/cracked-windshield-how-long-drive': typeof LearnCrackedWindshieldHowLongDriveRoute
   '/learn/hail-damage-windshield-options': typeof LearnHailDamageWindshieldOptionsRoute
@@ -422,9 +795,48 @@ export interface FileRoutesById {
   '/services/sunroof-glass-repair': typeof ServicesSunroofGlassRepairRoute
   '/services/windshield-repair': typeof ServicesWindshieldRepairRoute
   '/services/windshield-replacement': typeof ServicesWindshieldReplacementRoute
+  '/es/': typeof EsIndexRoute
   '/learn/': typeof LearnIndexRoute
   '/locations/': typeof LocationsIndexRoute
   '/services/': typeof ServicesIndexRoute
+  '/es/learn/adas-calibration-explained': typeof EsLearnAdasCalibrationExplainedRoute
+  '/es/learn/cracked-windshield-how-long-drive': typeof EsLearnCrackedWindshieldHowLongDriveRoute
+  '/es/learn/hail-damage-windshield-options': typeof EsLearnHailDamageWindshieldOptionsRoute
+  '/es/learn/how-long-windshield-replacement-takes': typeof EsLearnHowLongWindshieldReplacementTakesRoute
+  '/es/learn/insurance-windshield-replacement-texas': typeof EsLearnInsuranceWindshieldReplacementTexasRoute
+  '/es/learn/mobile-auto-glass-service-explained': typeof EsLearnMobileAutoGlassServiceExplainedRoute
+  '/es/learn/new-windshield-cure-time': typeof EsLearnNewWindshieldCureTimeRoute
+  '/es/learn/oem-vs-aftermarket-windshield': typeof EsLearnOemVsAftermarketWindshieldRoute
+  '/es/learn/quality-auto-glass-installer-signs': typeof EsLearnQualityAutoGlassInstallerSignsRoute
+  '/es/learn/side-window-replacement-process': typeof EsLearnSideWindowReplacementProcessRoute
+  '/es/learn/texas-windshield-laws': typeof EsLearnTexasWindshieldLawsRoute
+  '/es/learn/why-some-claims-not-fully-covered': typeof EsLearnWhySomeClaimsNotFullyCoveredRoute
+  '/es/learn/windshield-repair-vs-replacement': typeof EsLearnWindshieldRepairVsReplacementRoute
+  '/es/learn/windshield-replacement-cost-dallas': typeof EsLearnWindshieldReplacementCostDallasRoute
+  '/es/learn/windshield-wiper-issues-after-replacement': typeof EsLearnWindshieldWiperIssuesAfterReplacementRoute
+  '/es/locations/carrollton': typeof EsLocationsCarrolltonRoute
+  '/es/locations/dallas': typeof EsLocationsDallasRoute
+  '/es/locations/frisco': typeof EsLocationsFriscoRoute
+  '/es/locations/garland': typeof EsLocationsGarlandRoute
+  '/es/locations/irving': typeof EsLocationsIrvingRoute
+  '/es/locations/lewisville': typeof EsLocationsLewisvilleRoute
+  '/es/locations/mckinney': typeof EsLocationsMckinneyRoute
+  '/es/locations/mesquite': typeof EsLocationsMesquiteRoute
+  '/es/locations/plano': typeof EsLocationsPlanoRoute
+  '/es/locations/richardson': typeof EsLocationsRichardsonRoute
+  '/es/services/adas-calibration': typeof EsServicesAdasCalibrationRoute
+  '/es/services/back-window-replacement': typeof EsServicesBackWindowReplacementRoute
+  '/es/services/classic-car-glass': typeof EsServicesClassicCarGlassRoute
+  '/es/services/commercial-fleet-glass': typeof EsServicesCommercialFleetGlassRoute
+  '/es/services/mobile-auto-glass': typeof EsServicesMobileAutoGlassRoute
+  '/es/services/same-day-service': typeof EsServicesSameDayServiceRoute
+  '/es/services/side-window-replacement': typeof EsServicesSideWindowReplacementRoute
+  '/es/services/sunroof-glass-repair': typeof EsServicesSunroofGlassRepairRoute
+  '/es/services/windshield-repair': typeof EsServicesWindshieldRepairRoute
+  '/es/services/windshield-replacement': typeof EsServicesWindshieldReplacementRoute
+  '/es/learn/': typeof EsLearnIndexRoute
+  '/es/locations/': typeof EsLocationsIndexRoute
+  '/es/services/': typeof EsServicesIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -434,6 +846,10 @@ export interface FileRouteTypes {
     | '/contact'
     | '/privacy'
     | '/terms'
+    | '/es/about'
+    | '/es/contact'
+    | '/es/privacy'
+    | '/es/terms'
     | '/learn/adas-calibration-explained'
     | '/learn/cracked-windshield-how-long-drive'
     | '/learn/hail-damage-windshield-options'
@@ -469,9 +885,48 @@ export interface FileRouteTypes {
     | '/services/sunroof-glass-repair'
     | '/services/windshield-repair'
     | '/services/windshield-replacement'
+    | '/es/'
     | '/learn/'
     | '/locations/'
     | '/services/'
+    | '/es/learn/adas-calibration-explained'
+    | '/es/learn/cracked-windshield-how-long-drive'
+    | '/es/learn/hail-damage-windshield-options'
+    | '/es/learn/how-long-windshield-replacement-takes'
+    | '/es/learn/insurance-windshield-replacement-texas'
+    | '/es/learn/mobile-auto-glass-service-explained'
+    | '/es/learn/new-windshield-cure-time'
+    | '/es/learn/oem-vs-aftermarket-windshield'
+    | '/es/learn/quality-auto-glass-installer-signs'
+    | '/es/learn/side-window-replacement-process'
+    | '/es/learn/texas-windshield-laws'
+    | '/es/learn/why-some-claims-not-fully-covered'
+    | '/es/learn/windshield-repair-vs-replacement'
+    | '/es/learn/windshield-replacement-cost-dallas'
+    | '/es/learn/windshield-wiper-issues-after-replacement'
+    | '/es/locations/carrollton'
+    | '/es/locations/dallas'
+    | '/es/locations/frisco'
+    | '/es/locations/garland'
+    | '/es/locations/irving'
+    | '/es/locations/lewisville'
+    | '/es/locations/mckinney'
+    | '/es/locations/mesquite'
+    | '/es/locations/plano'
+    | '/es/locations/richardson'
+    | '/es/services/adas-calibration'
+    | '/es/services/back-window-replacement'
+    | '/es/services/classic-car-glass'
+    | '/es/services/commercial-fleet-glass'
+    | '/es/services/mobile-auto-glass'
+    | '/es/services/same-day-service'
+    | '/es/services/side-window-replacement'
+    | '/es/services/sunroof-glass-repair'
+    | '/es/services/windshield-repair'
+    | '/es/services/windshield-replacement'
+    | '/es/learn/'
+    | '/es/locations/'
+    | '/es/services/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -479,6 +934,10 @@ export interface FileRouteTypes {
     | '/contact'
     | '/privacy'
     | '/terms'
+    | '/es/about'
+    | '/es/contact'
+    | '/es/privacy'
+    | '/es/terms'
     | '/learn/adas-calibration-explained'
     | '/learn/cracked-windshield-how-long-drive'
     | '/learn/hail-damage-windshield-options'
@@ -514,9 +973,48 @@ export interface FileRouteTypes {
     | '/services/sunroof-glass-repair'
     | '/services/windshield-repair'
     | '/services/windshield-replacement'
+    | '/es'
     | '/learn'
     | '/locations'
     | '/services'
+    | '/es/learn/adas-calibration-explained'
+    | '/es/learn/cracked-windshield-how-long-drive'
+    | '/es/learn/hail-damage-windshield-options'
+    | '/es/learn/how-long-windshield-replacement-takes'
+    | '/es/learn/insurance-windshield-replacement-texas'
+    | '/es/learn/mobile-auto-glass-service-explained'
+    | '/es/learn/new-windshield-cure-time'
+    | '/es/learn/oem-vs-aftermarket-windshield'
+    | '/es/learn/quality-auto-glass-installer-signs'
+    | '/es/learn/side-window-replacement-process'
+    | '/es/learn/texas-windshield-laws'
+    | '/es/learn/why-some-claims-not-fully-covered'
+    | '/es/learn/windshield-repair-vs-replacement'
+    | '/es/learn/windshield-replacement-cost-dallas'
+    | '/es/learn/windshield-wiper-issues-after-replacement'
+    | '/es/locations/carrollton'
+    | '/es/locations/dallas'
+    | '/es/locations/frisco'
+    | '/es/locations/garland'
+    | '/es/locations/irving'
+    | '/es/locations/lewisville'
+    | '/es/locations/mckinney'
+    | '/es/locations/mesquite'
+    | '/es/locations/plano'
+    | '/es/locations/richardson'
+    | '/es/services/adas-calibration'
+    | '/es/services/back-window-replacement'
+    | '/es/services/classic-car-glass'
+    | '/es/services/commercial-fleet-glass'
+    | '/es/services/mobile-auto-glass'
+    | '/es/services/same-day-service'
+    | '/es/services/side-window-replacement'
+    | '/es/services/sunroof-glass-repair'
+    | '/es/services/windshield-repair'
+    | '/es/services/windshield-replacement'
+    | '/es/learn'
+    | '/es/locations'
+    | '/es/services'
   id:
     | '__root__'
     | '/'
@@ -524,6 +1022,10 @@ export interface FileRouteTypes {
     | '/contact'
     | '/privacy'
     | '/terms'
+    | '/es/about'
+    | '/es/contact'
+    | '/es/privacy'
+    | '/es/terms'
     | '/learn/adas-calibration-explained'
     | '/learn/cracked-windshield-how-long-drive'
     | '/learn/hail-damage-windshield-options'
@@ -559,9 +1061,48 @@ export interface FileRouteTypes {
     | '/services/sunroof-glass-repair'
     | '/services/windshield-repair'
     | '/services/windshield-replacement'
+    | '/es/'
     | '/learn/'
     | '/locations/'
     | '/services/'
+    | '/es/learn/adas-calibration-explained'
+    | '/es/learn/cracked-windshield-how-long-drive'
+    | '/es/learn/hail-damage-windshield-options'
+    | '/es/learn/how-long-windshield-replacement-takes'
+    | '/es/learn/insurance-windshield-replacement-texas'
+    | '/es/learn/mobile-auto-glass-service-explained'
+    | '/es/learn/new-windshield-cure-time'
+    | '/es/learn/oem-vs-aftermarket-windshield'
+    | '/es/learn/quality-auto-glass-installer-signs'
+    | '/es/learn/side-window-replacement-process'
+    | '/es/learn/texas-windshield-laws'
+    | '/es/learn/why-some-claims-not-fully-covered'
+    | '/es/learn/windshield-repair-vs-replacement'
+    | '/es/learn/windshield-replacement-cost-dallas'
+    | '/es/learn/windshield-wiper-issues-after-replacement'
+    | '/es/locations/carrollton'
+    | '/es/locations/dallas'
+    | '/es/locations/frisco'
+    | '/es/locations/garland'
+    | '/es/locations/irving'
+    | '/es/locations/lewisville'
+    | '/es/locations/mckinney'
+    | '/es/locations/mesquite'
+    | '/es/locations/plano'
+    | '/es/locations/richardson'
+    | '/es/services/adas-calibration'
+    | '/es/services/back-window-replacement'
+    | '/es/services/classic-car-glass'
+    | '/es/services/commercial-fleet-glass'
+    | '/es/services/mobile-auto-glass'
+    | '/es/services/same-day-service'
+    | '/es/services/side-window-replacement'
+    | '/es/services/sunroof-glass-repair'
+    | '/es/services/windshield-repair'
+    | '/es/services/windshield-replacement'
+    | '/es/learn/'
+    | '/es/locations/'
+    | '/es/services/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -570,6 +1111,10 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   PrivacyRoute: typeof PrivacyRoute
   TermsRoute: typeof TermsRoute
+  EsAboutRoute: typeof EsAboutRoute
+  EsContactRoute: typeof EsContactRoute
+  EsPrivacyRoute: typeof EsPrivacyRoute
+  EsTermsRoute: typeof EsTermsRoute
   LearnAdasCalibrationExplainedRoute: typeof LearnAdasCalibrationExplainedRoute
   LearnCrackedWindshieldHowLongDriveRoute: typeof LearnCrackedWindshieldHowLongDriveRoute
   LearnHailDamageWindshieldOptionsRoute: typeof LearnHailDamageWindshieldOptionsRoute
@@ -605,9 +1150,48 @@ export interface RootRouteChildren {
   ServicesSunroofGlassRepairRoute: typeof ServicesSunroofGlassRepairRoute
   ServicesWindshieldRepairRoute: typeof ServicesWindshieldRepairRoute
   ServicesWindshieldReplacementRoute: typeof ServicesWindshieldReplacementRoute
+  EsIndexRoute: typeof EsIndexRoute
   LearnIndexRoute: typeof LearnIndexRoute
   LocationsIndexRoute: typeof LocationsIndexRoute
   ServicesIndexRoute: typeof ServicesIndexRoute
+  EsLearnAdasCalibrationExplainedRoute: typeof EsLearnAdasCalibrationExplainedRoute
+  EsLearnCrackedWindshieldHowLongDriveRoute: typeof EsLearnCrackedWindshieldHowLongDriveRoute
+  EsLearnHailDamageWindshieldOptionsRoute: typeof EsLearnHailDamageWindshieldOptionsRoute
+  EsLearnHowLongWindshieldReplacementTakesRoute: typeof EsLearnHowLongWindshieldReplacementTakesRoute
+  EsLearnInsuranceWindshieldReplacementTexasRoute: typeof EsLearnInsuranceWindshieldReplacementTexasRoute
+  EsLearnMobileAutoGlassServiceExplainedRoute: typeof EsLearnMobileAutoGlassServiceExplainedRoute
+  EsLearnNewWindshieldCureTimeRoute: typeof EsLearnNewWindshieldCureTimeRoute
+  EsLearnOemVsAftermarketWindshieldRoute: typeof EsLearnOemVsAftermarketWindshieldRoute
+  EsLearnQualityAutoGlassInstallerSignsRoute: typeof EsLearnQualityAutoGlassInstallerSignsRoute
+  EsLearnSideWindowReplacementProcessRoute: typeof EsLearnSideWindowReplacementProcessRoute
+  EsLearnTexasWindshieldLawsRoute: typeof EsLearnTexasWindshieldLawsRoute
+  EsLearnWhySomeClaimsNotFullyCoveredRoute: typeof EsLearnWhySomeClaimsNotFullyCoveredRoute
+  EsLearnWindshieldRepairVsReplacementRoute: typeof EsLearnWindshieldRepairVsReplacementRoute
+  EsLearnWindshieldReplacementCostDallasRoute: typeof EsLearnWindshieldReplacementCostDallasRoute
+  EsLearnWindshieldWiperIssuesAfterReplacementRoute: typeof EsLearnWindshieldWiperIssuesAfterReplacementRoute
+  EsLocationsCarrolltonRoute: typeof EsLocationsCarrolltonRoute
+  EsLocationsDallasRoute: typeof EsLocationsDallasRoute
+  EsLocationsFriscoRoute: typeof EsLocationsFriscoRoute
+  EsLocationsGarlandRoute: typeof EsLocationsGarlandRoute
+  EsLocationsIrvingRoute: typeof EsLocationsIrvingRoute
+  EsLocationsLewisvilleRoute: typeof EsLocationsLewisvilleRoute
+  EsLocationsMckinneyRoute: typeof EsLocationsMckinneyRoute
+  EsLocationsMesquiteRoute: typeof EsLocationsMesquiteRoute
+  EsLocationsPlanoRoute: typeof EsLocationsPlanoRoute
+  EsLocationsRichardsonRoute: typeof EsLocationsRichardsonRoute
+  EsServicesAdasCalibrationRoute: typeof EsServicesAdasCalibrationRoute
+  EsServicesBackWindowReplacementRoute: typeof EsServicesBackWindowReplacementRoute
+  EsServicesClassicCarGlassRoute: typeof EsServicesClassicCarGlassRoute
+  EsServicesCommercialFleetGlassRoute: typeof EsServicesCommercialFleetGlassRoute
+  EsServicesMobileAutoGlassRoute: typeof EsServicesMobileAutoGlassRoute
+  EsServicesSameDayServiceRoute: typeof EsServicesSameDayServiceRoute
+  EsServicesSideWindowReplacementRoute: typeof EsServicesSideWindowReplacementRoute
+  EsServicesSunroofGlassRepairRoute: typeof EsServicesSunroofGlassRepairRoute
+  EsServicesWindshieldRepairRoute: typeof EsServicesWindshieldRepairRoute
+  EsServicesWindshieldReplacementRoute: typeof EsServicesWindshieldReplacementRoute
+  EsLearnIndexRoute: typeof EsLearnIndexRoute
+  EsLocationsIndexRoute: typeof EsLocationsIndexRoute
+  EsServicesIndexRoute: typeof EsServicesIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -666,6 +1250,13 @@ declare module '@tanstack/react-router' {
       path: '/learn'
       fullPath: '/learn/'
       preLoaderRoute: typeof LearnIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/': {
+      id: '/es/'
+      path: '/es'
+      fullPath: '/es/'
+      preLoaderRoute: typeof EsIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/services/windshield-replacement': {
@@ -913,6 +1504,300 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LearnAdasCalibrationExplainedRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/es/terms': {
+      id: '/es/terms'
+      path: '/es/terms'
+      fullPath: '/es/terms'
+      preLoaderRoute: typeof EsTermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/privacy': {
+      id: '/es/privacy'
+      path: '/es/privacy'
+      fullPath: '/es/privacy'
+      preLoaderRoute: typeof EsPrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/contact': {
+      id: '/es/contact'
+      path: '/es/contact'
+      fullPath: '/es/contact'
+      preLoaderRoute: typeof EsContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/about': {
+      id: '/es/about'
+      path: '/es/about'
+      fullPath: '/es/about'
+      preLoaderRoute: typeof EsAboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/services/': {
+      id: '/es/services/'
+      path: '/es/services'
+      fullPath: '/es/services/'
+      preLoaderRoute: typeof EsServicesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/locations/': {
+      id: '/es/locations/'
+      path: '/es/locations'
+      fullPath: '/es/locations/'
+      preLoaderRoute: typeof EsLocationsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/learn/': {
+      id: '/es/learn/'
+      path: '/es/learn'
+      fullPath: '/es/learn/'
+      preLoaderRoute: typeof EsLearnIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/services/windshield-replacement': {
+      id: '/es/services/windshield-replacement'
+      path: '/es/services/windshield-replacement'
+      fullPath: '/es/services/windshield-replacement'
+      preLoaderRoute: typeof EsServicesWindshieldReplacementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/services/windshield-repair': {
+      id: '/es/services/windshield-repair'
+      path: '/es/services/windshield-repair'
+      fullPath: '/es/services/windshield-repair'
+      preLoaderRoute: typeof EsServicesWindshieldRepairRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/services/sunroof-glass-repair': {
+      id: '/es/services/sunroof-glass-repair'
+      path: '/es/services/sunroof-glass-repair'
+      fullPath: '/es/services/sunroof-glass-repair'
+      preLoaderRoute: typeof EsServicesSunroofGlassRepairRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/services/side-window-replacement': {
+      id: '/es/services/side-window-replacement'
+      path: '/es/services/side-window-replacement'
+      fullPath: '/es/services/side-window-replacement'
+      preLoaderRoute: typeof EsServicesSideWindowReplacementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/services/same-day-service': {
+      id: '/es/services/same-day-service'
+      path: '/es/services/same-day-service'
+      fullPath: '/es/services/same-day-service'
+      preLoaderRoute: typeof EsServicesSameDayServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/services/mobile-auto-glass': {
+      id: '/es/services/mobile-auto-glass'
+      path: '/es/services/mobile-auto-glass'
+      fullPath: '/es/services/mobile-auto-glass'
+      preLoaderRoute: typeof EsServicesMobileAutoGlassRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/services/commercial-fleet-glass': {
+      id: '/es/services/commercial-fleet-glass'
+      path: '/es/services/commercial-fleet-glass'
+      fullPath: '/es/services/commercial-fleet-glass'
+      preLoaderRoute: typeof EsServicesCommercialFleetGlassRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/services/classic-car-glass': {
+      id: '/es/services/classic-car-glass'
+      path: '/es/services/classic-car-glass'
+      fullPath: '/es/services/classic-car-glass'
+      preLoaderRoute: typeof EsServicesClassicCarGlassRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/services/back-window-replacement': {
+      id: '/es/services/back-window-replacement'
+      path: '/es/services/back-window-replacement'
+      fullPath: '/es/services/back-window-replacement'
+      preLoaderRoute: typeof EsServicesBackWindowReplacementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/services/adas-calibration': {
+      id: '/es/services/adas-calibration'
+      path: '/es/services/adas-calibration'
+      fullPath: '/es/services/adas-calibration'
+      preLoaderRoute: typeof EsServicesAdasCalibrationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/locations/richardson': {
+      id: '/es/locations/richardson'
+      path: '/es/locations/richardson'
+      fullPath: '/es/locations/richardson'
+      preLoaderRoute: typeof EsLocationsRichardsonRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/locations/plano': {
+      id: '/es/locations/plano'
+      path: '/es/locations/plano'
+      fullPath: '/es/locations/plano'
+      preLoaderRoute: typeof EsLocationsPlanoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/locations/mesquite': {
+      id: '/es/locations/mesquite'
+      path: '/es/locations/mesquite'
+      fullPath: '/es/locations/mesquite'
+      preLoaderRoute: typeof EsLocationsMesquiteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/locations/mckinney': {
+      id: '/es/locations/mckinney'
+      path: '/es/locations/mckinney'
+      fullPath: '/es/locations/mckinney'
+      preLoaderRoute: typeof EsLocationsMckinneyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/locations/lewisville': {
+      id: '/es/locations/lewisville'
+      path: '/es/locations/lewisville'
+      fullPath: '/es/locations/lewisville'
+      preLoaderRoute: typeof EsLocationsLewisvilleRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/locations/irving': {
+      id: '/es/locations/irving'
+      path: '/es/locations/irving'
+      fullPath: '/es/locations/irving'
+      preLoaderRoute: typeof EsLocationsIrvingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/locations/garland': {
+      id: '/es/locations/garland'
+      path: '/es/locations/garland'
+      fullPath: '/es/locations/garland'
+      preLoaderRoute: typeof EsLocationsGarlandRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/locations/frisco': {
+      id: '/es/locations/frisco'
+      path: '/es/locations/frisco'
+      fullPath: '/es/locations/frisco'
+      preLoaderRoute: typeof EsLocationsFriscoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/locations/dallas': {
+      id: '/es/locations/dallas'
+      path: '/es/locations/dallas'
+      fullPath: '/es/locations/dallas'
+      preLoaderRoute: typeof EsLocationsDallasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/locations/carrollton': {
+      id: '/es/locations/carrollton'
+      path: '/es/locations/carrollton'
+      fullPath: '/es/locations/carrollton'
+      preLoaderRoute: typeof EsLocationsCarrolltonRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/learn/windshield-wiper-issues-after-replacement': {
+      id: '/es/learn/windshield-wiper-issues-after-replacement'
+      path: '/es/learn/windshield-wiper-issues-after-replacement'
+      fullPath: '/es/learn/windshield-wiper-issues-after-replacement'
+      preLoaderRoute: typeof EsLearnWindshieldWiperIssuesAfterReplacementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/learn/windshield-replacement-cost-dallas': {
+      id: '/es/learn/windshield-replacement-cost-dallas'
+      path: '/es/learn/windshield-replacement-cost-dallas'
+      fullPath: '/es/learn/windshield-replacement-cost-dallas'
+      preLoaderRoute: typeof EsLearnWindshieldReplacementCostDallasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/learn/windshield-repair-vs-replacement': {
+      id: '/es/learn/windshield-repair-vs-replacement'
+      path: '/es/learn/windshield-repair-vs-replacement'
+      fullPath: '/es/learn/windshield-repair-vs-replacement'
+      preLoaderRoute: typeof EsLearnWindshieldRepairVsReplacementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/learn/why-some-claims-not-fully-covered': {
+      id: '/es/learn/why-some-claims-not-fully-covered'
+      path: '/es/learn/why-some-claims-not-fully-covered'
+      fullPath: '/es/learn/why-some-claims-not-fully-covered'
+      preLoaderRoute: typeof EsLearnWhySomeClaimsNotFullyCoveredRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/learn/texas-windshield-laws': {
+      id: '/es/learn/texas-windshield-laws'
+      path: '/es/learn/texas-windshield-laws'
+      fullPath: '/es/learn/texas-windshield-laws'
+      preLoaderRoute: typeof EsLearnTexasWindshieldLawsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/learn/side-window-replacement-process': {
+      id: '/es/learn/side-window-replacement-process'
+      path: '/es/learn/side-window-replacement-process'
+      fullPath: '/es/learn/side-window-replacement-process'
+      preLoaderRoute: typeof EsLearnSideWindowReplacementProcessRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/learn/quality-auto-glass-installer-signs': {
+      id: '/es/learn/quality-auto-glass-installer-signs'
+      path: '/es/learn/quality-auto-glass-installer-signs'
+      fullPath: '/es/learn/quality-auto-glass-installer-signs'
+      preLoaderRoute: typeof EsLearnQualityAutoGlassInstallerSignsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/learn/oem-vs-aftermarket-windshield': {
+      id: '/es/learn/oem-vs-aftermarket-windshield'
+      path: '/es/learn/oem-vs-aftermarket-windshield'
+      fullPath: '/es/learn/oem-vs-aftermarket-windshield'
+      preLoaderRoute: typeof EsLearnOemVsAftermarketWindshieldRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/learn/new-windshield-cure-time': {
+      id: '/es/learn/new-windshield-cure-time'
+      path: '/es/learn/new-windshield-cure-time'
+      fullPath: '/es/learn/new-windshield-cure-time'
+      preLoaderRoute: typeof EsLearnNewWindshieldCureTimeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/learn/mobile-auto-glass-service-explained': {
+      id: '/es/learn/mobile-auto-glass-service-explained'
+      path: '/es/learn/mobile-auto-glass-service-explained'
+      fullPath: '/es/learn/mobile-auto-glass-service-explained'
+      preLoaderRoute: typeof EsLearnMobileAutoGlassServiceExplainedRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/learn/insurance-windshield-replacement-texas': {
+      id: '/es/learn/insurance-windshield-replacement-texas'
+      path: '/es/learn/insurance-windshield-replacement-texas'
+      fullPath: '/es/learn/insurance-windshield-replacement-texas'
+      preLoaderRoute: typeof EsLearnInsuranceWindshieldReplacementTexasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/learn/how-long-windshield-replacement-takes': {
+      id: '/es/learn/how-long-windshield-replacement-takes'
+      path: '/es/learn/how-long-windshield-replacement-takes'
+      fullPath: '/es/learn/how-long-windshield-replacement-takes'
+      preLoaderRoute: typeof EsLearnHowLongWindshieldReplacementTakesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/learn/hail-damage-windshield-options': {
+      id: '/es/learn/hail-damage-windshield-options'
+      path: '/es/learn/hail-damage-windshield-options'
+      fullPath: '/es/learn/hail-damage-windshield-options'
+      preLoaderRoute: typeof EsLearnHailDamageWindshieldOptionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/learn/cracked-windshield-how-long-drive': {
+      id: '/es/learn/cracked-windshield-how-long-drive'
+      path: '/es/learn/cracked-windshield-how-long-drive'
+      fullPath: '/es/learn/cracked-windshield-how-long-drive'
+      preLoaderRoute: typeof EsLearnCrackedWindshieldHowLongDriveRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/es/learn/adas-calibration-explained': {
+      id: '/es/learn/adas-calibration-explained'
+      path: '/es/learn/adas-calibration-explained'
+      fullPath: '/es/learn/adas-calibration-explained'
+      preLoaderRoute: typeof EsLearnAdasCalibrationExplainedRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -922,6 +1807,10 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   PrivacyRoute: PrivacyRoute,
   TermsRoute: TermsRoute,
+  EsAboutRoute: EsAboutRoute,
+  EsContactRoute: EsContactRoute,
+  EsPrivacyRoute: EsPrivacyRoute,
+  EsTermsRoute: EsTermsRoute,
   LearnAdasCalibrationExplainedRoute: LearnAdasCalibrationExplainedRoute,
   LearnCrackedWindshieldHowLongDriveRoute:
     LearnCrackedWindshieldHowLongDriveRoute,
@@ -967,9 +1856,60 @@ const rootRouteChildren: RootRouteChildren = {
   ServicesSunroofGlassRepairRoute: ServicesSunroofGlassRepairRoute,
   ServicesWindshieldRepairRoute: ServicesWindshieldRepairRoute,
   ServicesWindshieldReplacementRoute: ServicesWindshieldReplacementRoute,
+  EsIndexRoute: EsIndexRoute,
   LearnIndexRoute: LearnIndexRoute,
   LocationsIndexRoute: LocationsIndexRoute,
   ServicesIndexRoute: ServicesIndexRoute,
+  EsLearnAdasCalibrationExplainedRoute: EsLearnAdasCalibrationExplainedRoute,
+  EsLearnCrackedWindshieldHowLongDriveRoute:
+    EsLearnCrackedWindshieldHowLongDriveRoute,
+  EsLearnHailDamageWindshieldOptionsRoute:
+    EsLearnHailDamageWindshieldOptionsRoute,
+  EsLearnHowLongWindshieldReplacementTakesRoute:
+    EsLearnHowLongWindshieldReplacementTakesRoute,
+  EsLearnInsuranceWindshieldReplacementTexasRoute:
+    EsLearnInsuranceWindshieldReplacementTexasRoute,
+  EsLearnMobileAutoGlassServiceExplainedRoute:
+    EsLearnMobileAutoGlassServiceExplainedRoute,
+  EsLearnNewWindshieldCureTimeRoute: EsLearnNewWindshieldCureTimeRoute,
+  EsLearnOemVsAftermarketWindshieldRoute:
+    EsLearnOemVsAftermarketWindshieldRoute,
+  EsLearnQualityAutoGlassInstallerSignsRoute:
+    EsLearnQualityAutoGlassInstallerSignsRoute,
+  EsLearnSideWindowReplacementProcessRoute:
+    EsLearnSideWindowReplacementProcessRoute,
+  EsLearnTexasWindshieldLawsRoute: EsLearnTexasWindshieldLawsRoute,
+  EsLearnWhySomeClaimsNotFullyCoveredRoute:
+    EsLearnWhySomeClaimsNotFullyCoveredRoute,
+  EsLearnWindshieldRepairVsReplacementRoute:
+    EsLearnWindshieldRepairVsReplacementRoute,
+  EsLearnWindshieldReplacementCostDallasRoute:
+    EsLearnWindshieldReplacementCostDallasRoute,
+  EsLearnWindshieldWiperIssuesAfterReplacementRoute:
+    EsLearnWindshieldWiperIssuesAfterReplacementRoute,
+  EsLocationsCarrolltonRoute: EsLocationsCarrolltonRoute,
+  EsLocationsDallasRoute: EsLocationsDallasRoute,
+  EsLocationsFriscoRoute: EsLocationsFriscoRoute,
+  EsLocationsGarlandRoute: EsLocationsGarlandRoute,
+  EsLocationsIrvingRoute: EsLocationsIrvingRoute,
+  EsLocationsLewisvilleRoute: EsLocationsLewisvilleRoute,
+  EsLocationsMckinneyRoute: EsLocationsMckinneyRoute,
+  EsLocationsMesquiteRoute: EsLocationsMesquiteRoute,
+  EsLocationsPlanoRoute: EsLocationsPlanoRoute,
+  EsLocationsRichardsonRoute: EsLocationsRichardsonRoute,
+  EsServicesAdasCalibrationRoute: EsServicesAdasCalibrationRoute,
+  EsServicesBackWindowReplacementRoute: EsServicesBackWindowReplacementRoute,
+  EsServicesClassicCarGlassRoute: EsServicesClassicCarGlassRoute,
+  EsServicesCommercialFleetGlassRoute: EsServicesCommercialFleetGlassRoute,
+  EsServicesMobileAutoGlassRoute: EsServicesMobileAutoGlassRoute,
+  EsServicesSameDayServiceRoute: EsServicesSameDayServiceRoute,
+  EsServicesSideWindowReplacementRoute: EsServicesSideWindowReplacementRoute,
+  EsServicesSunroofGlassRepairRoute: EsServicesSunroofGlassRepairRoute,
+  EsServicesWindshieldRepairRoute: EsServicesWindshieldRepairRoute,
+  EsServicesWindshieldReplacementRoute: EsServicesWindshieldReplacementRoute,
+  EsLearnIndexRoute: EsLearnIndexRoute,
+  EsLocationsIndexRoute: EsLocationsIndexRoute,
+  EsServicesIndexRoute: EsServicesIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

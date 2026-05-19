@@ -1,14 +1,33 @@
 import { Phone, Mail } from "lucide-react";
+import { useLocation } from "@tanstack/react-router";
 
 import { siteConfig } from "@/config/site";
 import { services } from "@/data/services";
 import { cities } from "@/data/cities";
+import { detectLocale, localizedHref, t } from "@/lib/i18n";
 
 const MAP_EMBED_SRC =
   "https://www.google.com/maps?q=Dallas,TX&z=9&output=embed";
 
+const SERVICE_SHORT_ES: Record<string, string> = {
+  "windshield-replacement": "Reemplazo de Parabrisas",
+  "windshield-repair": "Reparación de Astillas y Grietas",
+  "side-window-replacement": "Reemplazo de Ventana Lateral",
+  "back-window-replacement": "Reemplazo de Ventana Trasera",
+  "sunroof-glass-repair": "Reparación de Quemacocos",
+  "adas-calibration": "Calibración ADAS",
+  "mobile-auto-glass": "Servicio Móvil",
+  "same-day-service": "Servicio el Mismo Día",
+  "commercial-fleet-glass": "Flota Comercial",
+  "classic-car-glass": "Vidrio para Carros Clásicos",
+};
+
 export function SiteFooter() {
   const year = new Date().getFullYear();
+  const location = useLocation();
+  const locale = detectLocale(location.pathname);
+  const tx = (k: Parameters<typeof t>[1]) => t(locale, k);
+  const link = (p: string) => localizedHref(p, locale);
 
   return (
     <footer className="border-t border-border bg-secondary/30">
@@ -17,11 +36,15 @@ export function SiteFooter() {
           {/* Column 1 — Service Area Map */}
           <div>
             <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-foreground">
-              Service Area
+              {tx("footer_service_area")}
             </p>
             <div className="overflow-hidden rounded-md border border-border bg-background">
               <iframe
-                title="DFW metro service area map"
+                title={
+                  locale === "es"
+                    ? "Mapa del área de servicio en el metro DFW"
+                    : "DFW metro service area map"
+                }
                 src={MAP_EMBED_SRC}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
@@ -29,7 +52,7 @@ export function SiteFooter() {
               />
             </div>
             <p className="mt-2 text-xs text-muted-foreground">
-              Service area: DFW Metro — 10 cities
+              {tx("footer_service_area_note")}
             </p>
           </div>
 
@@ -39,7 +62,7 @@ export function SiteFooter() {
               {siteConfig.brandName}
             </p>
             <p className="mt-3 text-sm text-muted-foreground">
-              Same-day mobile auto glass service across DFW
+              {tx("footer_brand_tagline")}
             </p>
             <a
               href={`tel:${siteConfig.phone.tel}`}
@@ -56,49 +79,47 @@ export function SiteFooter() {
               info@windshieldprosdallas.com
             </a>
             <ul className="mt-5 flex flex-col gap-2 text-sm">
-              <FooterLink href="/privacy">Privacy Policy</FooterLink>
-              <FooterLink href="/terms">Terms of Service</FooterLink>
+              <FooterLink href={link("/privacy")}>{tx("footer_privacy")}</FooterLink>
+              <FooterLink href={link("/terms")}>{tx("footer_terms")}</FooterLink>
             </ul>
           </div>
 
           {/* Column 3 — Service Area Coverage */}
-          <FooterColumn title="Serving DFW Metro">
+          <FooterColumn title={tx("footer_serving")}>
             {cities.map((c) => (
               <li key={c.slug}>
                 <a
-                  href={`/locations/${c.slug}`}
+                  href={link(`/locations/${c.slug}`)}
                   className="text-muted-foreground transition-colors hover:text-foreground"
                 >
-                  SERVING: {c.name}, Texas
+                  {tx("footer_serving_prefix")} {c.name}, Texas
                 </a>
               </li>
             ))}
           </FooterColumn>
 
           {/* Column 4 — Quick Links */}
-          <FooterColumn title="Quick Links">
-            <FooterLink href="/">Home</FooterLink>
-            <FooterLink href="/services">Services</FooterLink>
+          <FooterColumn title={tx("footer_quick_links")}>
+            <FooterLink href={link("/")}>{tx("footer_home")}</FooterLink>
+            <FooterLink href={link("/services")}>{tx("footer_services")}</FooterLink>
             {services.map((s) => (
-              <FooterLink key={s.slug} href={`/services/${s.slug}`}>
-                {s.shortName}
+              <FooterLink key={s.slug} href={link(`/services/${s.slug}`)}>
+                {locale === "es"
+                  ? SERVICE_SHORT_ES[s.slug] ?? s.shortName
+                  : s.shortName}
               </FooterLink>
             ))}
-            <FooterLink href="/locations">Locations</FooterLink>
-            <FooterLink href="/learn">Learn</FooterLink>
-            <FooterLink href="/contact">Contact</FooterLink>
-            <FooterLink href="/about">About</FooterLink>
+            <FooterLink href={link("/locations")}>{tx("footer_locations")}</FooterLink>
+            <FooterLink href={link("/learn")}>{tx("footer_learn")}</FooterLink>
+            <FooterLink href={link("/contact")}>{tx("footer_contact")}</FooterLink>
+            <FooterLink href={link("/about")}>{tx("footer_about")}</FooterLink>
           </FooterColumn>
         </div>
 
         <div className="mt-12 border-t border-border pt-6">
-          <p className="text-xs text-muted-foreground">
-            Dallas Windshield and Auto Glass Pros shares information with
-            local, licensed, and insured auto glass vendors who will reach out
-            and contact you the consumer with the information provided here.
-          </p>
+          <p className="text-xs text-muted-foreground">{tx("footer_disclosure")}</p>
           <p className="mt-3 text-xs text-muted-foreground">
-            © {year} {siteConfig.brandName}. All rights reserved.
+            © {year} {siteConfig.brandName}. {tx("footer_rights")}
           </p>
         </div>
       </div>

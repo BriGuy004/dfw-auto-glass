@@ -1,8 +1,10 @@
 import { useForm, ValidationError } from "@formspree/react";
 import { Phone } from "lucide-react";
+import { useLocation } from "@tanstack/react-router";
 
 import { siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
+import { detectLocale, t } from "@/lib/i18n";
 import { FreeInstantQuoteBanner } from "@/components/FreeInstantQuoteBanner";
 
 interface QuoteFormProps {
@@ -12,6 +14,9 @@ interface QuoteFormProps {
 
 export function QuoteForm({ source, compact = false }: QuoteFormProps) {
   const [state, handleSubmit] = useForm(siteConfig.formspree.formId);
+  const location = useLocation();
+  const locale = detectLocale(location.pathname);
+  const tx = (k: Parameters<typeof t>[1]) => t(locale, k);
 
   if (state.succeeded) {
     return (
@@ -21,21 +26,24 @@ export function QuoteForm({ source, compact = false }: QuoteFormProps) {
           compact ? "p-5" : "p-6 md:p-8",
         )}
       >
-        <h3 className="text-xl font-bold">Thanks — we got it.</h3>
+        <h3 className="text-xl font-bold">{tx("form_success_heading")}</h3>
         <p className="mt-3 text-sm text-muted-foreground">
-          A local Dallas auto glass operator will text you within 5 minutes.
-          Please keep your phone handy. If urgent, call{" "}
+          {tx("form_success_body_pre")}
           <a
             href={`tel:${siteConfig.phone.tel}`}
             className="font-semibold text-foreground underline"
           >
             {siteConfig.phone.display}
-          </a>{" "}
-          directly.
+          </a>
+          {tx("form_success_body_post")}
         </p>
       </div>
     );
   }
+
+  // Subject prefix stays English so the lead-routing inbox keeps a consistent
+  // searchable subject across both languages; locale is appended for triage.
+  const subject = `New Lead - Dallas Windshield and Auto Glass Pros - ${source} [${locale}]`;
 
   return (
     <div
@@ -47,16 +55,13 @@ export function QuoteForm({ source, compact = false }: QuoteFormProps) {
       <FreeInstantQuoteBanner className="mx-auto mb-5 block w-full max-w-sm" />
 
       <p className="text-xs italic text-muted-foreground">
-        <span className="text-red-500">*</span> indicates required
+        <span className="text-red-500">*</span> {tx("form_required")}
       </p>
 
       <form onSubmit={handleSubmit} className="mt-3 grid gap-3">
         <input type="hidden" name="source" value={source} />
-        <input
-          type="hidden"
-          name="_subject"
-          value={`New Lead - Dallas Windshield and Auto Glass Pros - ${source}`}
-        />
+        <input type="hidden" name="locale" value={locale} />
+        <input type="hidden" name="_subject" value={subject} />
         {/* Honeypot — hidden from real users, often filled in by bots */}
         <input
           type="text"
@@ -70,7 +75,7 @@ export function QuoteForm({ source, compact = false }: QuoteFormProps) {
         <div className="grid gap-3 sm:grid-cols-2">
           <Field>
             <Label htmlFor={`firstName-${source}`} required>
-              First name
+              {tx("form_first_name")}
             </Label>
             <input
               id={`firstName-${source}`}
@@ -80,10 +85,15 @@ export function QuoteForm({ source, compact = false }: QuoteFormProps) {
               autoComplete="given-name"
               className={inputClass}
             />
-            <ValidationError prefix="First name" field="firstName" errors={state.errors} className="text-xs text-destructive" />
+            <ValidationError
+              prefix={tx("form_first_name")}
+              field="firstName"
+              errors={state.errors}
+              className="text-xs text-destructive"
+            />
           </Field>
           <Field>
-            <Label htmlFor={`lastName-${source}`}>Last name</Label>
+            <Label htmlFor={`lastName-${source}`}>{tx("form_last_name")}</Label>
             <input
               id={`lastName-${source}`}
               name="lastName"
@@ -91,13 +101,18 @@ export function QuoteForm({ source, compact = false }: QuoteFormProps) {
               autoComplete="family-name"
               className={inputClass}
             />
-            <ValidationError prefix="Last name" field="lastName" errors={state.errors} className="text-xs text-destructive" />
+            <ValidationError
+              prefix={tx("form_last_name")}
+              field="lastName"
+              errors={state.errors}
+              className="text-xs text-destructive"
+            />
           </Field>
         </div>
 
         <Field>
           <Label htmlFor={`phone-${source}`} required>
-            Phone
+            {tx("form_phone")}
           </Label>
           <input
             id={`phone-${source}`}
@@ -105,30 +120,40 @@ export function QuoteForm({ source, compact = false }: QuoteFormProps) {
             type="tel"
             required
             autoComplete="tel"
-            placeholder="(214) 555-0100"
+            placeholder={tx("form_phone_placeholder")}
             className={inputClass}
           />
-          <ValidationError prefix="Phone" field="phone" errors={state.errors} className="text-xs text-destructive" />
+          <ValidationError
+            prefix={tx("form_phone")}
+            field="phone"
+            errors={state.errors}
+            className="text-xs text-destructive"
+          />
         </Field>
 
         <Field>
           <Label htmlFor={`vehicle-${source}`} required>
-            Vehicle
+            {tx("form_vehicle")}
           </Label>
           <input
             id={`vehicle-${source}`}
             name="vehicle"
             type="text"
             required
-            placeholder="Year, Make, Model (e.g. 2018 Honda Civic)"
+            placeholder={tx("form_vehicle_placeholder")}
             className={inputClass}
           />
-          <ValidationError prefix="Vehicle" field="vehicle" errors={state.errors} className="text-xs text-destructive" />
+          <ValidationError
+            prefix={tx("form_vehicle")}
+            field="vehicle"
+            errors={state.errors}
+            className="text-xs text-destructive"
+          />
         </Field>
 
         <Field>
           <Label htmlFor={`zip-${source}`} required>
-            ZIP code
+            {tx("form_zip")}
           </Label>
           <input
             id={`zip-${source}`}
@@ -138,26 +163,36 @@ export function QuoteForm({ source, compact = false }: QuoteFormProps) {
             inputMode="numeric"
             pattern="[0-9]{5}"
             maxLength={5}
-            placeholder="75201"
+            placeholder={tx("form_zip_placeholder")}
             autoComplete="postal-code"
             className={inputClass}
           />
-          <ValidationError prefix="ZIP" field="zip" errors={state.errors} className="text-xs text-destructive" />
+          <ValidationError
+            prefix="ZIP"
+            field="zip"
+            errors={state.errors}
+            className="text-xs text-destructive"
+          />
         </Field>
 
         <Field>
           <Label htmlFor={`damage-${source}`} required>
-            Damage description
+            {tx("form_damage")}
           </Label>
           <textarea
             id={`damage-${source}`}
             name="damage"
             required
             rows={3}
-            placeholder="Where on the windshield? Chip, crack, or full break? Approximate size?"
+            placeholder={tx("form_damage_placeholder")}
             className={cn(inputClass, "resize-y")}
           />
-          <ValidationError prefix="Damage" field="damage" errors={state.errors} className="text-xs text-destructive" />
+          <ValidationError
+            prefix={tx("form_damage")}
+            field="damage"
+            errors={state.errors}
+            className="text-xs text-destructive"
+          />
         </Field>
 
         <ValidationError errors={state.errors} className="text-sm text-destructive" />
@@ -167,11 +202,11 @@ export function QuoteForm({ source, compact = false }: QuoteFormProps) {
           disabled={state.submitting}
           className="mt-1 w-full rounded-md bg-primary px-4 py-3 text-base font-semibold text-primary-foreground shadow transition hover:bg-primary/90 disabled:cursor-not-allowed disabled:opacity-60"
         >
-          {state.submitting ? "Sending…" : "Get My Quote"}
+          {state.submitting ? tx("form_submitting") : tx("form_submit")}
         </button>
 
         <p className="mt-1 text-center text-xs text-muted-foreground">
-          We connect you with a vetted local Dallas auto glass operator.
+          {tx("form_routing_note")}
         </p>
 
         <a
@@ -179,7 +214,7 @@ export function QuoteForm({ source, compact = false }: QuoteFormProps) {
           className="mt-2 inline-flex items-center justify-center gap-2 rounded-md border border-border bg-background px-4 py-2 text-sm font-semibold text-foreground hover:bg-accent"
         >
           <Phone className="h-4 w-4" />
-          Prefer to call? {siteConfig.phone.display}
+          {tx("form_prefer_call")} {siteConfig.phone.display}
         </a>
       </form>
     </div>

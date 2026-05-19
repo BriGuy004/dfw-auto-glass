@@ -1,19 +1,32 @@
+import { useLocation } from "@tanstack/react-router";
+import { detectLocale, t } from "@/lib/i18n";
+
 interface FreeInstantQuoteBannerProps {
   className?: string;
 }
 
 // Inline SVG. Speech-bubble card with a stacked shadow layer, green outline,
-// "FREE INSTANT QUOTE" + "ENTER YOUR INFO BELOW", chunky downward chevron.
+// localized headline + subhead, chunky downward chevron.
 export function FreeInstantQuoteBanner({
   className,
 }: FreeInstantQuoteBannerProps) {
   const green = "#16a34a";
   const greenDeep = "#15803d";
+  const location = useLocation();
+  const locale = detectLocale(location.pathname);
+  const headline = t(locale, "quote_banner_headline");
+  const subhead = t(locale, "quote_banner_subhead");
+  const aria = t(locale, "quote_banner_aria");
+
+  // Spanish headline is significantly longer ("COTIZACIÓN GRATIS AL INSTANTE"
+  // ~30 chars vs "FREE INSTANT QUOTE" 18 chars) — shrink it so it fits.
+  const headlineSize = locale === "es" ? 30 : 40;
+  const subheadSize = locale === "es" ? 16 : 18;
 
   return (
     <svg
       role="img"
-      aria-label="Free instant quote — enter your info below"
+      aria-label={aria}
       viewBox="0 0 600 220"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
@@ -50,12 +63,12 @@ export function FreeInstantQuoteBanner({
         y="74"
         textAnchor="middle"
         fontFamily="Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
-        fontSize="40"
+        fontSize={headlineSize}
         fontWeight="800"
         letterSpacing="1"
         fill={green}
       >
-        FREE INSTANT QUOTE
+        {headline}
       </text>
 
       {/* Subhead */}
@@ -64,12 +77,12 @@ export function FreeInstantQuoteBanner({
         y="112"
         textAnchor="middle"
         fontFamily="Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
-        fontSize="18"
+        fontSize={subheadSize}
         fontWeight="600"
         letterSpacing="3"
         fill={green}
       >
-        ENTER YOUR INFO BELOW
+        {subhead}
       </text>
 
       {/* Downward chevron arrow — chunky V, bottom-right of card */}

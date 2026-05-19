@@ -4,16 +4,17 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
+  useLocation,
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
 
 import appCss from "../styles.css?url";
-import { buildSeo } from "@/lib/seo";
 import { buildLocalBusinessSchema } from "@/lib/schema";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { StickyMobileCallBar } from "@/components/StickyMobileCallBar";
+import { detectLocale } from "@/lib/i18n";
 
 function NotFoundComponent() {
   return (
@@ -73,18 +74,27 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
-  head: () => {
-    const seo = buildSeo({ schema: [buildLocalBusinessSchema()] });
-    return {
-      meta: [{ charSet: "utf-8" }, ...seo.meta],
-      links: [
-        ...seo.links,
-        { rel: "stylesheet", href: appCss },
-        { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
-      ],
-      scripts: seo.scripts,
-    };
-  },
+  // Root-level head emits only site-wide bits (charset, default viewport,
+  // global stylesheet, favicon, LocalBusiness schema). Per-page canonical,
+  // hreflang, OG, and Twitter tags come from each route's own buildSeo call
+  // — otherwise canonical/hreflang would duplicate.
+  head: () => ({
+    meta: [
+      { charSet: "utf-8" },
+      { name: "viewport", content: "width=device-width, initial-scale=1" },
+      { name: "theme-color", content: "#1e40af" },
+    ],
+    links: [
+      { rel: "stylesheet", href: appCss },
+      { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify(buildLocalBusinessSchema()),
+      },
+    ],
+  }),
   shellComponent: RootShell,
   component: RootComponent,
   notFoundComponent: NotFoundComponent,
@@ -92,8 +102,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 });
 
 function RootShell({ children }: { children: React.ReactNode }) {
+  const location = useLocation();
+  const locale = detectLocale(location.pathname);
+  const htmlLang = locale === "es" ? "es-MX" : "en";
   return (
-    <html lang="en">
+    <html lang={htmlLang}>
       <head>
         <HeadContent />
       </head>
