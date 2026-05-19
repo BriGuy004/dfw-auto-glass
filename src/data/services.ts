@@ -93,12 +93,12 @@ export const services: ServiceData[] = [
     slug: "same-day-service",
     name: "Same-Day Service",
     shortName: "Same-Day Service",
-    h1: "Dallas Same-Day Auto Glass Service",
-    title: "Same-Day Auto Glass Dallas, TX | Emergency Service",
+    h1: "Same-Day Auto Glass Service in Dallas-Fort Worth",
+    title: "Same-Day Auto Glass Service in Dallas-Fort Worth",
     description:
-      "Same-day windshield replacement and repair in Dallas. Emergency auto glass service when you need it now. Mobile dispatch across DFW.",
+      "Same-day windshield replacement, repair, and ADAS recalibration across DFW. Mobile service to your home or workplace, often within 2-4 hours. Call (972) 833-8883.",
     excerpt: "Cracked windshield this morning? We can have it replaced this afternoon.",
-    placeholder: true,
+    placeholder: false,
   },
   {
     slug: "commercial-fleet-glass",
