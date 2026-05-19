@@ -1,12 +1,11 @@
 import { siteConfig } from "@/config/site";
 import type { Locale } from "@/lib/i18n";
 
-// Brand suffix is brandShort (22 chars); fall back to brandAbbr if the full
-// version still pushes the title past ~65 chars.
+// Always suffix the page title with brandShort (22 chars). Per-route titles
+// own keeping themselves within Google's ~60-char target — see the title-
+// length audit if any page starts getting truncated.
 function buildTitle(title: string): string {
-  const full = `${title} | ${siteConfig.brandShort}`;
-  if (full.length <= 65) return full;
-  return `${title} | ${siteConfig.brandAbbr}`;
+  return `${title} | ${siteConfig.brandShort}`;
 }
 
 interface SeoProps {
