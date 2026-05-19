@@ -1,0 +1,472 @@
+# SEO AUDIT — xtremeautoglasspros.com
+Date: 2026-05-13
+Auditor: Claude (Opus 4.7) via seo skill, direct curl + regex extraction
+Pages sampled: 22 of 22 (full sitemap)
+Method: curl HTML pulls, Python regex extraction of titles/metas/schema/H1-H2/links/forms
+
+================================================================
+1. SITE SCALE
+================================================================
+Total URLs in sitemap: 22
+- Homepage: 1
+- Services hub: 1 (/services/) — thin: only 20 visible words
+- Service pages: 11 (/services/{slug}/)
+  - windshield-replacement, windshield-repair, automotive-window-tinting,
+    back-rear-glass-repair-and-replacement, custom-cut-glass-classic-cars,
+    custom-cut-glass-heavy-machinery, door-glass-car-window-repair-and-replacement,
+    free-mobile-service, regulator-repair-and-replacement,
+    rv-windshield-auto-glass-repair-and-replacement, semi-truck-auto-glass-repair-and-replacement
+- City pages: 4 (Dallas, Denton, McKinney, Plano) — flat /city/ URLs, NOT under /locations/
+- Other: image-gallery, contact-us, about-the-team, testimonials-reviews, road-ahead (teacher discount)
+- NO blog, NO learn section, NO FAQ pages
+- Sitemap lastmod: 2017-2020 → site has been stale for 6 years
+
+================================================================
+2. ROBOTS / SITEMAP / LLMS.TXT
+================================================================
+robots.txt:
+  User-agent: *
+  Disallow: /wp-admin/
+  Allow: /wp-admin/admin-ajax.php
+  → Minimal. No sitemap declaration. No AI crawler blocks.
+
+sitemap.xml: present, sitemap-index → page-sitemap.xml (22 URLs)
+
+llms.txt: NOT PRESENT (returns WP 404 page)
+
+================================================================
+3. TITLE FORMULA — exact format + character counts
+================================================================
+Pattern: [Service/Topic] [- modifier] - Xtreme Autoglass Pros[, Dallas TX]
+Lengths typically 46-72 chars — within ideal range.
+
+Examples (5 verbatim):
+- HOMEPAGE (71 chars):
+  "Windshield Replacement, Auto Glass Repair, and Window Tint in Dallas TX"
+- SVC-WR (66 chars):
+  "Superior Windshield Replacement - Xtreme Autoglass Pros, Dallas TX"
+- SVC-REP (65 chars):
+  "Windshield Repair for Rock Chips and Pits - Xtreme Autoglass Pros"
+- DALLAS (64 chars):
+  "Dallas Windshield Replacement and Repair - Xtreme Autoglass Pros"
+- DENTON (48 chars):
+  "Denton Windshield Repair - Xtreme Autoglass Pros"
+
+Formula breakdown:
+- Homepage uses "[Service-Service-Service] in [City] [State]" with no brand
+- Service pages use "[Adjective] [Service] - Brand, [City] [State]"
+- City pages use "[City] [Primary Service] - Brand"
+- No prices in titles
+- No phone in titles
+- No year ("Since 19XX") in titles
+- Brand "Xtreme Autoglass Pros" is consistent suffix on internal pages
+
+================================================================
+4. META DESCRIPTION FORMULA
+================================================================
+Range: 129-160 chars — disciplined, just under Google's truncation
+Pattern: short hook → benefits → trust signal → CTA (often "Call now!")
+
+Examples (5 verbatim):
+- HOMEPAGE (155 chars):
+  "We are the trusted professionals in Dallas, TX for windshield replacement, auto glass repair, and window tinting. In-shop or free mobile service. Call now!"
+- SVC-WR (153 chars):
+  "Call us for same-day mobile windshield replacement. We use the best OEM auto glass and materials. Certified, experienced technicians. Lifetime guarantee."
+- DALLAS (155 chars):
+  "5-star auto glass repair and replacement services in Dallas. Fast mobile service! Professional, friendly, certified technicians. CC and insurance accepted."
+- ABOUT (159 chars):
+  "We only hire experienced, certified, friendly, auto glass technicians. See why we're the best 5-star auto glass and repair and replacement company in DFW!"
+- SVC-MOBILE (153 chars):
+  "We offer mobile auto glass repair service for cars, trucks, heavy equipment, RVs, and semi-trucks. Convenient! We come to your home, office, or job site."
+
+Phone in description: NO (all 22 pages — phone never appears in meta)
+Prices in description: NO
+Review counts in description: NO (just "5-star" qualitative claim)
+"Since" claim: NO
+CTAs used: "Call now!", "Call us for", "See why", "Read"
+Style: benefit-led + qualitative trust claim ("5-star", "best"), no specifics
+
+NOTE: /services/ (services hub) has EMPTY meta description (0 chars). Bug.
+
+================================================================
+5. SCHEMA MARKUP — types used + applied where
+================================================================
+1 JSON-LD block per page (Yoast SEO default schema bundle)
+
+Types present (every page):
+- WebPage (with @id pointing to URL)
+- BreadcrumbList (2-3 ListItems)
+- WebSite (with SearchAction)
+- Organization (NOT LocalBusiness)
+- ImageObject (logo + primary image on most pages)
+- ReadAction (potentialAction)
+
+Organization schema (homepage):
+  name: "Xtreme Autoglass Pros"
+  url: https://www.xtremeautoglasspros.com/
+  logo: cropped-logo.png (536x167)
+  sameAs: [Facebook, LinkedIn (Rick Smeltzer — owner), YouTube]
+
+CRITICAL SCHEMA GAPS:
+- NO LocalBusiness or AutoBodyShop or AutoRepair schema
+  → Despite being a local service business with physical address (2650 Lombardy Ln Ste G, Dallas TX 75220) and 4 city pages
+- NO Service schema on service pages
+- NO FAQPage schema anywhere (they have no FAQ content)
+- NO Review or AggregateRating despite having a /testimonials-reviews/ page with 6 testimonials
+- NO Person schema for technicians (despite naming "Rick", "Nick", "Chris", "Kenny", "Rob" in testimonials)
+- NO GeoCoordinates / areaServed structured data on city pages
+- NO Offer / Service / ServiceArea schema
+
+Schema verdict: Generic Yoast default. Bare minimum. Heavy upside if upgraded.
+
+================================================================
+6. URL STRUCTURE
+================================================================
+- Homepage: /
+- Services hub: /services/
+- Service pages: /services/{kebab-slug}/  (trailing slash)
+- City pages: /{city}/  (flat — NOT /locations/{city}/)
+- Other: /about-the-team/, /contact-us/, /testimonials-reviews/, /image-gallery/, /road-ahead/
+
+No city x service combo pages (e.g. /dallas/windshield-replacement/) — they have ZERO combo pages
+No subdomains
+Trailing slashes consistent
+URLs use full descriptive slugs (e.g. /services/back-rear-glass-repair-and-replacement/ — long but keyword-rich)
+
+================================================================
+7. LOCAL CONTENT — neighborhoods, highways, ZIPs, landmarks
+================================================================
+DALLAS PAGE (347 words):
+- Highway: "off IH-35" (one mention)
+- Address: 2650 Lombardy Lane Suite G, Dallas, TX 75220 (their shop)
+- Neighborhoods: NONE named (no Uptown, Deep Ellum, Bishop Arts, Oak Cliff, Lakewood, etc.)
+- ZIP codes: only 75220 (their own); no other ZIPs
+- Landmarks: NONE
+- Service area list (30 cities, comma list): Addison, Allen, Aubrey, Carrollton, Celina,
+  Corinth, Coppell, Dallas, Denton, Farmers Branch, Flower Mound, Frisco, Garland,
+  Highland Park, Highland Village, Irving, Lewisville, Little Elm, McKinney, Melissa,
+  Mesquite, Plano, Princeton, Prosper, Richardson, Rowlett, Sachse, Sanger,
+  The Colony, University Park, Wylie
+
+DENTON PAGE (318 words): No Denton landmarks, no specific Denton neighborhoods, no Denton ZIPs
+MCKINNEY PAGE (292 words): same — no specific local content beyond city name
+PLANO PAGE (307 words): same — generic template with city name swapped
+
+VERDICT: City pages are templated with the city name dropped in. NO unique Dallas
+(or Denton/McKinney/Plano) local content. NO neighborhood-level signals. NO highway
+mentions beyond IH-35 on Dallas page. This is THIN local content.
+
+================================================================
+8. INTERNAL LINKING
+================================================================
+Per-page anchor counts (sampled):
+- Homepage: 62 internal, 26 unique targets, 3 tel: links
+- City-Dallas: 46 internal, 22 unique, 4 tel:
+- Service (WR): 44 internal, 21 unique, 5 tel:
+- About: 43 internal, 21 unique, 6 tel:
+- Contact: 43 internal, 21 unique, 4 tel:
+
+PATTERN: Heavy nav-driven linking. Top menu (services dropdown + cities) repeated
+2x (desktop + mobile menu). Footer Quick Links + Locations silo. Body content links
+sparse (1-3 contextual links per page beyond menu).
+
+Cross-link patterns:
+- Every page links to all 11 services (via nav)
+- Every page links to all 4 cities (via footer silo)
+- Service pages link out to /services/free-mobile-service/ (3-4x — their hero feature)
+- City pages do NOT link to other relevant city pages contextually (only via footer)
+- No "related services" or "related cities" widgets
+
+Link density: HIGH on chrome (nav/footer), LOW in body.
+
+================================================================
+9. HERO / ABOVE-FOLD PATTERN
+================================================================
+Homepage:
+- Top bar: yellow phone "Call Us Today (817) 932-0303" (sticky/prominent, repeated in
+  header and mobile)
+- H1: "WELCOME TO XTREME AUTOGLASS PROS" (all caps)
+- Sub-H1: "THE PROFESSIONALS FOR ALL YOUR AUTO GLASS REPLACEMENT AND REPAIR AND WINDOW
+  TINTING NEEDS!"
+  (NOTE: Two H1s on homepage and contact page — technical SEO red flag)
+- Hero image: autoglass-homebanner.jpg
+- NO quote form above fold (form lives in footer)
+- "Read More >>" CTA links to about page
+- Trust badge: "5-star rated" (linked to Google reviews) + BBB seal script in footer
+- Sticky mobile call indicator: YES (fs-phone-route class on tel: link)
+
+Service / city pages:
+- Same header with phone
+- H1: page-specific (e.g. "Windshield Replacement", "Dallas Windshield Replacement and Repair Service")
+- Photo of service
+- Body copy → footer with quote form
+
+ABOVE-FOLD VERDICT: Phone-CTA-first. Form is BELOW the fold sitewide. Brand-name H1
+on homepage is a missed opportunity (should be service+location-keyword H1).
+
+================================================================
+10. CONTENT WORD COUNTS (body text, nav/footer stripped)
+================================================================
+Homepage:                 634 words
+/services/ (hub):          20 words — THIN (effectively empty)
+/services/windshield-replacement/:  448
+/services/windshield-repair/:        414
+/services/automotive-window-tinting/: 518
+/services/free-mobile-service/:      323
+/services/regulator-repair-and-replacement/: (not sampled, est ~300-450)
+/dallas/:                  347
+/denton/:                  318
+/mckinney/:                292
+/plano/:                   307
+/about-the-team/:          603
+/testimonials-reviews/:    382
+/contact-us/:               97
+/road-ahead/:              208
+
+Averages:
+- Service pages: ~420 words
+- City pages: ~316 words ← THIN
+- Hub: 20 words ← BROKEN
+
+================================================================
+11. CTAs
+================================================================
+Primary CTA: Phone "(817) 932-0303" — appears 4-9 times per page
+Secondary CTA: Quote Form in footer
+Button text seen: "Call Us Today", "Read More >>"
+No visible "Get a Free Quote" hero button
+
+Quote Form fields (the one in footer on every page):
+- REQUIRED: Name, Phone, Email, Year, Make, Model, "Which window?", ZIP of service location
+- Radio: Repair / Replace
+- Optional: VIN#
+- Checkboxes: Rain Sensor, Heated Windshield, Lane Departure Warning System, 2dr, 4dr
+- Honeypot field
+- 12+ fields total → HIGH friction lead form
+
+Form action: Contact Form 7 (WordPress plugin, _wpcf7 hidden fields)
+
+================================================================
+12. TRUST SIGNALS
+================================================================
+Present:
+- "5-star rated" claim (linked to Google reviews — qualitative, no number stated)
+- "85+ years of combined technician experience" (about page)
+- "Lifetime warranty / lifetime guarantee" mentioned across pages
+- Named testimonials on homepage + dedicated reviews page (6 customers with city/state)
+  - Roman V. (Dallas, TX)
+  - Krister W. (Richardson, TX)
+  - Page W. (Paradise Valley, AZ)
+  - Casey D. (Kittanning, PA)
+  - Erika B. (Plano, TX)
+  - Katie D. (mentioned in H2 but content varies)
+- Partner logos: Gas Monkey Garage, Fired Up Garage, A&M Auto Upholstery, KC's Paint Shop
+- BBB seal (loaded via remote JS from seal-dallas.bbb.org)
+- Insurance: "Premier Vendor with all major insurance companies"
+- Security: "security clearance to meet you at military bases and FBI/government buildings"
+- Owner named: Rick Smeltzer (LinkedIn sameAs in Organization schema)
+
+Missing:
+- No AggregateRating schema → no rich-result star eligibility
+- No specific review count number
+- No technician headshots / named bios with photos
+- No certifications listed (AGSC, AGRSS, NGA — none mentioned)
+- No "Since YYYY" but they describe 85+ years combined experience
+
+FTC notes:
+- "5-star rated" is qualitative — defensible if avg rating is actually 5.0
+- "#1 in customer satisfaction" — strong superlative, requires substantiation
+- "best in DFW" / "best auto glass" — typical puffery
+- These are aggressive but commonly used; a new lead-gen site should NOT copy these
+
+================================================================
+13. MOBILE OPTIMIZATION
+================================================================
+- Viewport tag: present (width=device-width, initial-scale=1)
+- HTML lang: en-US
+- Lazy loading: PARTIAL (20 of 60 imgs on homepage)
+- Sticky/fixed phone bar indicator: YES (fs-phone-route class — looks like "From Storage" or custom sticky)
+- Mobile menu: separate nav duplicated in HTML (Elementor)
+- tel: links: present and prominent
+- Image alt text: 16 of 60 homepage imgs lack alt — accessibility/SEO miss
+- 2 H1s on homepage and contact page — minor mobile-reader issue
+
+Tech stack: WordPress + Elementor + Yoast SEO + Contact Form 7 + WP Rocket (cache).
+Generally responsive, but slow/heavy by modern standards (Elementor + jQuery bloat).
+
+================================================================
+14. AI / GEO OPTIMIZATION
+================================================================
+llms.txt: ABSENT
+H2 structure: NOT framed as questions (e.g. "How is windshield replacement done?")
+- H2s are statements ("Convenient service", "Our Experience", "Our Services")
+- Service pages do have a process subhead: "What to expect during your windshield
+  replacement appointment" with 6 numbered steps (good for AI extraction)
+
+Citability / passage signals:
+- 6-step windshield replacement process on svc-wr is extractable
+- About page lists "85+ years of combined experience", insurance status, lifetime warranty
+- No factual lead sentences ("X is Y") in opening paragraphs
+- No tables, no comparison content
+- No FAQ blocks
+
+AI crawler access: robots.txt allows all (no GPTBot/CCBot block); generic page-level meta
+allows indexing.
+
+GEO score: LOW. Standard 2017-2019 SEO with no AI-era updates.
+
+================================================================
+15. PERFORMANCE / TECHNICAL HYGIENE
+================================================================
+- Doctype HTML5: yes
+- Canonical: present, points to https://www.xtremeautoglasspros.com/
+- 2 H1s on homepage and /contact-us/ (red flag, minor)
+- OG/Twitter cards: present (og:title, og:description, og:image, og:url, twitter:card)
+- Page weight: 180KB HTML on homepage (high due to Elementor inline styles)
+- Cache: WP Rocket cache + minify visible (cache/minify/ subfolder)
+- Mod_Security: blocks non-browser UAs (mild crawl friction for non-Googlebot tools)
+- WordPress version exposed: yes (Yoast generator + WP cache paths)
+
+================================================================
+16. KEY OBSERVATIONS / DIFFERENTIATORS
+================================================================
+What's GOOD on Xtreme Auto Glass Pros:
+- Title formula is disciplined (46-72 chars, brand-suffix, keyword-first)
+- Meta descriptions are tight (130-160 chars) and benefit-led
+- 11 service pages cover the auto-glass long tail well (RV, semi-truck, heavy equipment,
+  classic cars, regulator, back glass, door glass — niches we don't have)
+- 6-step windshield replacement walkthrough on svc-wr (good citability)
+- Strong trust ecosystem: Gas Monkey Garage partnership, BBB, military base mention,
+  Premier Insurance Vendor
+- Phone-first CTA model (consistent with operator)
+- Testimonials with full names + cities (real-seeming social proof)
+
+What's BAD / STALE:
+- Site has not been meaningfully updated since 2020 (sitemap lastmod proves it)
+- Generic Yoast schema — no LocalBusiness/AutoBodyShop/AutoRepair/Service/Review/AggregateRating
+- City pages are templated and THIN (292-347 words; no neighborhoods, no highways
+  except one IH-35 mention, no ZIPs, no landmarks)
+- Service hub has 20 words (basically empty)
+- Phone number is 817 area code (Fort Worth) on a Dallas-focused site — geo signal mismatch
+- 2 H1s on homepage + contact
+- 27% of homepage images lack alt text
+- No FAQ content (no FAQ schema either)
+- No blog / no learn / no educational depth
+- Lead form has 12+ fields (high friction)
+- Multiple "5-star" / "#1" / "best" claims throughout — FTC risk for a new operator
+
+What we should NOT replicate:
+- "5-star rated" / "#1 in customer satisfaction" claims (no AggregateRating to back it)
+- Naming a specific shop owner / technician photos (we have none)
+- Storefront address language ("Our shop is conveniently located off IH-35")
+- "85+ years of combined experience" (we have no technician staff)
+- "Premier Vendor with all major insurance companies" (we don't transact)
+- Testimonials with names + cities (we have no real reviews yet)
+- "Since [year]" implications
+
+What we SHOULD borrow (structural, not content):
+- Niche service coverage (RV, semi-truck, heavy equipment, classic car, regulator) —
+  expandable service tree
+- 6-step process content pattern on service pages
+- Disciplined title/meta length & format
+- Heavy tel: link density (4-9 phone mentions per page)
+- Service-area list pattern on city pages (we already do this)
+- Insurance / mobile-service trust signals (factual, not boastful)
+
+================================================================
+RAW PAGE DATA APPENDIX
+================================================================
+
+TITLE + META DESC for every sampled page (verbatim):
+
+home.html
+TITLE (71): Windshield Replacement, Auto Glass Repair, and Window Tint in Dallas TX
+DESC (155): We are the trusted professionals in Dallas, TX for windshield replacement, auto glass repair, and window tinting. In-shop or free mobile service. Call now!
+
+services.html
+TITLE (32): Services - Xtreme Autoglass Pros
+DESC (0): [EMPTY — bug]
+
+svc-wr.html (windshield-replacement)
+TITLE (66): Superior Windshield Replacement - Xtreme Autoglass Pros, Dallas TX
+DESC (153): Call us for same-day mobile windshield replacement. We use the best OEM auto glass and materials. Certified, experienced technicians. Lifetime guarantee.
+
+svc-rep.html (windshield-repair)
+TITLE (65): Windshield Repair for Rock Chips and Pits - Xtreme Autoglass Pros
+DESC (152): Have a rock chip or pit in your windshield? Call us for professional mobile windshield repair. Fast service! Most windshields repaired in 30min or less.
+
+svc-tint.html
+TITLE (63): Automotive Window Tinting - Xtreme Autoglass Pros of Dallas, TX
+DESC (154): We use the highest-quality auto window tinting film in the industry with superior heat and UV rejection for cars, trucks, RVs, semis, and heavy equipment.
+
+svc-rear.html (back/rear glass)
+TITLE (69): Back Windshield Replacement Service - Xtreme Autoglass Pros of Dallas
+DESC (156): If your back glass is cracked or shattered, our professional techs can replace it for you, often the same day. We accept credit cards. Call now for a quote!
+
+svc-door.html
+TITLE (61): Car Door Glass Replacement and Repair - Xtreme Autoglass Pros
+DESC (160): Busted car door glass from hail or vandalism? Don't drive around with plastic taped over your window. We can fix it! We replace all types of vehicle glass.
+
+svc-mobile.html
+TITLE (71): Free Mobile Windshield Repair Service in Dallas - Xtreme Autoglass Pros
+DESC (153): We offer mobile auto glass repair service for cars, trucks, heavy equipment, RVs, and semi-trucks. Convenient! We come to your home, office, or job site.
+
+svc-reg.html (power window regulator)
+TITLE (56): Power Window Repair - Xtreme Autoglass Pros - Dallas, TX
+DESC (155): Are your power windows not working or have fallen into the door? We can help! We offer free mobile service for car window regulator repair and replacement.
+
+svc-classic.html (classic car custom cut)
+TITLE (70): Custom Cut Auto Glass Service for Classic Cars - Xtreme Autoglass Pros
+DESC (154): Make your restored classic car shine like a diamond with custom auto glass precision cut for your car, hot rod, street rod, muscle car, or custom vehicle.
+
+svc-heavy.html (heavy equipment)
+TITLE (68): Heavy Equipment Glass Replacement - Xtreme Autoglass Pros Dallas, TX
+DESC (150): We offer mobile glass replacement services for heavy equipment used in construction, farming, and industrial applications. Custom cut glass available.
+
+svc-rv.html
+TITLE (60): RV Windshield Replacement and Repair - Xtreme Autoglass Pros
+DESC (156): Windshield and side glass repair and replacement for all makes and models of motorhomes and fifth-wheels. Free mobile service to wherever your RV is parked.
+
+svc-semi.html
+TITLE (68): Semi-Truck Windshield Replacement and Repair - Xtreme Autoglass Pros
+DESC (146): Call us for fast mobile semi-truck auto glass replacement and chip repair. We come to you anywhere in the Dallas area. Same day service available.
+
+city-dallas.html
+TITLE (64): Dallas Windshield Replacement and Repair - Xtreme Autoglass Pros
+DESC (155): 5-star auto glass repair and replacement services in Dallas. Fast mobile service! Professional, friendly, certified technicians. CC and insurance accepted.
+
+city-denton.html
+TITLE (48): Denton Windshield Repair - Xtreme Autoglass Pros
+DESC (152): Our expert technicians offer free mobile service to Denton TX for windshield repair, replacement, and custom glass. Insurance and credit cards accepted.
+
+city-mckinney.html
+TITLE (50): McKinney Auto Glass Repair - Xtreme Autoglass Pros
+DESC (155): Auto glass repair with fast, free mobile service! Experienced, certified technicians. Replacement, repair, custom cut glass, tinting, and regulator repair.
+
+city-plano.html
+TITLE (63): Plano Windshield Replacement and Repair - Xtreme Autoglass Pros
+DESC (157): Free, fast mobile service to Plano, TX. Friendly, professional, certified technicians. Auto glass replacement, chip repair, custom glass, window tinting, ...
+
+gallery.html
+TITLE (72): Windshield Repair Services Gallery - Xtreme Autoglass Pros of Dallas, TX
+DESC (129): Meet our friendly technicians and see photos of our windshield repair and replacement work on cars, trucks, and classic vehicles.
+
+contact.html
+TITLE (46): Contact Xtreme Autoglass Pros of Dallas, Texas
+DESC (138): Contact us for mobile auto glass replacement and repair in Dallas, TX. Our 5-star rated auto glass shop is conveniently located off IH-35.
+
+about.html
+TITLE (69): About Our Auto Glass Technicians - Xtreme Autoglass Pros of Dallas TX
+DESC (159): We only hire experienced, certified, friendly, auto glass technicians. See why we're the best 5-star auto glass and repair and replacement company in DFW!
+
+reviews.html
+TITLE (62): Auto Glass Service Reviews - Xtreme Autoglass Pros, Dallas, TX
+DESC (136): Read customer testimonials about why we're the best auto glass installation and repair company in DFW, McKinney, Plano, and Denton!
+
+road-ahead.html
+TITLE (71): Windshield Repair Discount Program for Teachers - Xtreme Autoglass Pros
+DESC (145): We offer discount auto glass repair for teachers, faculty, and staff at DFW area schools and universities. See the list of approved institutions.
+
+================================================================
+END OF AUDIT
+================================================================

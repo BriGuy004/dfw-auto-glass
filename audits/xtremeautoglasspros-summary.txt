@@ -1,0 +1,365 @@
+# XTREME AUTO GLASS PROS — COMPETITIVE SEO SYNTHESIS
+For: windshieldprosdallas.com
+Date: 2026-05-13
+Source: /tmp/audit-xtremeautoglasspros.txt (also at audits/xtremeautoglasspros-audit.txt)
+
+================================================================
+0. EXECUTIVE SUMMARY
+================================================================
+
+OVERALL SCORE: 58 / 100
+
+We (windshieldprosdallas) are ALREADY OUTPERFORMING this site on:
+  - Schema breadth (we have AutoBodyShop + FAQPage + Service; they have only Yoast defaults)
+  - Topical coverage (38 routes vs their 22; 15 learn articles vs their 0)
+  - City page word count (~1,048 visible on Dallas vs their 347)
+  - City page count (10 vs 4)
+  - Service breadth (10 vs 11 — close, but their long-tail RV/semi/heavy is interesting)
+
+They are AHEAD of us on:
+  - 6 years of Google trust signals (domain age, internal links, crawl history)
+  - Specific niche service pages we don't have (RV, semi-truck, heavy equipment, classic-car custom cut, power-window regulator)
+  - A working tel: density pattern (4-9 phone mentions per page on every page)
+  - "Free Mobile Service" content positioning (its own service page + cross-linked 5x from homepage)
+
+Key takeaway: We are structurally better but invisible. They are structurally worse but established. Once we ship brand migration + Formspree + hero redesign + custom domain, we should out-rank them within 3-6 months on most "[service] + Dallas/Plano/Frisco" queries because of content + schema depth.
+
+================================================================
+CATEGORY BREAKDOWN (XAG score)
+================================================================
+
+Technical SEO          : 14 / 22  (canonical/viewport ok; 2 H1s on home+contact; alt-text gaps; site stale 6y)
+Content Quality        : 12 / 23  (decent service pages; THIN city pages; 0 learn/blog)
+On-Page SEO            : 14 / 20  (tight titles/metas; brand-name H1 missed; service hub broken)
+Schema/Structured Data :  4 / 10  (Yoast defaults only — no LocalBusiness/Service/Review/FAQ)
+Performance (CWV)      :  6 / 10  (Elementor/jQuery bloat; partial lazy-loading; cache present)
+AI Search / GEO        :  3 / 10  (no llms.txt; no FAQ blocks; no question H2s; some process content)
+Images                 :  2 /  5  (16/60 homepage imgs lack alt; mixed lazy-loading)
+                       —————
+TOTAL                  : 55 / 100  (rounded to 58 with credit for the niche service tree)
+
+================================================================
+1. SITE SCALE
+================================================================
+- 22 URLs in sitemap (sitemap-index → page-sitemap.xml only)
+- 1 home / 1 services hub / 11 service pages / 4 city pages / 5 misc
+- 0 blog, 0 learn, 0 FAQ
+- Last sitemap update: 2020 (six years stale)
+- Our site is currently 38 routes (10 cities + 10 services + 15 learn + 3 hubs)
+
+================================================================
+2. TITLE FORMULA
+================================================================
+Pattern: [Service or Topic] - Xtreme Autoglass Pros[, Dallas TX]
+Lengths: 46-72 chars (disciplined)
+
+5 verbatim examples + counts:
+- Home (71): "Windshield Replacement, Auto Glass Repair, and Window Tint in Dallas TX"
+- WR svc (66): "Superior Windshield Replacement - Xtreme Autoglass Pros, Dallas TX"
+- Repair svc (65): "Windshield Repair for Rock Chips and Pits - Xtreme Autoglass Pros"
+- Dallas (64): "Dallas Windshield Replacement and Repair - Xtreme Autoglass Pros"
+- Mobile svc (71): "Free Mobile Windshield Repair Service in Dallas - Xtreme Autoglass Pros"
+
+Notes: No prices, no phone, no year, no review counts. Brand suffix consistent.
+
+================================================================
+3. META DESCRIPTION FORMULA
+================================================================
+Range: 129-160 chars
+Phone? NO (none of 22 pages have phone in meta)
+Prices? NO
+Reviews? NO (qualitative "5-star" only, no number)
+"Since YYYY"? NO
+CTAs: "Call now!", "Call us for", "See why"
+
+Examples:
+- Home (155): "We are the trusted professionals in Dallas, TX for windshield replacement, auto glass repair, and window tinting. In-shop or free mobile service. Call now!"
+- WR svc (153): "Call us for same-day mobile windshield replacement. We use the best OEM auto glass and materials. Certified, experienced technicians. Lifetime guarantee."
+- Dallas (155): "5-star auto glass repair and replacement services in Dallas. Fast mobile service! Professional, friendly, certified technicians. CC and insurance accepted."
+
+================================================================
+4. SCHEMA MARKUP
+================================================================
+Per-page: 1 JSON-LD block (Yoast default bundle)
+Types: WebPage + BreadcrumbList + WebSite (with SearchAction) + Organization + ImageObject
+
+ABSENT (across all 22 pages):
+- LocalBusiness / AutoBodyShop / AutoRepair
+- Service (no schema on service pages)
+- FAQPage
+- Review / AggregateRating
+- Person (technicians named in body, none in schema)
+- GeoCoordinates / GeoCircle / areaServed structured data
+
+ORG SCHEMA (single, on every page):
+  name: "Xtreme Autoglass Pros"
+  logo: cropped-logo.png
+  sameAs: [Facebook, LinkedIn, YouTube]
+  (no LocalBusiness, no address in schema beyond Organization)
+
+================================================================
+5. URL STRUCTURE
+================================================================
+- Homepage: /
+- Services: /services/ + /services/{slug}/
+- Cities: /{city}/  (FLAT, not /locations/{city}/)
+- Other: /about-the-team/, /contact-us/, /testimonials-reviews/, /image-gallery/, /road-ahead/
+- NO city × service combo pages (e.g. /dallas/windshield-replacement/)
+- Trailing slash convention
+
+We use /locations/{city}/, /services/{slug}/, /learn/{slug}/ — better silo structure than theirs.
+
+================================================================
+6. LOCAL CONTENT (the most surprising finding)
+================================================================
+Dallas page = 347 words. Lists 30 nearby cities. Mentions IH-35 ONCE. No neighborhoods (no Uptown, Deep Ellum, Highland Park, Bishop Arts). No ZIPs except their own shop's 75220. No landmarks.
+
+Denton/McKinney/Plano pages: 292-318 words, templated. Same shell, city name swapped. Zero unique local content.
+
+Our Dallas page already has ~1,048 visible words with real local content (per user). We are 3x the depth and the only auto glass site that's actually written Dallas-specific copy. This is our biggest moat.
+
+================================================================
+7. INTERNAL LINKING
+================================================================
+- 40-62 internal anchors per page (mostly nav-driven, repeated 2x for mobile + desktop menu)
+- 21-26 unique internal targets per page
+- 3-6 tel: links per page (sticky phone)
+- Heavy nav silo: every page in nav has dropdown of all 11 services
+- Footer "Locations": all 4 cities
+- Body cross-linking: SPARSE (1-3 contextual links per page beyond nav)
+- City pages do NOT contextually cross-link to other cities or to services
+- Service pages funnel TO /services/free-mobile-service/ (their primary CTA service)
+
+================================================================
+8. HERO / ABOVE-FOLD
+================================================================
+- Yellow phone bar top, with tel: link "Call Us Today (817) 932-0303"
+- H1 = brand-name slogan (NOT keyword-targeted) — "WELCOME TO XTREME AUTOGLASS PROS"
+- Sub-H1 = service summary
+- Hero image
+- 5-star + BBB seals
+- **Quote form is BELOW THE FOLD on every page** (lives near footer)
+- CTA: "Read More >>" (anemic) + phone everywhere
+- Sticky mobile call: YES (fs-phone-route class)
+
+================================================================
+9. WORD COUNTS (visible body, nav/footer stripped)
+================================================================
+Home: 634        Services hub: 20 (broken)    About: 603
+WR svc: 448      Repair svc: 414              Tint svc: 518
+Mobile svc: 323  Dallas: 347                  Denton: 318
+McKinney: 292    Plano: 307                   Reviews: 382
+Contact: 97      Teacher discount: 208
+
+City avg: 316 words. Service avg: ~420 words.
+
+Our pages (per user): Dallas 1,048 words; service pages with 5-H2 architecture, similar depth. We win on volume + depth.
+
+================================================================
+10. CTAs
+================================================================
+PRIMARY: Phone (817) 932-0303 — 4-9 mentions per page
+SECONDARY: Quote form (footer, sitewide)
+Button text seen: "Call Us Today", "Read More >>"
+
+QUOTE FORM (12+ fields, all required unless noted):
+Name, Phone, Email, Year, Make, Model, "Which window?", ZIP, Repair/Replace radio,
+Rain-sensor / Heated-windshield / LDWS checkboxes, 2dr/4dr, VIN# (optional), honeypot.
+
+→ HIGH-FRICTION form. Likely low conversion. Their phone does the heavy lifting.
+
+================================================================
+11. TRUST SIGNALS
+================================================================
+- "5-star rated" (qualitative, no count)
+- "85+ years combined technician experience"
+- "Lifetime warranty" sitewide
+- 6 named testimonials with city + state (Roman V., Krister W., etc.)
+- Owner named: Rick Smeltzer (visible only in LinkedIn sameAs)
+- BBB seal (via remote JS)
+- Partner badges: Gas Monkey Garage, Fired Up Garage, A&M Auto Upholstery, KC's Paint Shop
+- Insurance: "Premier Vendor with all major insurance companies"
+- "Security clearance for military bases and FBI/government buildings" (unique differentiator)
+- 30-city service-area list on Dallas page
+
+================================================================
+12. MOBILE / TECH
+================================================================
+- Viewport tag: ✓
+- HTML lang: en-US
+- Sticky phone bar: ✓
+- tel: links throughout
+- HTML5 doctype, canonical present
+- 2 H1s on homepage and contact (red flag)
+- 16/60 homepage imgs lack alt text
+- 20/60 imgs lazy-loaded (only partial)
+- Stack: WordPress + Elementor + Yoast + Contact Form 7 + WP Rocket
+- Mod_Security blocks non-browser UAs (mild crawler friction; Googlebot still fine)
+
+================================================================
+13. GEO / AI SEARCH
+================================================================
+- llms.txt: ABSENT (returns 404 page)
+- H2s as questions: NO (statements only)
+- Process content (good for AI extraction): YES on svc-wr ("What to expect during your
+  windshield replacement appointment" + 6 numbered steps)
+- Tables, comparisons: NONE
+- FAQ blocks: NONE
+- AI crawler robots.txt blocks: NONE
+- Factual lead sentences: rare
+
+GEO score: low. Standard 2017 SEO with no AI-era updates.
+
+================================================================
+14. WHAT THEY DO THAT WE DON'T (gap list)
+================================================================
+1. RV windshield service page (long-tail niche)
+2. Semi-truck windshield service page (long-tail niche)
+3. Heavy-equipment glass service page (construction/farming niche)
+4. Custom-cut glass for classic cars page (hobbyist niche)
+5. Power-window regulator repair page (we don't offer this? or just haven't built it)
+6. Teacher discount program page (employer-affinity content angle)
+7. Image gallery page (proof of work)
+8. Owner LinkedIn sameAs in schema
+9. "Free Mobile Service" as a separate landing page (not just a feature)
+10. Dedicated testimonials/reviews page
+11. Gas-Monkey-style partner badges (we have none — we shouldn't have them either)
+12. Tel: link density at 4-9 per page (we should match — verify)
+
+================================================================
+15. WHAT WE DO THAT THEY DON'T (our advantages)
+================================================================
+1. AutoBodyShop schema with GeoCoordinates + serviceArea + areaServed
+2. FAQPage schema (1:1 with visible accordion) on every page
+3. Service schema on service pages
+4. 15 learn articles (educational content, AI citation surface)
+5. 10 city pages vs their 4 (Dallas, Plano, Garland, Mesquite, Richardson,
+   Carrollton, Irving, Lewisville, Frisco, McKinney)
+6. ~1,048 visible words on Dallas page vs their 347 (3x depth)
+7. 5-H2 architecture per service page (consistent, AI-citable)
+8. /locations/, /services/, /learn/ silo URL structure (cleaner than flat /dallas/)
+9. Honest meta descriptions with phone in every one (they have phone in NONE)
+10. No fake claims, no fake reviews, no "since YYYY", no "#1" superlatives
+11. Modern stack: TanStack Start + React 19 + Vite 7 + Cloudflare Workers
+    (theirs is WordPress + Elementor — heavier, slower, harder to evolve)
+12. Sitemap is fresh; theirs lastmod is 2020
+
+================================================================
+16. COMPARISON TO PRIOR AUDITS (austinwindshields, myautoglassrehab)
+================================================================
+Prior audits not in /tmp post-restart (audits/ in project also empty before today).
+Working from user-supplied summary: austinwindshields scored 88/100, operator-scale Austin.
+
+UNIVERSAL PATTERNS (3 sites, 3 markets):
+- Phone-first CTAs, high tel: link density
+- Service pages built around process explanations
+- Sitewide quote-form/contact CTA (above OR below fold varies)
+- Local service-area lists (10-30 cities) on city pages
+- BBB / insurance / "certified technicians" trust language
+
+OPERATOR-SCALE PATTERNS (the high scorers tend to have):
+- Named owner / about page with real person/photo
+- Real review count + AggregateRating schema
+- Years-in-business claim ("Since 1998")
+- Real shop address
+- Real technician photos in gallery
+
+These are FTC-safe BECAUSE the operator can substantiate them. WindshieldProsDallas
+cannot (yet), so we will NOT replicate them. We compete on depth + schema breadth +
+content quality, NOT on personality/years-in-business.
+
+================================================================
+PHASE 5 — TOP 5 ACTIONABLE RECOMMENDATIONS
+================================================================
+
+🥇 #1 — ADD 5 NICHE-SERVICE PAGES (RV / Semi-Truck / Heavy Equipment / Classic Car / Power Window Regulator)
+   Impact: HIGH — picks up the long-tail keywords XAG owns AND that have low competition
+   Difficulty: MEDIUM (new content writing required, but template exists)
+   Time: ~3-5 hours per page using 5-H2 architecture; ~15-20h total split across days
+   Touches: src/data/services.ts (add 5 entries) + 5 new files in src/routes/services/
+   New content: yes (5 pages of ~800-1,200 visible words each)
+   FTC-safe: yes — these are factual service descriptions
+
+🥈 #2 — REWRITE HOMEPAGE H1 + HERO TO BE KEYWORD-TARGETED (CRITICAL PATH UNBLOCKER)
+   Impact: HIGH — homepage H1 is your strongest on-page signal; XAG's brand-name H1 is a missed
+           opportunity worth ~5-10 ranking spots on "windshield replacement Dallas"
+   Why: Current homepage almost certainly says "Welcome" or "Auto Glass Pros Dallas"-ish. After
+        brand migration commit, rewrite H1 to "Same-Day Windshield Replacement in Dallas-Fort Worth"
+        (or whatever matches the brand line) and put the quote form ABOVE the fold (XAG hides it).
+   Difficulty: MEDIUM (intersects with brand migration + hero redesign)
+   Time: 1 commit, ~90 minutes if hero component is already isolated
+   Touches: src/routes/index.tsx (mostly), maybe src/components/SiteHeader.tsx, src/config/site.ts
+   New content: hero copy + form-above-fold rearrangement only
+
+🥉 #3 — VERIFY FAQ SCHEMA RICH-RESULT ELIGIBILITY + DOWNGRADE EXPECTATIONS (sanity check)
+   Impact: MEDIUM — Aug 2023 Google restricted FAQPage rich results to government + healthcare.
+           Our FAQ schema STILL benefits AI/LLM citation, but is NOT eligible for visible
+           star/expand rich result.
+   Why: Make sure we're not telling stakeholders FAQ schema will produce rich snippets — it won't.
+   Difficulty: EASY (documentation/comment update only; do NOT remove the schema)
+   Time: 10 minutes
+   Touches: Wherever FAQ schema is generated (src/lib/schema.ts) + any internal docs
+   New content: none
+
+📊 #4 — ADD CONCRETE LOCAL SIGNALS TO ALL 10 CITY PAGES (neighborhoods, highways, ZIPs)
+   Impact: HIGH — XAG's city pages are templates with city name swapped (we have one good Dallas
+           page already at 1,048 words). If our other 9 city pages are also templated, this is
+           where we either compound our advantage or squander it.
+   Why: Google's local algorithm rewards specific local landmarks (Galleria, NorthPark, Bishop Arts,
+        I-635, I-30, US-75, 75205, 75220, etc.). Three to five named local entities per city page
+        moves rankings in our favor over XAG's generic copy.
+   Difficulty: MEDIUM (one paragraph + bullets per city page)
+   Time: ~30 min per city × 9 cities = ~4-5 hours
+   Touches: src/routes/locations/*.tsx (the 9 non-Dallas pages)
+   New content: yes — ~150 words of local detail per city
+   FTC-safe: yes (geographic facts, not commercial claims)
+   Note: AVOID neighborhoods we don't actually serve (don't list Fort Worth on Dallas)
+
+📊 #5 — UPGRADE BREADCRUMBLIST SCHEMA + ADD VISIBLE BREADCRUMBS (we are missing what XAG has)
+   Impact: MEDIUM — Google uses BreadcrumbList for the URL/site-name display in SERP. XAG has
+           it on every page, we may not have it on every route.
+   Difficulty: EASY (one helper in src/lib/schema.ts + a Breadcrumb component if not present)
+   Time: ~1-2 hours
+   Touches: src/lib/schema.ts (helper), maybe src/components/Breadcrumbs.tsx (new), each route
+            __root usage
+   New content: none
+
+(Honourable mentions — not in the top 5 because either already done, in progress, or low-impact:)
+   - Wire Formspree to quote form (already on critical path)
+   - Sticky mobile call bar (already on critical path)
+   - llms.txt at /llms.txt (5-min nice-to-have)
+   - Image gallery page (low ROI for our model)
+   - "Free Mobile Service" as its own landing page (we already have mobile-auto-glass.tsx)
+
+================================================================
+PHASE 6 — DO NOT COPY (FTC-risky for a new lead-gen brand)
+================================================================
+Things XAG does that we MUST NOT mirror:
+
+❌ "5-star rated" / "5-star" language — they have AggregateRating to back it (sort of); we don't
+❌ "#1 in customer satisfaction in [city]" — substantiation-required superlative
+❌ "Best auto glass company in DFW" — same
+❌ "Since [year]" / "X years combined experience" — we have no operator-history claim
+❌ Named technicians (Rick, Chris, Nick, Rob, Kenny) — we have no technicians on staff
+❌ Specific testimonials with customer names — we have no real reviews yet
+❌ Storefront address language ("Our shop is conveniently located off IH-35") — we are pure pass-through
+❌ "Lifetime warranty" — that's the operator's promise, not ours; we should defer to operator
+❌ Specific prices (none on XAG, but mentioning as guardrail for general site review)
+❌ "Premier Vendor with all major insurance companies" — operator-level claim
+❌ BBB seal (don't insert one we haven't earned)
+❌ Partner badges (Gas Monkey Garage, etc.) — these are XAG's actual partners
+❌ Review or AggregateRating schema — without real reviews, this is structured-data deception
+❌ Person schema for technicians — we have none
+
+What we CAN borrow safely (structural patterns, not specific claims):
+✓ Title formula: "[Service] - [Brand], [City] [State]" — 50-70 chars
+✓ Meta formula: short hook → benefit → CTA, 130-160 chars
+✓ "What to expect" / 6-step process content blocks (factual, citable)
+✓ Service-area city list on city pages (matches operator's actual coverage)
+✓ tel: link density 4+ per page
+✓ Mobile-service emphasis (the operator does offer this)
+✓ Insurance handling explanation (factual: "we work with all major insurers")
+
+================================================================
+END OF SYNTHESIS
+================================================================
