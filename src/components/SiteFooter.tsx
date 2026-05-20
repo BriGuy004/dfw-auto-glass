@@ -117,8 +117,10 @@ export function SiteFooter() {
         </div>
 
         <div className="mt-12 border-t border-border pt-6">
-          <p className="text-xs text-muted-foreground">{tx("footer_disclosure")}</p>
-          <p className="mt-3 text-xs text-muted-foreground">
+          <p className="text-[11px] leading-relaxed text-muted-foreground/70">
+            {tx("footer_disclosure")}
+          </p>
+          <p className="mt-3 text-[11px] leading-relaxed text-muted-foreground/70">
             © {year} {siteConfig.brandName}. {tx("footer_rights")}
           </p>
         </div>

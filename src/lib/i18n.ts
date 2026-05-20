@@ -46,6 +46,7 @@ export function localizedHref(path: string, locale: Locale): string {
 export const T = {
   en: {
     // Header nav
+    nav_home: "Home",
     nav_services: "Services",
     nav_locations: "Service Areas",
     nav_learn: "Learn",
@@ -105,6 +106,7 @@ export const T = {
   },
   es: {
     // Header nav
+    nav_home: "Inicio",
     nav_services: "Servicios",
     nav_locations: "Áreas de Servicio",
     nav_learn: "Información",

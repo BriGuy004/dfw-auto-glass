@@ -50,7 +50,7 @@ const SERVICE_ES: Record<string, { name: string; tagline: string }> = {
   "mobile-auto-glass": {
     name: "Servicio Móvil",
     tagline:
-      "Vamos a usted — casa, oficina, cochera, estacionamiento u obra. La mayoría de ubicaciones en DFW las cubrimos el mismo día.",
+      "Vamos a usted — casa, oficina, cochera, estacionamiento u obra. La mayoría de ubicaciones en Metroplex de Dallas las cubrimos el mismo día.",
   },
   "same-day-service": {
     name: "Servicio el Mismo Día",
@@ -78,7 +78,7 @@ const CITY_DESCRIPTIONS: Record<string, string> = {
     "Servicio de parabrisas el mismo día en los vecindarios de Mesquite",
   richardson: "Telecom Corridor, área de UTD",
   carrollton: "Incluye Farmers Branch y Addison",
-  irving: "Las Colinas, área del Aeropuerto DFW",
+  irving: "Las Colinas, área del Aeropuerto Metroplex de Dallas",
   lewisville: "Flower Mound, Castle Hills, The Colony",
 };
 
@@ -96,8 +96,8 @@ const WHY_CARDS = [
     body: "Si su vehículo usa cámaras montadas en el parabrisas para asistente de carril, soporte de frenado u otras funciones de seguridad, el reemplazo puede requerir recalibración. Lo tomamos en cuenta cuando sea necesario para que los sistemas vinculados al vidrio queden configurados correctamente.",
   },
   {
-    title: "Servicio el Mismo Día en Todo DFW",
-    body: "Un parabrisas estrellado puede convertirse rápidamente en un problema mayor, especialmente con el calor de Texas. Cuando la programación lo permite, ofrecemos citas móviles el mismo día en todo DFW y mantenemos espacio disponible para llamadas urgentes.",
+    title: "Servicio el Mismo Día en Todo Metroplex de Dallas",
+    body: "Un parabrisas estrellado puede convertirse rápidamente en un problema mayor, especialmente con el calor de Texas. Cuando la programación lo permite, ofrecemos citas móviles el mismo día en todo Metroplex de Dallas y mantenemos espacio disponible para llamadas urgentes.",
   },
 ];
 
@@ -144,7 +144,7 @@ const VEHICLES = [
 ];
 
 const PROOF_POINTS = [
-  "Servicio móvil el mismo día disponible para muchas direcciones de DFW",
+  "Servicio móvil el mismo día disponible para muchas direcciones de Metroplex de Dallas",
   "Cotizaciones por teléfono o foto para la mayoría de trabajos comunes",
   "Materiales de especificación OEM y prácticas de instalación de calidad",
   "Soporte de recalibración para vehículos que lo requieran",
@@ -193,7 +193,7 @@ export const Route = createFileRoute("/es/")({
     buildSeo({
       title: "Reemplazo y Reparación de Parabrisas en Dallas, TX",
       description:
-        "Servicio móvil de vidrio automotriz en todo DFW: Dallas, Plano, Frisco, Garland, Irving. Reemplazo de parabrisas, reparación, recalibración ADAS. Llame o envíe un mensaje al (972) 833-8883 para una consulta telefónica gratis.",
+        "Servicio móvil de vidrio automotriz en todo Metroplex de Dallas: Dallas, Plano, Frisco, Garland, Irving. Reemplazo de parabrisas, reparación, recalibración ADAS. Llame o envíe un mensaje al (972) 833-8883 para una consulta telefónica gratis.",
       canonical: "/es",
       schema: [buildFAQPageSchema({ faqs: FAQS })],
     }),
@@ -435,15 +435,15 @@ function Index() {
         </div>
       </section>
 
-      {/* Serving Drivers Across DFW */}
+      {/* Serving Drivers Across Metroplex de Dallas */}
       <section id="areas" className="bg-background py-16">
         <div className="mx-auto max-w-6xl px-4">
           <h2 className="text-center text-3xl font-bold">
-            Sirviendo a Conductores en Todo DFW
+            Sirviendo a Conductores en Todo Metroplex de Dallas
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-center text-muted-foreground">
             Servimos a Dallas y los principales suburbios cercanos en todo el
-            metro DFW, con servicio el mismo día disponible para muchas
+            metro Metroplex de Dallas, con servicio el mismo día disponible para muchas
             direcciones.
           </p>
           <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -543,7 +543,7 @@ function Index() {
             ¿Listo para una Cotización Gratis?
           </h2>
           <p className="mt-3 opacity-80">
-            Llame ahora para servicio móvil el mismo día en todo DFW, o envíenos
+            Llame ahora para servicio móvil el mismo día en todo Metroplex de Dallas, o envíenos
             por mensaje una foto del daño para una cotización rápida durante
             horas laborales.
           </p>

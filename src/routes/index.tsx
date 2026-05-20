@@ -30,7 +30,7 @@ const SERVICE_TAGLINES: Record<string, string> = {
   "adas-calibration":
     "Many modern vehicles need camera recalibration after windshield replacement. We handle it properly when your vehicle calls for it.",
   "mobile-auto-glass":
-    "We come to you — home, office, driveway, parking lot, or job site. Most DFW locations covered same day.",
+    "We come to you — home, office, driveway, parking lot, or job site. Most Dallas Metroplex locations covered same day.",
   "same-day-service":
     "Damage this morning? We can often have you taken care of by this afternoon, depending on vehicle and glass availability.",
   "commercial-fleet-glass":
@@ -46,7 +46,7 @@ const CITY_DESCRIPTIONS: Record<string, string> = {
   mesquite: "Same-day windshield service across Mesquite neighborhoods",
   richardson: "Telecom Corridor, UTD area",
   carrollton: "Including Farmers Branch and Addison",
-  irving: "Las Colinas, DFW Airport area",
+  irving: "Las Colinas, Dallas Metroplex Airport area",
   lewisville: "Flower Mound, Castle Hills, The Colony",
 };
 
@@ -64,8 +64,8 @@ const WHY_CARDS = [
     body: "If your vehicle uses windshield-mounted cameras for lane assist, braking support, or other safety features, replacement may require recalibration. We account for that when needed so the systems tied to the glass are set back up correctly.",
   },
   {
-    title: "Same-Day Service Across DFW",
-    body: "A cracked windshield can turn into a bigger problem quickly, especially in Texas heat. When scheduling allows, we offer same-day mobile appointments across DFW and keep room open for urgent calls.",
+    title: "Same-Day Service Across Dallas Metroplex",
+    body: "A cracked windshield can turn into a bigger problem quickly, especially in Texas heat. When scheduling allows, we offer same-day mobile appointments across Dallas Metroplex and keep room open for urgent calls.",
   },
 ];
 
@@ -112,7 +112,7 @@ const VEHICLES = [
 ];
 
 const PROOF_POINTS = [
-  "Same-day mobile service available for many DFW addresses",
+  "Same-day mobile service available for many Dallas Metroplex addresses",
   "Quotes by phone or photo for most common jobs",
   "OEM-spec materials and quality installation practices",
   "Recalibration support for vehicles that require it",
@@ -161,7 +161,7 @@ export const Route = createFileRoute("/")({
     buildSeo({
       title: "Dallas Windshield Replacement & Auto Glass",
       description:
-        "Mobile auto glass service across DFW: Dallas, Plano, Frisco, Garland, Irving. Windshield replacement, repair, ADAS recalibration. Call or text (972) 833-8883 for a free phone consultation.",
+        "Mobile auto glass service across Dallas Metroplex: Dallas, Plano, Frisco, Garland, Irving. Windshield replacement, repair, ADAS recalibration. Call or text (972) 833-8883 for a free phone consultation.",
       canonical: "/",
       schema: [buildFAQPageSchema({ faqs: FAQS })],
     }),
@@ -358,12 +358,12 @@ function Index() {
         </div>
       </section>
 
-      {/* Serving Drivers Across DFW */}
+      {/* Serving Drivers Across Dallas Metroplex */}
       <section id="areas" className="bg-background py-16">
         <div className="mx-auto max-w-6xl px-4">
-          <h2 className="text-center text-3xl font-bold">Serving Drivers Across DFW</h2>
+          <h2 className="text-center text-3xl font-bold">Serving Drivers Across Dallas Metroplex</h2>
           <p className="mx-auto mt-4 max-w-2xl text-center text-muted-foreground">
-            We serve Dallas and the major surrounding suburbs across the DFW Metroplex, with same-day service available for many addresses.
+            We serve Dallas and the major surrounding suburbs across the Dallas Metroplex Metroplex, with same-day service available for many addresses.
           </p>
           <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {cities.map((c) => (
@@ -449,7 +449,7 @@ function Index() {
         <div className="mx-auto max-w-3xl px-4 text-center">
           <h2 className="text-3xl font-bold">Ready for a Free Quote?</h2>
           <p className="mt-3 opacity-80">
-            Call now for same-day mobile service across DFW, or text us a photo of the damage for a fast quote during business hours.
+            Call now for same-day mobile service across Dallas Metroplex, or text us a photo of the damage for a fast quote during business hours.
           </p>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
             <a

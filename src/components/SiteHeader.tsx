@@ -71,6 +71,7 @@ export function SiteHeader() {
 
   const link = (path: string) => localizedHref(path, locale);
 
+  const homeLabel = tx("nav_home");
   const servicesLabel = tx("nav_services");
   const locationsLabel = tx("nav_locations");
   const learnLabel = tx("nav_learn");
@@ -102,19 +103,22 @@ export function SiteHeader() {
           <Phone className="h-4 w-4" />
         </a>
 
-        {/* CENTER: brand (absolutely centered so left + right balance regardless of nav width) */}
-        <a
-          href={link("/")}
-          className="absolute left-1/2 -translate-x-1/2 truncate px-2 text-base font-bold tracking-tight sm:text-lg md:text-xl"
-        >
-          {siteConfig.brandShort}
-        </a>
-
         {/* RIGHT: desktop nav + language toggle + mobile hamburger */}
         <div className="flex items-center gap-2">
           <nav className="hidden md:block">
             <NavigationMenu>
               <NavigationMenuList>
+                <NavigationMenuItem>
+                  <NavigationMenuLink asChild>
+                    <a
+                      href={link("/")}
+                      className="inline-flex h-9 items-center rounded-md border border-border px-3 text-sm font-semibold hover:bg-accent hover:text-accent-foreground"
+                    >
+                      {homeLabel}
+                    </a>
+                  </NavigationMenuLink>
+                </NavigationMenuItem>
+
                 <NavigationMenuItem>
                   <NavigationMenuTrigger>{servicesLabel}</NavigationMenuTrigger>
                   <NavigationMenuContent>
@@ -193,6 +197,14 @@ export function SiteHeader() {
               </SheetHeader>
 
               <div className="mt-6 flex flex-col gap-6 text-sm">
+                <MobileLink
+                  href={link("/")}
+                  onSelect={() => setMobileOpen(false)}
+                  className="border border-border"
+                >
+                  {homeLabel}
+                </MobileLink>
+
                 <MobileSection title={servicesLabel}>
                   {visibleServices.map((s) => (
                     <MobileLink
