@@ -1,13 +1,13 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { buildSeo } from "@/lib/seo";
+import { siteConfig } from "@/config/site";
 
 export const Route = createFileRoute("/terms")({
   component: TermsPage,
   head: () =>
     buildSeo({
       title: "Terms of Service",
-      description:
-        "Terms of service for Dallas Windshield and Auto Glass Pros — lead generation Service operated by Jumpstart in Dallas-Fort Worth.",
+      description: `Terms of service for Dallas Windshield and Auto Glass Pros — lead generation Service operated by ${siteConfig.legalEntity} in Dallas-Fort Worth.`,
       canonical: "/terms",
     }),
 });
@@ -46,7 +46,7 @@ function TermsPage() {
             <strong>Country</strong> refers to: Texas, United States
           </li>
           <li>
-            <strong>Company</strong> (referred to as either "the Company", "We", "Us" or "Our" in this Agreement) refers to Jumpstart.
+            <strong>Company</strong> (referred to as either "the Company", "We", "Us" or "Our" in this Agreement) refers to {siteConfig.legalEntity}.
           </li>
           <li>
             <strong>Device</strong> means any device that can access the Service such as a computer, a cellphone or a digital tablet.
@@ -96,10 +96,10 @@ function TermsPage() {
           The Service is a lead generation platform that connects consumers seeking auto glass repair or replacement services with independent, third-party Auto Glass Providers in the Dallas-Fort Worth area. The Service is provided free of charge to consumers.
         </p>
         <p className="mt-4 text-base leading-7">
-          Jumpstart does not perform auto glass services, employ technicians, manufacture or supply auto glass products, or guarantee any service outcome. Any contract for auto glass services is solely between You and the Auto Glass Provider You choose to engage.
+          {siteConfig.legalEntity} does not perform auto glass services, employ technicians, manufacture or supply auto glass products, or guarantee any service outcome. Any contract for auto glass services is solely between You and the Auto Glass Provider You choose to engage.
         </p>
         <p className="mt-4 text-base leading-7">
-          Jumpstart is not a party to any agreement You make with an Auto Glass Provider and is not liable for the performance, pricing, scheduling, quality, or warranty of services rendered by any Auto Glass Provider. Pricing, scheduling, and service availability are determined solely by the Auto Glass Provider.
+          {siteConfig.legalEntity} is not a party to any agreement You make with an Auto Glass Provider and is not liable for the performance, pricing, scheduling, quality, or warranty of services rendered by any Auto Glass Provider. Pricing, scheduling, and service availability are determined solely by the Auto Glass Provider.
         </p>
         <p className="mt-4 text-base leading-7">
           We make no warranty regarding the qualifications, licensing, insurance, or quality of work of any Auto Glass Provider. We encourage You to verify any Auto Glass Provider's credentials before engaging their services.
@@ -109,7 +109,7 @@ function TermsPage() {
           Lead Submission and Communications
         </h2>
         <p className="mt-4 text-base leading-7">
-          By submitting Your information through Our quote request form or by calling Us, You authorize Jumpstart to share Your contact information with one or more Auto Glass Providers, and You consent to receive communications from Jumpstart and those Auto Glass Providers via phone call, text message (SMS), and email regarding Your inquiry.
+          By submitting Your information through Our quote request form or by calling Us, You authorize {siteConfig.legalEntity} to share Your contact information with one or more Auto Glass Providers, and You consent to receive communications from {siteConfig.legalEntity} and those Auto Glass Providers via phone call, text message (SMS), and email regarding Your inquiry.
         </p>
         <p className="mt-4 text-base leading-7">
           See Our Privacy Policy for additional details on data sharing and Your right to opt out of communications.
@@ -209,10 +209,10 @@ function TermsPage() {
         <p className="mt-4 text-base leading-7">
           If You have any questions about these Terms and Conditions, You can contact Us by email:{" "}
           <a
-            href="mailto:info@windshieldprosdallas.com"
+            href={`mailto:${siteConfig.email}`}
             className="text-primary underline hover:text-primary/80"
           >
-            info@windshieldprosdallas.com
+            {siteConfig.email}
           </a>
         </p>
       </section>

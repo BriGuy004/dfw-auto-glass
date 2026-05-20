@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { buildSeo } from "@/lib/seo";
+import { siteConfig } from "@/config/site";
 
 export const Route = createFileRoute("/es/privacy")({
   component: PrivacyPage,
@@ -41,7 +42,7 @@ function PrivacyPage() {
         <p className="mt-4 text-base leading-7">Para los efectos de esta Política de Privacidad:</p>
         <ul className="mt-4 list-disc space-y-3 pl-6 text-base leading-7">
           <li>
-            <strong>Empresa</strong> (referida como "la Empresa", "Nosotros", "Nos" o "Nuestro/a" en este Acuerdo) hace referencia a Jumpstart.
+            <strong>Empresa</strong> (referida como "la Empresa", "Nosotros", "Nos" o "Nuestro/a" en este Acuerdo) hace referencia a {siteConfig.legalEntity}.
           </li>
           <li>
             <strong>Cookies</strong> son archivos pequeños que un sitio web coloca en Su computadora, dispositivo móvil o cualquier otro dispositivo, y que contienen los detalles de Su historial de navegación en ese sitio, entre otros usos.
@@ -189,7 +190,7 @@ function PrivacyPage() {
           Este sitio web es un servicio de generación de prospectos. Cuando Usted envía Su información de contacto a través de Nuestro Servicio (ya sea mediante el formulario de solicitud de cotización o llamando al número telefónico publicado en el Sitio Web), compartimos Su información con uno o más Proveedores de Vidrio Automotriz locales y con licencia que operan en Su zona geográfica. Estos Proveedores se pondrán en contacto con Usted directamente para ofrecerle una cotización o agendar el servicio.
         </p>
         <p className="mt-4 text-base leading-7">
-          Nosotros no realizamos directamente trabajos de reparación, reemplazo ni servicios relacionados de vidrio automotriz. Los Proveedores de Vidrio Automotriz operan de manera independiente a Jumpstart, y cualquier contrato por servicios es exclusivamente entre Usted y el Proveedor que elija contratar.
+          Nosotros no realizamos directamente trabajos de reparación, reemplazo ni servicios relacionados de vidrio automotriz. Los Proveedores de Vidrio Automotriz operan de manera independiente a {siteConfig.legalEntity}, y cualquier contrato por servicios es exclusivamente entre Usted y el Proveedor que elija contratar.
         </p>
         <p className="mt-4 text-base leading-7">
           Al enviar Su información, Usted consiente esta compartición.
@@ -199,15 +200,15 @@ function PrivacyPage() {
           Consentimiento de Comunicaciones
         </h2>
         <p className="mt-4 text-base leading-7">
-          Al enviar Su información mediante Nuestro formulario de solicitud de cotización o al llamarnos, Usted consiente recibir comunicaciones de Jumpstart y de Nuestros Proveedores de Vidrio Automotriz por llamada telefónica, mensaje de texto (SMS) y correo electrónico relacionadas con Su solicitud. Pueden aplicarse tarifas estándar de mensajes y datos a las comunicaciones por SMS.
+          Al enviar Su información mediante Nuestro formulario de solicitud de cotización o al llamarnos, Usted consiente recibir comunicaciones de {siteConfig.legalEntity} y de Nuestros Proveedores de Vidrio Automotriz por llamada telefónica, mensaje de texto (SMS) y correo electrónico relacionadas con Su solicitud. Pueden aplicarse tarifas estándar de mensajes y datos a las comunicaciones por SMS.
         </p>
         <p className="mt-4 text-base leading-7">
           Usted puede darse de baja de las comunicaciones por SMS en cualquier momento respondiendo STOP a cualquier mensaje de texto que reciba. Para darse de baja de los correos electrónicos, haga clic en el enlace de cancelación de suscripción incluido en cualquier correo de marketing, o escríbanos a{" "}
           <a
-            href="mailto:info@windshieldprosdallas.com"
+            href={`mailto:${siteConfig.email}`}
             className="text-primary underline hover:text-primary/80"
           >
-            info@windshieldprosdallas.com
+            {siteConfig.email}
           </a>
           .
         </p>
@@ -232,10 +233,10 @@ function PrivacyPage() {
         <p className="mt-4 text-base leading-7">
           Para ejercer cualquiera de estos derechos, escríbanos a{" "}
           <a
-            href="mailto:info@windshieldprosdallas.com"
+            href={`mailto:${siteConfig.email}`}
             className="text-primary underline hover:text-primary/80"
           >
-            info@windshieldprosdallas.com
+            {siteConfig.email}
           </a>
           . Responderemos a las solicitudes verificables del consumidor dentro de los plazos exigidos por la legislación aplicable.
         </p>
@@ -294,10 +295,10 @@ function PrivacyPage() {
         <p className="mt-4 text-base leading-7">
           Si tiene cualquier pregunta sobre esta Política de Privacidad, puede escribirnos a:{" "}
           <a
-            href="mailto:info@windshieldprosdallas.com"
+            href={`mailto:${siteConfig.email}`}
             className="text-primary underline hover:text-primary/80"
           >
-            info@windshieldprosdallas.com
+            {siteConfig.email}
           </a>
         </p>
       </section>

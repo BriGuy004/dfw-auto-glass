@@ -46,11 +46,11 @@ export function SiteFooter() {
               {siteConfig.phone.display}
             </a>
             <a
-              href="mailto:info@windshieldprosdallas.com"
+              href={`mailto:${siteConfig.email}`}
               className="mt-3 flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
             >
               <Mail className="h-4 w-4" />
-              info@windshieldprosdallas.com
+              {siteConfig.email}
             </a>
             <ul className="mt-5 flex flex-col gap-2 text-sm">
               <FooterLink href={link("/privacy")}>{tx("footer_privacy")}</FooterLink>

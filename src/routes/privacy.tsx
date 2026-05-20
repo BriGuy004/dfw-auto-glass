@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { buildSeo } from "@/lib/seo";
+import { siteConfig } from "@/config/site";
 
 export const Route = createFileRoute("/privacy")({
   component: PrivacyPage,
@@ -41,7 +42,7 @@ function PrivacyPage() {
         <p className="mt-4 text-base leading-7">For the purposes of this Privacy Policy:</p>
         <ul className="mt-4 list-disc space-y-3 pl-6 text-base leading-7">
           <li>
-            <strong>Company</strong> (referred to as either "the Company", "We", "Us" or "Our" in this Agreement) refers to Jumpstart.
+            <strong>Company</strong> (referred to as either "the Company", "We", "Us" or "Our" in this Agreement) refers to {siteConfig.legalEntity}.
           </li>
           <li>
             <strong>Cookies</strong> are small files that are placed on Your computer, mobile device or any other device by a website, containing the details of Your browsing history on that website among its many uses.
@@ -189,7 +190,7 @@ function PrivacyPage() {
           This website is a lead generation service. When You submit Your contact information through Our Service (via Our quote request form or by calling the phone number listed on Our Website), We share Your information with one or more local, licensed Auto Glass Providers operating in Your geographic area. These Auto Glass Providers will contact You directly to provide a quote or schedule service.
         </p>
         <p className="mt-4 text-base leading-7">
-          We do not perform auto glass repair, replacement, or related services Ourselves. Auto Glass Providers operate independently of Jumpstart, and any contract for services is solely between You and the Auto Glass Provider You choose to engage.
+          We do not perform auto glass repair, replacement, or related services Ourselves. Auto Glass Providers operate independently of {siteConfig.legalEntity}, and any contract for services is solely between You and the Auto Glass Provider You choose to engage.
         </p>
         <p className="mt-4 text-base leading-7">
           By submitting Your information, You consent to this sharing.
@@ -199,15 +200,15 @@ function PrivacyPage() {
           Communications Consent
         </h2>
         <p className="mt-4 text-base leading-7">
-          By submitting Your information through Our quote request form or by calling Us, You consent to receive communications from Jumpstart and Our Auto Glass Providers via phone call, text message (SMS), and email regarding Your inquiry. Standard message and data rates may apply for SMS communications.
+          By submitting Your information through Our quote request form or by calling Us, You consent to receive communications from {siteConfig.legalEntity} and Our Auto Glass Providers via phone call, text message (SMS), and email regarding Your inquiry. Standard message and data rates may apply for SMS communications.
         </p>
         <p className="mt-4 text-base leading-7">
           You may opt out of SMS communications at any time by replying STOP to any text message You receive. You may opt out of email communications by clicking the unsubscribe link in any marketing email or by contacting Us at{" "}
           <a
-            href="mailto:info@windshieldprosdallas.com"
+            href={`mailto:${siteConfig.email}`}
             className="text-primary underline hover:text-primary/80"
           >
-            info@windshieldprosdallas.com
+            {siteConfig.email}
           </a>
           .
         </p>
@@ -232,10 +233,10 @@ function PrivacyPage() {
         <p className="mt-4 text-base leading-7">
           To exercise any of these rights, contact Us at{" "}
           <a
-            href="mailto:info@windshieldprosdallas.com"
+            href={`mailto:${siteConfig.email}`}
             className="text-primary underline hover:text-primary/80"
           >
-            info@windshieldprosdallas.com
+            {siteConfig.email}
           </a>
           . We will respond to verifiable consumer requests within the timeframes required by applicable law.
         </p>
@@ -294,10 +295,10 @@ function PrivacyPage() {
         <p className="mt-4 text-base leading-7">
           If You have any questions about this Privacy Policy, You can contact Us by email:{" "}
           <a
-            href="mailto:info@windshieldprosdallas.com"
+            href={`mailto:${siteConfig.email}`}
             className="text-primary underline hover:text-primary/80"
           >
-            info@windshieldprosdallas.com
+            {siteConfig.email}
           </a>
         </p>
       </section>

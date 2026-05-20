@@ -1,13 +1,13 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { buildSeo } from "@/lib/seo";
+import { siteConfig } from "@/config/site";
 
 export const Route = createFileRoute("/es/terms")({
   component: TermsPage,
   head: () =>
     buildSeo({
       title: "Términos y Condiciones",
-      description:
-        "Términos y condiciones de Dallas Windshield and Auto Glass Pros — Servicio de generación de prospectos operado por Jumpstart en Dallas-Fort Worth.",
+      description: `Términos y condiciones de Dallas Windshield and Auto Glass Pros — Servicio de generación de prospectos operado por ${siteConfig.legalEntity} en Dallas-Fort Worth.`,
       canonical: "/es/terms",
     }),
 });
@@ -46,7 +46,7 @@ function TermsPage() {
             <strong>País</strong> hace referencia a: Texas, Estados Unidos.
           </li>
           <li>
-            <strong>Empresa</strong> (referida como "la Empresa", "Nosotros", "Nos" o "Nuestro/a" en este Acuerdo) hace referencia a Jumpstart.
+            <strong>Empresa</strong> (referida como "la Empresa", "Nosotros", "Nos" o "Nuestro/a" en este Acuerdo) hace referencia a {siteConfig.legalEntity}.
           </li>
           <li>
             <strong>Dispositivo</strong> se refiere a cualquier aparato que pueda acceder al Servicio, como una computadora, un celular o una tableta digital.
@@ -96,10 +96,10 @@ function TermsPage() {
           El Servicio es una plataforma de generación de prospectos que conecta a consumidores que buscan servicios de reparación o reemplazo de vidrio automotriz con Proveedores de Vidrio Automotriz independientes, de terceros, en el área de Dallas-Fort Worth. El Servicio se presta sin costo para los consumidores.
         </p>
         <p className="mt-4 text-base leading-7">
-          Jumpstart no presta servicios de vidrio automotriz, no emplea técnicos, no fabrica ni suministra productos de vidrio automotriz, ni garantiza el resultado de ningún servicio. Cualquier contrato por servicios de vidrio automotriz es exclusivamente entre Usted y el Proveedor de Vidrio Automotriz que Usted elija contratar.
+          {siteConfig.legalEntity} no presta servicios de vidrio automotriz, no emplea técnicos, no fabrica ni suministra productos de vidrio automotriz, ni garantiza el resultado de ningún servicio. Cualquier contrato por servicios de vidrio automotriz es exclusivamente entre Usted y el Proveedor de Vidrio Automotriz que Usted elija contratar.
         </p>
         <p className="mt-4 text-base leading-7">
-          Jumpstart no es parte de ningún acuerdo que Usted celebre con un Proveedor de Vidrio Automotriz y no es responsable del desempeño, los precios, la programación, la calidad ni la garantía de los servicios prestados por cualquier Proveedor. Los precios, la programación y la disponibilidad del servicio son determinados exclusivamente por el Proveedor.
+          {siteConfig.legalEntity} no es parte de ningún acuerdo que Usted celebre con un Proveedor de Vidrio Automotriz y no es responsable del desempeño, los precios, la programación, la calidad ni la garantía de los servicios prestados por cualquier Proveedor. Los precios, la programación y la disponibilidad del servicio son determinados exclusivamente por el Proveedor.
         </p>
         <p className="mt-4 text-base leading-7">
           No otorgamos ninguna garantía respecto a las calificaciones, licencias, seguros ni la calidad de trabajo de ningún Proveedor de Vidrio Automotriz. Le recomendamos verificar las credenciales de cualquier Proveedor antes de contratar sus servicios.
@@ -109,7 +109,7 @@ function TermsPage() {
           Envío de Prospectos y Comunicaciones
         </h2>
         <p className="mt-4 text-base leading-7">
-          Al enviar Su información mediante Nuestro formulario de solicitud de cotización o al llamarnos, Usted autoriza a Jumpstart a compartir Su información de contacto con uno o más Proveedores de Vidrio Automotriz, y consiente recibir comunicaciones de Jumpstart y de esos Proveedores por llamada telefónica, mensaje de texto (SMS) y correo electrónico relacionadas con Su solicitud.
+          Al enviar Su información mediante Nuestro formulario de solicitud de cotización o al llamarnos, Usted autoriza a {siteConfig.legalEntity} a compartir Su información de contacto con uno o más Proveedores de Vidrio Automotriz, y consiente recibir comunicaciones de {siteConfig.legalEntity} y de esos Proveedores por llamada telefónica, mensaje de texto (SMS) y correo electrónico relacionadas con Su solicitud.
         </p>
         <p className="mt-4 text-base leading-7">
           Consulte Nuestra Política de Privacidad para más detalles sobre la compartición de datos y Su derecho a darse de baja de las comunicaciones.
@@ -209,10 +209,10 @@ function TermsPage() {
         <p className="mt-4 text-base leading-7">
           Si tiene cualquier pregunta sobre estos Términos y Condiciones, puede escribirnos a:{" "}
           <a
-            href="mailto:info@windshieldprosdallas.com"
+            href={`mailto:${siteConfig.email}`}
             className="text-primary underline hover:text-primary/80"
           >
-            info@windshieldprosdallas.com
+            {siteConfig.email}
           </a>
         </p>
       </section>

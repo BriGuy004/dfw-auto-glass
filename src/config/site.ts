@@ -16,6 +16,10 @@ export const siteConfig = {
     tel: '+19728338883',
   },
 
+  // Clone-readiness: these change per market
+  email: 'info@windshieldprosdallas.com',
+  legalEntity: 'Jumpstart',
+
   // Service area
   cities: [
     { slug: 'dallas', name: 'Dallas' },
