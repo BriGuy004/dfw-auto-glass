@@ -1,5 +1,5 @@
 export const siteConfig = {
-  domain: 'https://www.windshieldprosdallas.com',
+  domain: 'https://windshieldprosdallas.com',
   brandName: 'Dallas Windshield and Auto Glass Pros',
   brandShort: 'Dallas Auto Glass Pros',
   tagline: 'Same-day windshield replacement & repair across Dallas-Fort Worth',

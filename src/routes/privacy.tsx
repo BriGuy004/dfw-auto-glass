@@ -70,10 +70,10 @@ function PrivacyPage() {
           <li>
             <strong>Website</strong> refers to Dallas Windshield and Auto Glass Pros, accessible from{" "}
             <a
-              href="https://www.windshieldprosdallas.com"
+              href="https://windshieldprosdallas.com"
               className="text-primary underline hover:text-primary/80"
             >
-              https://www.windshieldprosdallas.com
+              https://windshieldprosdallas.com
             </a>
           </li>
           <li>
