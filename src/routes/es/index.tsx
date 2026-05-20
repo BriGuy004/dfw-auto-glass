@@ -78,7 +78,7 @@ const CITY_DESCRIPTIONS: Record<string, string> = {
     "Servicio de parabrisas el mismo día en los vecindarios de Mesquite",
   richardson: "Telecom Corridor, área de UTD",
   carrollton: "Incluye Farmers Branch y Addison",
-  irving: "Las Colinas, área del Aeropuerto Metroplex de Dallas",
+  irving: "Las Colinas, área del Aeropuerto Internacional DFW",
   lewisville: "Flower Mound, Castle Hills, The Colony",
 };
 
@@ -443,7 +443,7 @@ function Index() {
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-center text-muted-foreground">
             Servimos a Dallas y los principales suburbios cercanos en todo el
-            metro Metroplex de Dallas, con servicio el mismo día disponible para muchas
+            Metroplex de Dallas, con servicio el mismo día disponible para muchas
             direcciones.
           </p>
           <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

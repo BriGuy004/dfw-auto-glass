@@ -46,7 +46,7 @@ const CITY_DESCRIPTIONS: Record<string, string> = {
   mesquite: "Same-day windshield service across Mesquite neighborhoods",
   richardson: "Telecom Corridor, UTD area",
   carrollton: "Including Farmers Branch and Addison",
-  irving: "Las Colinas, Dallas Metroplex Airport area",
+  irving: "Las Colinas, DFW International Airport area",
   lewisville: "Flower Mound, Castle Hills, The Colony",
 };
 
@@ -363,7 +363,7 @@ function Index() {
         <div className="mx-auto max-w-6xl px-4">
           <h2 className="text-center text-3xl font-bold">Serving Drivers Across Dallas Metroplex</h2>
           <p className="mx-auto mt-4 max-w-2xl text-center text-muted-foreground">
-            We serve Dallas and the major surrounding suburbs across the Dallas Metroplex Metroplex, with same-day service available for many addresses.
+            We serve Dallas and the major surrounding suburbs across the Dallas Metroplex, with same-day service available for many addresses.
           </p>
           <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {cities.map((c) => (

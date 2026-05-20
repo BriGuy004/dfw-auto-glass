@@ -42,8 +42,8 @@ export function SiteFooter() {
               <iframe
                 title={
                   locale === "es"
-                    ? "Mapa del área de servicio en el metro DFW"
-                    : "DFW metro service area map"
+                    ? "Mapa del área de servicio en el Metroplex de Dallas"
+                    : "Dallas Metroplex service area map"
                 }
                 src={MAP_EMBED_SRC}
                 loading="lazy"
