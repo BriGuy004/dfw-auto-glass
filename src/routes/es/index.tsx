@@ -201,7 +201,7 @@ export const Route = createFileRoute("/es/")({
 
 function Index() {
   return (
-    <div className="bg-background text-foreground">
+    <main className="bg-background text-foreground">
       {/* Hero */}
       <section className="relative overflow-hidden bg-background">
         <div className="mx-auto grid max-w-6xl items-start gap-10 px-4 py-10 md:grid-cols-[1.1fr_0.9fr] md:gap-12 md:py-14">
@@ -563,6 +563,6 @@ function Index() {
           </div>
         </div>
       </section>
-    </div>
+    </main>
   );
 }

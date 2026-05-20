@@ -57,8 +57,6 @@ export const T = {
     call_prefix: "Call",
     call_now: "Call Now",
     // Footer
-    footer_service_area: "Service Area",
-    footer_service_area_note: "Service area: Dallas Metroplex — 10 cities",
     footer_brand_tagline: "Same-day mobile auto glass service across the Dallas Metroplex",
     footer_privacy: "Privacy Policy",
     footer_terms: "Terms of Service",
@@ -117,8 +115,6 @@ export const T = {
     call_prefix: "Llame",
     call_now: "Llame Ahora",
     // Footer
-    footer_service_area: "Área de Servicio",
-    footer_service_area_note: "Área de servicio: Metroplex de Dallas — 10 ciudades",
     footer_brand_tagline:
       "Servicio móvil de vidrio automotriz el mismo día en todo el Metroplex de Dallas",
     footer_privacy: "Política de Privacidad",

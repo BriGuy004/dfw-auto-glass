@@ -6,9 +6,6 @@ import { visibleServices } from "@/data/services";
 import { cities } from "@/data/cities";
 import { detectLocale, localizedHref, t } from "@/lib/i18n";
 
-const MAP_EMBED_SRC =
-  "https://www.google.com/maps?q=Dallas,TX&z=9&output=embed";
-
 const SERVICE_SHORT_ES: Record<string, string> = {
   "windshield-replacement": "Reemplazo de Parabrisas",
   "windshield-repair": "Reparación de Astillas y Grietas",
@@ -32,31 +29,8 @@ export function SiteFooter() {
   return (
     <footer className="border-t border-border bg-secondary/30">
       <div className="mx-auto max-w-6xl px-4 py-12">
-        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
-          {/* Column 1 — Service Area Map */}
-          <div>
-            <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-foreground">
-              {tx("footer_service_area")}
-            </p>
-            <div className="overflow-hidden rounded-md border border-border bg-background">
-              <iframe
-                title={
-                  locale === "es"
-                    ? "Mapa del área de servicio en el Metroplex de Dallas"
-                    : "Dallas Metroplex service area map"
-                }
-                src={MAP_EMBED_SRC}
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                className="h-[200px] w-full border-0 md:h-[300px]"
-              />
-            </div>
-            <p className="mt-2 text-xs text-muted-foreground">
-              {tx("footer_service_area_note")}
-            </p>
-          </div>
-
-          {/* Column 2 — Brand & Contact */}
+        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-3">
+          {/* Column 1 — Brand & Contact */}
           <div>
             <p className="text-lg font-extrabold leading-tight tracking-tight">
               {siteConfig.brandName}
@@ -84,7 +58,7 @@ export function SiteFooter() {
             </ul>
           </div>
 
-          {/* Column 3 — Service Area Coverage */}
+          {/* Column 2 — Service Area Coverage */}
           <FooterColumn title={tx("footer_serving")}>
             {cities.map((c) => (
               <li key={c.slug}>
@@ -98,7 +72,7 @@ export function SiteFooter() {
             ))}
           </FooterColumn>
 
-          {/* Column 4 — Quick Links */}
+          {/* Column 3 — Quick Links */}
           <FooterColumn title={tx("footer_quick_links")}>
             <FooterLink href={link("/")}>{tx("footer_home")}</FooterLink>
             <FooterLink href={link("/services")}>{tx("footer_services")}</FooterLink>
