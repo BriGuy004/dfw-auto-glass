@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Phone } from "lucide-react";
 import { buildSeo } from "@/lib/seo";
 import { siteConfig } from "@/config/site";
-import { services } from "@/data/services";
+import { visibleServices } from "@/data/services";
 import { cities } from "@/data/cities";
 import { buildFAQPageSchema } from "@/lib/schema";
 import { QuoteForm } from "@/components/QuoteForm";
@@ -300,7 +300,7 @@ function Index() {
             una cotización gratis.
           </p>
           <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {services.map((s) => {
+            {visibleServices.map((s) => {
               const es = SERVICE_ES[s.slug];
               return (
                 <div

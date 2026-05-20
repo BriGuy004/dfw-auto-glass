@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Phone } from "lucide-react";
 import { buildSeo } from "@/lib/seo";
 import { siteConfig } from "@/config/site";
-import { services } from "@/data/services";
+import { visibleServices } from "@/data/services";
 import { cities } from "@/data/cities";
 import { buildFAQPageSchema } from "@/lib/schema";
 import { QuoteForm } from "@/components/QuoteForm";
@@ -259,7 +259,7 @@ function Index() {
             From a small rock chip on I-635 to a shattered windshield after a North Texas hailstorm, we handle the auto glass problems Dallas drivers deal with most. Our mobile service covers Dallas, Plano, Garland, Mesquite, Richardson, Carrollton, Irving, and Lewisville — often the same day. Call or text for a free quote.
           </p>
           <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {services.map((s) => (
+            {visibleServices.map((s) => (
               <div
                 key={s.slug}
                 className="flex flex-col rounded-xl border border-border bg-card p-6 shadow-sm transition hover:border-brand hover:shadow-md"

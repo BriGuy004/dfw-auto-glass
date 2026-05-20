@@ -7,6 +7,10 @@ export interface ServiceData {
   description: string;
   excerpt: string;
   placeholder?: boolean;
+  // When true, the service is omitted from nav menus, footer lists,
+  // homepage grids, the /services index, and the sitemap. The route file
+  // still ships, so direct-link access keeps working.
+  hidden?: boolean;
 }
 
 export const services: ServiceData[] = [
@@ -65,6 +69,7 @@ export const services: ServiceData[] = [
       "Sunroof or moonroof glass repair in Dallas. Specialty service for cracked, leaking, or shattered sunroofs. Free quotes.",
     excerpt: "Cracked or leaking sunroof? We handle the specialty work most shops skip.",
     placeholder: true,
+    hidden: true,
   },
   {
     slug: "adas-calibration",
@@ -110,6 +115,7 @@ export const services: ServiceData[] = [
       "Commercial fleet auto glass service in Dallas. Volume pricing, scheduled maintenance, billing accounts for delivery, contractor, and service fleets.",
     excerpt: "Running a fleet? We handle scheduled and emergency glass work with volume pricing and billing accounts.",
     placeholder: true,
+    hidden: true,
   },
   {
     slug: "classic-car-glass",
@@ -121,5 +127,13 @@ export const services: ServiceData[] = [
       "Classic and vintage car glass replacement in Dallas. Specialty sourcing for restored vehicles, rubber gaskets, original-style glass. Free quotes.",
     excerpt: "Restoring a classic? We source vintage glass and trim specialists usually outsource.",
     placeholder: true,
+    hidden: true,
   },
 ];
+
+// `services` is the full source-of-truth list (used by per-route lookups via
+// services.find). `visibleServices` is the nav-/sitemap-/index-facing subset
+// with anything flagged `hidden: true` filtered out.
+export const visibleServices: ServiceData[] = services.filter(
+  (s) => !s.hidden,
+);

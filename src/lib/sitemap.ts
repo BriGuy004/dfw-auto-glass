@@ -1,5 +1,5 @@
 import { siteConfig } from "@/config/site";
-import { services } from "@/data/services";
+import { visibleServices } from "@/data/services";
 import { cities } from "@/data/cities";
 import { learnArticles } from "@/data/learn";
 
@@ -33,7 +33,7 @@ export function buildSitemapXml(): string {
     { path: "/learn", priority: 0.8, changefreq: "weekly" },
     { path: "/about", priority: 0.8, changefreq: "weekly" },
     { path: "/contact", priority: 0.8, changefreq: "weekly" },
-    ...services.map((s) => ({
+    ...visibleServices.map((s) => ({
       path: `/services/${s.slug}`,
       priority: 0.7,
       changefreq: "monthly" as const,

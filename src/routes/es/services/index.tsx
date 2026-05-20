@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { buildSeo } from "@/lib/seo";
-import { services } from "@/data/services";
+import { visibleServices } from "@/data/services";
 import { buildBreadcrumbListSchema } from "@/lib/schema";
 
 const SERVICE_ES: Record<
@@ -90,7 +90,7 @@ function ServicesHub() {
           completo, calibración ADAS y cuentas de flota.
         </p>
         <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {services.map((s) => {
+          {visibleServices.map((s) => {
             const es = SERVICE_ES[s.slug];
             return (
               <li key={s.slug}>

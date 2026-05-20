@@ -3,7 +3,7 @@ import { useLocation } from "@tanstack/react-router";
 import { Menu, Phone } from "lucide-react";
 
 import { siteConfig } from "@/config/site";
-import { services } from "@/data/services";
+import { visibleServices } from "@/data/services";
 import { cities } from "@/data/cities";
 import { cn } from "@/lib/utils";
 import { detectLocale, localizedHref, t } from "@/lib/i18n";
@@ -119,7 +119,7 @@ export function SiteHeader() {
                   <NavigationMenuTrigger>{servicesLabel}</NavigationMenuTrigger>
                   <NavigationMenuContent>
                     <ul className="grid w-[480px] grid-cols-2 gap-1 p-4">
-                      {services.map((s) => (
+                      {visibleServices.map((s) => (
                         <li key={s.slug}>
                           <NavigationMenuLink asChild>
                             <a
@@ -194,7 +194,7 @@ export function SiteHeader() {
 
               <div className="mt-6 flex flex-col gap-6 text-sm">
                 <MobileSection title={servicesLabel}>
-                  {services.map((s) => (
+                  {visibleServices.map((s) => (
                     <MobileLink
                       key={s.slug}
                       href={link(`/services/${s.slug}`)}

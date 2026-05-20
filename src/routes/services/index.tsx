@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { buildSeo } from "@/lib/seo";
-import { services } from "@/data/services";
+import { visibleServices } from "@/data/services";
 import { buildBreadcrumbListSchema } from "@/lib/schema";
 
 export const Route = createFileRoute("/services/")({
@@ -31,7 +31,7 @@ function ServicesHub() {
           Everything we do — from chip repair to full replacement, ADAS calibration to fleet accounts.
         </p>
         <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {services.map((s) => (
+          {visibleServices.map((s) => (
             <li key={s.slug}>
               <a
                 href={`/services/${s.slug}`}

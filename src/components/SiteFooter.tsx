@@ -2,7 +2,7 @@ import { Phone, Mail } from "lucide-react";
 import { useLocation } from "@tanstack/react-router";
 
 import { siteConfig } from "@/config/site";
-import { services } from "@/data/services";
+import { visibleServices } from "@/data/services";
 import { cities } from "@/data/cities";
 import { detectLocale, localizedHref, t } from "@/lib/i18n";
 
@@ -102,7 +102,7 @@ export function SiteFooter() {
           <FooterColumn title={tx("footer_quick_links")}>
             <FooterLink href={link("/")}>{tx("footer_home")}</FooterLink>
             <FooterLink href={link("/services")}>{tx("footer_services")}</FooterLink>
-            {services.map((s) => (
+            {visibleServices.map((s) => (
               <FooterLink key={s.slug} href={link(`/services/${s.slug}`)}>
                 {locale === "es"
                   ? SERVICE_SHORT_ES[s.slug] ?? s.shortName
