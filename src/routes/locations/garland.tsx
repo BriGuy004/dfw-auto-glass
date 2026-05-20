@@ -142,7 +142,7 @@ export const Route = createFileRoute("/locations/garland")({
   component: LocationPage,
   head: () =>
     buildSeo({
-      title: "Auto Glass Garland, TX | Same-Day Windshield Repair & Replacement",
+      title: "Windshield Replacement in Garland, TX",
       description: DESCRIPTION,
       canonical: "/locations/garland",
       noindex: ENTRY.placeholder ?? false,

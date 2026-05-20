@@ -159,6 +159,7 @@ export const Route = createFileRoute("/")({
   component: Index,
   head: () =>
     buildSeo({
+      title: "Dallas Windshield Replacement & Auto Glass",
       description:
         "Mobile auto glass service across DFW: Dallas, Plano, Frisco, Garland, Irving. Windshield replacement, repair, ADAS recalibration. Call or text (972) 833-8883 for a free phone consultation.",
       canonical: "/",

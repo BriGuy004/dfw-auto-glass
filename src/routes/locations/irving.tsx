@@ -143,7 +143,7 @@ export const Route = createFileRoute("/locations/irving")({
   component: LocationPage,
   head: () =>
     buildSeo({
-      title: "Auto Glass Irving, TX | Same-Day Windshield Repair & Replacement",
+      title: "Windshield Replacement in Irving, TX",
       description: DESCRIPTION,
       canonical: "/locations/irving",
       noindex: ENTRY.placeholder ?? false,

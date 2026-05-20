@@ -141,7 +141,7 @@ export const Route = createFileRoute("/locations/lewisville")({
   component: LocationPage,
   head: () =>
     buildSeo({
-      title: "Auto Glass Lewisville, TX | Same-Day Windshield Repair & Replacement",
+      title: "Windshield Replacement in Lewisville, TX",
       description: DESCRIPTION,
       canonical: "/locations/lewisville",
       noindex: ENTRY.placeholder ?? false,

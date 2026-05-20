@@ -155,7 +155,7 @@ export const Route = createFileRoute("/locations/dallas")({
   component: LocationPage,
   head: () =>
     buildSeo({
-      title: "Auto Glass Dallas, TX | Same-Day Windshield Repair & Replacement",
+      title: "Windshield Replacement in Dallas, TX",
       description: DESCRIPTION,
       canonical: "/locations/dallas",
       noindex: ENTRY.placeholder ?? false,

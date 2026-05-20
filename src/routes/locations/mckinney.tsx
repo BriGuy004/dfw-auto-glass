@@ -141,7 +141,7 @@ export const Route = createFileRoute("/locations/mckinney")({
   component: LocationPage,
   head: () =>
     buildSeo({
-      title: "Auto Glass McKinney, TX | Same-Day Windshield Repair & Replacement",
+      title: "Windshield Replacement in McKinney, TX",
       description: DESCRIPTION,
       canonical: "/locations/mckinney",
       noindex: ENTRY.placeholder ?? false,

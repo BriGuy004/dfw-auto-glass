@@ -144,7 +144,7 @@ export const Route = createFileRoute("/locations/plano")({
   component: LocationPage,
   head: () =>
     buildSeo({
-      title: "Auto Glass Plano, TX | Same-Day Windshield Repair & Replacement",
+      title: "Windshield Replacement in Plano, TX",
       description: DESCRIPTION,
       canonical: "/locations/plano",
       noindex: ENTRY.placeholder ?? false,

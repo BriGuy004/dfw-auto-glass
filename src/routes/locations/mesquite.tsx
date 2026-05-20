@@ -141,7 +141,7 @@ export const Route = createFileRoute("/locations/mesquite")({
   component: LocationPage,
   head: () =>
     buildSeo({
-      title: "Auto Glass Mesquite, TX | Same-Day Windshield Repair & Replacement",
+      title: "Windshield Replacement in Mesquite, TX",
       description: DESCRIPTION,
       canonical: "/locations/mesquite",
       noindex: ENTRY.placeholder ?? false,

@@ -140,7 +140,7 @@ export const Route = createFileRoute("/locations/carrollton")({
   component: LocationPage,
   head: () =>
     buildSeo({
-      title: "Auto Glass Carrollton, TX | Same-Day Windshield Repair & Replacement",
+      title: "Windshield Replacement in Carrollton, TX",
       description: DESCRIPTION,
       canonical: "/locations/carrollton",
       noindex: ENTRY.placeholder ?? false,

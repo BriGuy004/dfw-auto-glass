@@ -56,7 +56,7 @@ export const Route = createFileRoute("/es/services/same-day-service")({
   component: ServicePage,
   head: () =>
     buildSeo({
-      title: "Servicio de Vidrio Automotriz el Mismo Día en Dallas-Fort Worth",
+      title: "Servicio el Mismo Día en Dallas-Fort Worth",
       description: SERVICE_DESCRIPTION,
       canonical: "/es/services/same-day-service",
       noindex: ENTRY.placeholder ?? false,

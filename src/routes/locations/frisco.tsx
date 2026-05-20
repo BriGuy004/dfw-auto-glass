@@ -142,7 +142,7 @@ export const Route = createFileRoute("/locations/frisco")({
   component: LocationPage,
   head: () =>
     buildSeo({
-      title: "Auto Glass Frisco, TX | Same-Day Windshield Repair & Replacement",
+      title: "Windshield Replacement in Frisco, TX",
       description: DESCRIPTION,
       canonical: "/locations/frisco",
       noindex: ENTRY.placeholder ?? false,

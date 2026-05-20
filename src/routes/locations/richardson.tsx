@@ -142,7 +142,7 @@ export const Route = createFileRoute("/locations/richardson")({
   component: LocationPage,
   head: () =>
     buildSeo({
-      title: "Auto Glass Richardson, TX | Same-Day Windshield Repair & Replacement",
+      title: "Windshield Replacement in Richardson, TX",
       description: DESCRIPTION,
       canonical: "/locations/richardson",
       noindex: ENTRY.placeholder ?? false,
