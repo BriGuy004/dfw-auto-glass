@@ -48,12 +48,12 @@ export const services: ServiceData[] = [
     slug: "back-window-replacement",
     name: "Back Window Replacement",
     shortName: "Rear Window Replacement",
-    h1: "Dallas Rear Window Replacement",
-    title: "Back Window Replacement Dallas, TX | Rear Glass",
+    h1: "Rear Window Replacement in Dallas-Fort Worth",
+    title: "Rear Window Replacement in Dallas-Fort Worth",
     description:
-      "Rear window replacement in Dallas-Fort Worth. Mobile service, defroster reconnection included. Free quotes.",
+      "Rear window replacement across DFW. Defroster, antenna, and backup camera connections reconnected. Mobile service to your home or workplace. Call (972) 833-8883.",
     excerpt: "Rear window shattered? We replace it with proper defroster grid reconnection.",
-    placeholder: true,
+    placeholder: false,
   },
   {
     slug: "sunroof-glass-repair",
