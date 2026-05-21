@@ -8,7 +8,7 @@ export const Route = createFileRoute("/about")({
     buildSeo({
       title: "About",
       description:
-        "Learn about Dallas Windshield and Auto Glass Pros — DFW auto glass service connecting drivers with vetted local technicians for same-day windshield repair, replacement, and ADAS recalibration.",
+        `Learn about ${siteConfig.brandName} — DFW auto glass service connecting drivers with vetted local technicians for same-day windshield repair, replacement, and ADAS recalibration.`,
       canonical: "/about",
     }),
 });
@@ -18,11 +18,11 @@ function AboutPage() {
     <main className="bg-background">
       <section className="container mx-auto max-w-3xl px-4 py-16">
         <h1 className="text-4xl font-bold tracking-tight">
-          About Dallas Windshield and Auto Glass Pros
+          About {siteConfig.brandName}
         </h1>
 
         <p className="mt-6 text-base leading-7">
-          Dallas Windshield and Auto Glass Pros is a Dallas-Fort Worth auto glass service connecting drivers with vetted local technicians for same-day windshield repair, replacement, and ADAS recalibration. Whether you're dealing with a fresh rock chip on I-635, a cracked windshield blocking your inspection sticker, or a side window broken from a break-in, we'll get you a real quote and a technician on the way without the runaround.
+          {siteConfig.brandName} is a Dallas-Fort Worth auto glass service connecting drivers with vetted local technicians for same-day windshield repair, replacement, and ADAS recalibration. Whether you're dealing with a fresh rock chip on I-635, a cracked windshield blocking your inspection sticker, or a side window broken from a break-in, we'll get you a real quote and a technician on the way without the runaround.
         </p>
 
         <h2 className="mt-12 text-2xl font-semibold tracking-tight">What we do</h2>

@@ -329,7 +329,7 @@ export function standardCityFaqs(cityName: string) {
     },
     {
       question: `¿Los operadores de vidrio automotriz en ${cityName} están con licencia y asegurados?`,
-      answer: `Los operadores de vidrio automotriz en ${cityName} con los que conectamos a los conductores tienen el seguro y las credenciales estándar esperadas para el trabajo de vidrio automotriz en Texas. Dallas Windshield and Auto Glass Pros es un servicio de enrutamiento de prospectos; la instalación en sí la realiza el operador local con el que lo conectamos. Los detalles del operador se confirman antes del despacho.`,
+      answer: `Los operadores de vidrio automotriz en ${cityName} con los que conectamos a los conductores tienen el seguro y las credenciales estándar esperadas para el trabajo de vidrio automotriz en Texas. ${siteConfig.brandName} es un servicio de enrutamiento de prospectos; la instalación en sí la realiza el operador local con el que lo conectamos. Los detalles del operador se confirman antes del despacho.`,
     },
     {
       question:

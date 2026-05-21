@@ -7,7 +7,7 @@ export const Route = createFileRoute("/es/terms")({
   head: () =>
     buildSeo({
       title: "Términos y Condiciones",
-      description: `Términos y condiciones de Dallas Windshield and Auto Glass Pros — Servicio de generación de prospectos operado por ${siteConfig.legalEntity} en Dallas-Fort Worth.`,
+      description: `Términos y condiciones de ${siteConfig.brandName} — Servicio de generación de prospectos operado por ${siteConfig.legalEntity} en Dallas-Fort Worth.`,
       canonical: "/es/terms",
     }),
 });
@@ -61,7 +61,7 @@ function TermsPage() {
             <strong>Términos y Condiciones</strong> (también denominados "Términos") son los presentes Términos y Condiciones, que constituyen el acuerdo íntegro entre Usted y la Empresa respecto al uso del Servicio.
           </li>
           <li>
-            <strong>Sitio Web</strong> se refiere a Dallas Windshield and Auto Glass Pros, accesible desde{" "}
+            <strong>Sitio Web</strong> se refiere a {siteConfig.brandName}, accesible desde{" "}
             <a
               href="https://windshieldprosdallas.com"
               className="text-primary underline hover:text-primary/80"

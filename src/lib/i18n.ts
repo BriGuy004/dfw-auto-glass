@@ -70,7 +70,7 @@ export const T = {
     footer_learn: "Learn",
     footer_contact: "Contact",
     footer_about: "About",
-    footer_disclosure: `Operated by ${siteConfig.legalEntity}. Dallas Windshield and Auto Glass Pros shares information with local, licensed, and insured auto glass vendors who will reach out and contact you the consumer with the information provided here.`,
+    footer_disclosure: `Operated by ${siteConfig.legalEntity}. ${siteConfig.brandName} shares information with local, licensed, and insured auto glass vendors who will reach out and contact you the consumer with the information provided here.`,
     footer_rights: "All rights reserved.",
     // Quote form
     form_required: "indicates required",

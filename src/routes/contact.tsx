@@ -9,9 +9,9 @@ export const Route = createFileRoute("/contact")({
   component: ContactPage,
   head: () =>
     buildSeo({
-      title: "Contact Dallas Auto Glass Pros",
+      title: `Contact ${siteConfig.brandShort}`,
       description:
-        "Contact Dallas Windshield and Auto Glass Pros for a free auto glass quote — same-day mobile windshield replacement and repair across the DFW Metroplex.",
+        `Contact ${siteConfig.brandName} for a free auto glass quote — same-day mobile windshield replacement and repair across the DFW Metroplex.`,
       canonical: "/contact",
       schema: [
         buildBreadcrumbListSchema({
@@ -34,7 +34,7 @@ function ContactPage() {
               Contact Us
             </p>
             <h1 className="text-3xl font-extrabold leading-tight md:text-5xl">
-              Contact Dallas Windshield and Auto Glass Pros
+              Contact {siteConfig.brandName}
             </h1>
             <p className="mt-5 text-base text-muted-foreground md:text-lg">
               Fastest way to reach us is by phone. Tell us the year, make, and

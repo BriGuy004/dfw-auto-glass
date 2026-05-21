@@ -174,7 +174,7 @@ function Index() {
         <div className="mx-auto grid max-w-6xl items-start gap-10 px-4 py-10 md:grid-cols-[1.1fr_0.9fr] md:gap-12 md:py-14">
           <div className="flex flex-col">
             <h1 className="text-3xl font-extrabold leading-tight md:text-5xl">
-              Dallas Windshield and Auto Glass Pros
+              {siteConfig.brandName}
             </h1>
             <h2 className="mt-3 text-xl font-semibold text-muted-foreground md:text-2xl">
               Windshield Repair &amp; Replacement in Dallas, TX

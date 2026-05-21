@@ -9,9 +9,9 @@ export const Route = createFileRoute("/es/contact")({
   component: ContactPage,
   head: () =>
     buildSeo({
-      title: "Contacte a Dallas Auto Glass Pros",
+      title: `Contacte a ${siteConfig.brandShort}`,
       description:
-        "Contacte a Dallas Windshield and Auto Glass Pros para una cotización gratis de vidrio automotriz — reemplazo y reparación de parabrisas el mismo día con servicio móvil en todo el metro DFW.",
+        `Contacte a ${siteConfig.brandName} para una cotización gratis de vidrio automotriz — reemplazo y reparación de parabrisas el mismo día con servicio móvil en todo el metro DFW.`,
       canonical: "/es/contact",
       schema: [
         buildBreadcrumbListSchema({
@@ -34,7 +34,7 @@ function ContactPage() {
               Contáctenos
             </p>
             <h1 className="text-3xl font-extrabold leading-tight md:text-5xl">
-              Contacte a Dallas Windshield and Auto Glass Pros
+              Contacte a {siteConfig.brandName}
             </h1>
             <p className="mt-5 text-base text-muted-foreground md:text-lg">
               La forma más rápida de comunicarse con nosotros es por teléfono.

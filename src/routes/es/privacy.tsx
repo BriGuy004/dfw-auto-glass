@@ -8,7 +8,7 @@ export const Route = createFileRoute("/es/privacy")({
     buildSeo({
       title: "Política de Privacidad",
       description:
-        "Cómo Dallas Windshield and Auto Glass Pros recopila, utiliza y comparte Su información cuando Usted solicita una cotización de vidrio automotriz.",
+        `Cómo ${siteConfig.brandName} recopila, utiliza y comparte Su información cuando Usted solicita una cotización de vidrio automotriz.`,
       canonical: "/es/privacy",
     }),
 });
@@ -69,7 +69,7 @@ function PrivacyPage() {
             <strong>Datos de Uso</strong> se refiere a los datos recopilados automáticamente, ya sea por el uso del Servicio o generados por la propia infraestructura del Servicio (por ejemplo, la duración de la visita a una página).
           </li>
           <li>
-            <strong>Sitio Web</strong> se refiere a Dallas Windshield and Auto Glass Pros, accesible desde{" "}
+            <strong>Sitio Web</strong> se refiere a {siteConfig.brandName}, accesible desde{" "}
             <a
               href="https://windshieldprosdallas.com"
               className="text-primary underline hover:text-primary/80"

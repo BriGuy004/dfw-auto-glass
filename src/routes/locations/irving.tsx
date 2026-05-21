@@ -126,7 +126,7 @@ const FAQS = [
   {
     question: "Are auto glass operators in Irving licensed and insured?",
     answer:
-      "The Irving auto glass operators we connect drivers with carry the standard insurance and credentials expected for auto glass work in Texas. Dallas Windshield and Auto Glass Pros is a lead-routing service; the installation itself is performed by the local operator we connect you with. Operator details are confirmed before dispatch.",
+      `The Irving auto glass operators we connect drivers with carry the standard insurance and credentials expected for auto glass work in Texas. ${siteConfig.brandName} is a lead-routing service; the installation itself is performed by the local operator we connect you with. Operator details are confirmed before dispatch.`,
   },
   {
     question: "What if I drive a Tesla, Lexus, or other vehicle with ADAS?",

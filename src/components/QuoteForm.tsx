@@ -43,7 +43,7 @@ export function QuoteForm({ source, compact = false }: QuoteFormProps) {
 
   // Subject prefix stays English so the lead-routing inbox keeps a consistent
   // searchable subject across both languages; locale is appended for triage.
-  const subject = `New Lead - Dallas Windshield and Auto Glass Pros - ${source} [${locale}]`;
+  const subject = `New Lead - ${siteConfig.brandName} - ${source} [${locale}]`;
 
   return (
     <div

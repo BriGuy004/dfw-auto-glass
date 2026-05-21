@@ -7,7 +7,7 @@ export const Route = createFileRoute("/terms")({
   head: () =>
     buildSeo({
       title: "Terms of Service",
-      description: `Terms of service for Dallas Windshield and Auto Glass Pros — lead generation Service operated by ${siteConfig.legalEntity} in Dallas-Fort Worth.`,
+      description: `Terms of service for ${siteConfig.brandName} — lead generation Service operated by ${siteConfig.legalEntity} in Dallas-Fort Worth.`,
       canonical: "/terms",
     }),
 });
@@ -61,7 +61,7 @@ function TermsPage() {
             <strong>Terms and Conditions</strong> (also referred to as "Terms") mean these Terms and Conditions that form the entire agreement between You and the Company regarding the use of the Service.
           </li>
           <li>
-            <strong>Website</strong> refers to Dallas Windshield and Auto Glass Pros, accessible from{" "}
+            <strong>Website</strong> refers to {siteConfig.brandName}, accessible from{" "}
             <a
               href="https://windshieldprosdallas.com"
               className="text-primary underline hover:text-primary/80"

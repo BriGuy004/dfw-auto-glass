@@ -8,7 +8,7 @@ export const Route = createFileRoute("/es/about")({
     buildSeo({
       title: "Acerca de",
       description:
-        "Conozca a Dallas Windshield and Auto Glass Pros — servicio de vidrio automotriz en DFW que conecta a conductores con técnicos locales verificados para reparación de parabrisas, reemplazo y recalibración ADAS el mismo día.",
+        `Conozca a ${siteConfig.brandName} — servicio de vidrio automotriz en DFW que conecta a conductores con técnicos locales verificados para reparación de parabrisas, reemplazo y recalibración ADAS el mismo día.`,
       canonical: "/es/about",
     }),
 });
@@ -18,11 +18,11 @@ function AboutPage() {
     <main className="bg-background">
       <section className="container mx-auto max-w-3xl px-4 py-16">
         <h1 className="text-4xl font-bold tracking-tight">
-          Acerca de Dallas Windshield and Auto Glass Pros
+          Acerca de {siteConfig.brandName}
         </h1>
 
         <p className="mt-6 text-base leading-7">
-          Dallas Windshield and Auto Glass Pros es un servicio de vidrio automotriz en el área de Dallas-Fort Worth que conecta a los conductores con técnicos locales verificados para reparación de parabrisas, reemplazo y recalibración ADAS el mismo día. Ya sea que tenga una piedra que astilló su parabrisas en la I-635, una grieta que le impide pasar la inspección vehicular, o una ventana lateral rota por un robo, le conseguimos una cotización real y un técnico en camino sin vueltas.
+          {siteConfig.brandName} es un servicio de vidrio automotriz en el área de Dallas-Fort Worth que conecta a los conductores con técnicos locales verificados para reparación de parabrisas, reemplazo y recalibración ADAS el mismo día. Ya sea que tenga una piedra que astilló su parabrisas en la I-635, una grieta que le impide pasar la inspección vehicular, o una ventana lateral rota por un robo, le conseguimos una cotización real y un técnico en camino sin vueltas.
         </p>
 
         <h2 className="mt-12 text-2xl font-semibold tracking-tight">Lo que hacemos</h2>
