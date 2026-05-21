@@ -3,7 +3,6 @@ import { useLocation } from "@tanstack/react-router";
 
 import { siteConfig } from "@/config/site";
 import { visibleServices } from "@/data/services";
-import { cities } from "@/data/cities";
 import { detectLocale, localizedHref, t } from "@/lib/i18n";
 
 const SERVICE_SHORT_ES: Record<string, string> = {
@@ -60,7 +59,7 @@ export function SiteFooter() {
 
           {/* Column 2 — Service Area Coverage */}
           <FooterColumn title={tx("footer_serving")}>
-            {cities.map((c) => (
+            {siteConfig.cities.map((c) => (
               <li key={c.slug}>
                 <a
                   href={link(`/locations/${c.slug}`)}

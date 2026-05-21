@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { buildSeo } from "@/lib/seo";
-import { cities } from "@/data/cities";
+import { siteConfig } from "@/config/site";
 import { buildBreadcrumbListSchema } from "@/lib/schema";
 
 const CITY_EXCERPT_ES: Record<string, string> = {
@@ -57,7 +57,7 @@ function LocationsHub() {
           Elija su ciudad para detalles locales.
         </p>
         <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {cities.map((c) => (
+          {siteConfig.cities.map((c) => (
             <li key={c.slug}>
               <a
                 href={`/es/locations/${c.slug}`}

@@ -4,13 +4,13 @@ import {
   buildBreadcrumbListSchema,
   buildFAQPageSchema,
 } from "@/lib/schema";
-import { cities } from "@/data/cities";
+import { siteConfig } from "@/config/site";
 import {
   EsLocationPage,
   standardCityFaqs,
 } from "@/components/EsLocationPage";
 
-const ENTRY = cities.find((c) => c.slug === "frisco")!;
+const ENTRY = siteConfig.cities.find((c) => c.slug === "frisco")!;
 
 const NEIGHBORHOODS = [
   "The Star District",

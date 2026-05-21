@@ -16,15 +16,15 @@ export function buildLocalBusinessSchema() {
     openingHours: siteConfig.business.openingHours,
     geo: {
       "@type": "GeoCoordinates",
-      latitude: 32.7767,
-      longitude: -96.7970,
+      latitude: siteConfig.coordinates.lat,
+      longitude: siteConfig.coordinates.lng,
     },
     serviceArea: {
       "@type": "GeoCircle",
       geoMidpoint: {
         "@type": "GeoCoordinates",
-        latitude: 32.7767,
-        longitude: -96.7970,
+        latitude: siteConfig.coordinates.lat,
+        longitude: siteConfig.coordinates.lng,
       },
       geoRadius: "50000",
     },

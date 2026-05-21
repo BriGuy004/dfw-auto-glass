@@ -4,13 +4,13 @@ import {
   buildBreadcrumbListSchema,
   buildFAQPageSchema,
 } from "@/lib/schema";
-import { cities } from "@/data/cities";
+import { siteConfig } from "@/config/site";
 import {
   EsLocationPage,
   standardCityFaqs,
 } from "@/components/EsLocationPage";
 
-const ENTRY = cities.find((c) => c.slug === "carrollton")!;
+const ENTRY = siteConfig.cities.find((c) => c.slug === "carrollton")!;
 
 const NEIGHBORHOODS = [
   "Old Downtown Carrollton",

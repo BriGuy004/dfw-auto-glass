@@ -4,7 +4,6 @@ import { Menu, Phone } from "lucide-react";
 
 import { siteConfig } from "@/config/site";
 import { visibleServices } from "@/data/services";
-import { cities } from "@/data/cities";
 import { cn } from "@/lib/utils";
 import { detectLocale, localizedHref, t } from "@/lib/i18n";
 import { LanguageToggle } from "@/components/LanguageToggle";
@@ -148,7 +147,7 @@ export function SiteHeader() {
                   <NavigationMenuTrigger>{locationsLabel}</NavigationMenuTrigger>
                   <NavigationMenuContent>
                     <ul className="grid w-[320px] grid-cols-2 gap-1 p-4">
-                      {cities.map((c) => (
+                      {siteConfig.cities.map((c) => (
                         <li key={c.slug}>
                           <NavigationMenuLink asChild>
                             <a
@@ -218,7 +217,7 @@ export function SiteHeader() {
                 </MobileSection>
 
                 <MobileSection title={locationsLabel}>
-                  {cities.map((c) => (
+                  {siteConfig.cities.map((c) => (
                     <MobileLink
                       key={c.slug}
                       href={link(`/locations/${c.slug}`)}

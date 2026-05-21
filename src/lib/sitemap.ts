@@ -1,6 +1,5 @@
 import { siteConfig } from "@/config/site";
 import { visibleServices } from "@/data/services";
-import { cities } from "@/data/cities";
 import { learnArticles } from "@/data/learn";
 
 interface SitemapEntry {
@@ -38,7 +37,7 @@ export function buildSitemapXml(): string {
       priority: 0.7,
       changefreq: "monthly" as const,
     })),
-    ...cities.map((c) => ({
+    ...siteConfig.cities.map((c) => ({
       path: `/locations/${c.slug}`,
       priority: 0.7,
       changefreq: "monthly" as const,

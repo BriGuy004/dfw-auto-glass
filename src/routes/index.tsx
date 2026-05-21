@@ -3,7 +3,6 @@ import { Phone } from "lucide-react";
 import { buildSeo } from "@/lib/seo";
 import { siteConfig } from "@/config/site";
 import { visibleServices } from "@/data/services";
-import { cities } from "@/data/cities";
 import { buildFAQPageSchema } from "@/lib/schema";
 import { QuoteForm } from "@/components/QuoteForm";
 import {
@@ -366,7 +365,7 @@ function Index() {
             We serve Dallas and the major surrounding suburbs across the Dallas Metroplex, with same-day service available for many addresses.
           </p>
           <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {cities.map((c) => (
+            {siteConfig.cities.map((c) => (
               <li key={c.slug}>
                 <a
                   href={`/locations/${c.slug}`}

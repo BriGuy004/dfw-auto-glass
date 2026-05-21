@@ -7,7 +7,6 @@ import {
   buildBreadcrumbListSchema,
   buildFAQPageSchema,
 } from "@/lib/schema";
-import { cities } from "@/data/cities";
 import {
   Accordion,
   AccordionContent,
@@ -15,7 +14,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 
-const ENTRY = cities.find((c) => c.slug === "mesquite")!;
+const ENTRY = siteConfig.cities.find((c) => c.slug === "mesquite")!;
 const PHONE = siteConfig.phone.display;
 const TEL = `tel:${siteConfig.phone.tel}`;
 const SMS = `sms:${siteConfig.phone.tel}`;
