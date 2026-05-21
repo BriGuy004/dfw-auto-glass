@@ -77,6 +77,10 @@ export interface LocationPageProps {
   servicesIntro: string;
   insuranceOpener?: string;
   customFaq?: { question: string; answer: string };
+  // Route head() metadata — not rendered by the LocationPage component; the
+  // dynamic /locations/$slug route reads it to build the per-city
+  // <meta name="description"> + og:description + twitter:description.
+  metaDescription: string;
 }
 
 export function LocationPage({

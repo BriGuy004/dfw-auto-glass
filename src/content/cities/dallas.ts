@@ -58,6 +58,7 @@ export const dallasCity: LocationPageProps = {
   insuranceOpener:
     "In many cases, yes. Texas comprehensive auto policies often cover windshield repair and replacement, and many carriers offer a separate Auto Glass Endorsement that waives the deductible on chip repair. Coverage and deductible amounts depend on your specific policy, so it is smart to confirm with your insurer before assuming.",
   customFaq,
+  metaDescription: `Mobile auto glass service in Dallas, TX — Uptown, Lakewood, Oak Cliff, North Dallas. Windshield replacement and repair at your home or office. Call or text ${PHONE}.`,
 };
 
 export const dallasFaqs = buildCityFaqs("Dallas", customFaq);

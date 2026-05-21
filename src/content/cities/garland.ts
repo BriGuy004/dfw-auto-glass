@@ -37,6 +37,7 @@ export const garlandCity: LocationPageProps = {
   ],
   servicesIntro: `From a rock chip picked up on I-635 near Firewheel to a windshield shattered after a North Texas hailstorm rolling in off Lake Ray Hubbard, the Garland operators we connect drivers with handle the full range of auto glass work. Call ${PHONE} for a phone consultation, or text a photo of the damage and the vehicle year, make, and model.`,
   customFaq,
+  metaDescription: `Mobile auto glass service in Garland, TX — Firewheel, Downtown Garland, Lake Ray Hubbard area, Duck Creek. Windshield replacement and repair at your home or office. Call or text ${PHONE}.`,
 };
 
 export const garlandFaqs = buildCityFaqs("Garland", customFaq);

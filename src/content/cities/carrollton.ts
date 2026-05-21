@@ -37,6 +37,7 @@ export const carrolltonCity: LocationPageProps = {
   ],
   servicesIntro: `From a rock chip picked up on I-35E near Hebron to a windshield shattered after a North Texas hailstorm, the Carrollton operators we connect drivers with handle the full range of auto glass work. Call ${PHONE} for a phone consultation, or text a photo of the damage and the vehicle year, make, and model.`,
   customFaq,
+  metaDescription: `Mobile auto glass service in Carrollton, TX — Old Downtown Carrollton, Hebron, Trinity Mills, Indian Creek. Windshield replacement and repair at your home or office. Call or text ${PHONE}.`,
 };
 
 export const carrolltonFaqs = buildCityFaqs("Carrollton", customFaq);

@@ -37,6 +37,7 @@ export const friscoCity: LocationPageProps = {
   ],
   servicesIntro: `From a rock chip picked up on the Dallas North Tollway near The Star to a windshield shattered after a Collin County hailstorm, the Frisco operators we connect drivers with handle the full range of auto glass work. Call ${PHONE} for a phone consultation, or text a photo of the damage and the vehicle year, make, and model.`,
   customFaq,
+  metaDescription: `Mobile auto glass service in Frisco, TX — Star District, Stonebriar, Phillips Creek Ranch, Frisco Square. Windshield replacement and repair at your home or office. Call or text ${PHONE}.`,
 };
 
 export const friscoFaqs = buildCityFaqs("Frisco", customFaq);

@@ -37,6 +37,7 @@ export const irvingCity: LocationPageProps = {
   ],
   servicesIntro: `From a rock chip picked up on SH-114 between Las Colinas and DFW Airport to a windshield shattered after a North Texas hailstorm, the Irving operators we connect drivers with handle the full range of auto glass work. Call ${PHONE} for a phone consultation, or text a photo of the damage and the vehicle year, make, and model.`,
   customFaq,
+  metaDescription: `Mobile auto glass service in Irving, TX — Las Colinas, Valley Ranch, Downtown Irving, MacArthur Park. Windshield replacement and repair at your home or office. Call or text ${PHONE}.`,
 };
 
 export const irvingFaqs = buildCityFaqs("Irving", customFaq);

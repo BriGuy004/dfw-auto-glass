@@ -37,6 +37,7 @@ export const richardsonCity: LocationPageProps = {
   ],
   servicesIntro: `From a rock chip picked up on US-75 near the Telecom Corridor to a windshield shattered after a North Texas hailstorm, the Richardson operators we connect drivers with handle the full range of auto glass work. Call ${PHONE} for a phone consultation, or text a photo of the damage and the vehicle year, make, and model.`,
   customFaq,
+  metaDescription: `Mobile auto glass service in Richardson, TX — Telecom Corridor, CityLine, Canyon Creek, J.J. Pearce. Windshield replacement and repair at your home or office. Call or text ${PHONE}.`,
 };
 
 export const richardsonFaqs = buildCityFaqs("Richardson", customFaq);

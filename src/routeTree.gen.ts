@@ -28,16 +28,7 @@ import { Route as ServicesCommercialFleetGlassRouteImport } from './routes/servi
 import { Route as ServicesClassicCarGlassRouteImport } from './routes/services/classic-car-glass'
 import { Route as ServicesBackWindowReplacementRouteImport } from './routes/services/back-window-replacement'
 import { Route as ServicesAdasCalibrationRouteImport } from './routes/services/adas-calibration'
-import { Route as LocationsRichardsonRouteImport } from './routes/locations/richardson'
-import { Route as LocationsPlanoRouteImport } from './routes/locations/plano'
-import { Route as LocationsMesquiteRouteImport } from './routes/locations/mesquite'
-import { Route as LocationsMckinneyRouteImport } from './routes/locations/mckinney'
-import { Route as LocationsLewisvilleRouteImport } from './routes/locations/lewisville'
-import { Route as LocationsIrvingRouteImport } from './routes/locations/irving'
-import { Route as LocationsGarlandRouteImport } from './routes/locations/garland'
-import { Route as LocationsFriscoRouteImport } from './routes/locations/frisco'
-import { Route as LocationsDallasRouteImport } from './routes/locations/dallas'
-import { Route as LocationsCarrolltonRouteImport } from './routes/locations/carrollton'
+import { Route as LocationsSlugRouteImport } from './routes/locations/$slug'
 import { Route as LearnWindshieldWiperIssuesAfterReplacementRouteImport } from './routes/learn/windshield-wiper-issues-after-replacement'
 import { Route as LearnWindshieldReplacementCostDallasRouteImport } from './routes/learn/windshield-replacement-cost-dallas'
 import { Route as LearnWindshieldRepairVsReplacementRouteImport } from './routes/learn/windshield-repair-vs-replacement'
@@ -197,54 +188,9 @@ const ServicesAdasCalibrationRoute = ServicesAdasCalibrationRouteImport.update({
   path: '/services/adas-calibration',
   getParentRoute: () => rootRouteImport,
 } as any)
-const LocationsRichardsonRoute = LocationsRichardsonRouteImport.update({
-  id: '/locations/richardson',
-  path: '/locations/richardson',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LocationsPlanoRoute = LocationsPlanoRouteImport.update({
-  id: '/locations/plano',
-  path: '/locations/plano',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LocationsMesquiteRoute = LocationsMesquiteRouteImport.update({
-  id: '/locations/mesquite',
-  path: '/locations/mesquite',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LocationsMckinneyRoute = LocationsMckinneyRouteImport.update({
-  id: '/locations/mckinney',
-  path: '/locations/mckinney',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LocationsLewisvilleRoute = LocationsLewisvilleRouteImport.update({
-  id: '/locations/lewisville',
-  path: '/locations/lewisville',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LocationsIrvingRoute = LocationsIrvingRouteImport.update({
-  id: '/locations/irving',
-  path: '/locations/irving',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LocationsGarlandRoute = LocationsGarlandRouteImport.update({
-  id: '/locations/garland',
-  path: '/locations/garland',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LocationsFriscoRoute = LocationsFriscoRouteImport.update({
-  id: '/locations/frisco',
-  path: '/locations/frisco',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LocationsDallasRoute = LocationsDallasRouteImport.update({
-  id: '/locations/dallas',
-  path: '/locations/dallas',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LocationsCarrolltonRoute = LocationsCarrolltonRouteImport.update({
-  id: '/locations/carrollton',
-  path: '/locations/carrollton',
+const LocationsSlugRoute = LocationsSlugRouteImport.update({
+  id: '/locations/$slug',
+  path: '/locations/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LearnWindshieldWiperIssuesAfterReplacementRoute =
@@ -598,16 +544,7 @@ export interface FileRoutesByFullPath {
   '/learn/windshield-repair-vs-replacement': typeof LearnWindshieldRepairVsReplacementRoute
   '/learn/windshield-replacement-cost-dallas': typeof LearnWindshieldReplacementCostDallasRoute
   '/learn/windshield-wiper-issues-after-replacement': typeof LearnWindshieldWiperIssuesAfterReplacementRoute
-  '/locations/carrollton': typeof LocationsCarrolltonRoute
-  '/locations/dallas': typeof LocationsDallasRoute
-  '/locations/frisco': typeof LocationsFriscoRoute
-  '/locations/garland': typeof LocationsGarlandRoute
-  '/locations/irving': typeof LocationsIrvingRoute
-  '/locations/lewisville': typeof LocationsLewisvilleRoute
-  '/locations/mckinney': typeof LocationsMckinneyRoute
-  '/locations/mesquite': typeof LocationsMesquiteRoute
-  '/locations/plano': typeof LocationsPlanoRoute
-  '/locations/richardson': typeof LocationsRichardsonRoute
+  '/locations/$slug': typeof LocationsSlugRoute
   '/services/adas-calibration': typeof ServicesAdasCalibrationRoute
   '/services/back-window-replacement': typeof ServicesBackWindowReplacementRoute
   '/services/classic-car-glass': typeof ServicesClassicCarGlassRoute
@@ -686,16 +623,7 @@ export interface FileRoutesByTo {
   '/learn/windshield-repair-vs-replacement': typeof LearnWindshieldRepairVsReplacementRoute
   '/learn/windshield-replacement-cost-dallas': typeof LearnWindshieldReplacementCostDallasRoute
   '/learn/windshield-wiper-issues-after-replacement': typeof LearnWindshieldWiperIssuesAfterReplacementRoute
-  '/locations/carrollton': typeof LocationsCarrolltonRoute
-  '/locations/dallas': typeof LocationsDallasRoute
-  '/locations/frisco': typeof LocationsFriscoRoute
-  '/locations/garland': typeof LocationsGarlandRoute
-  '/locations/irving': typeof LocationsIrvingRoute
-  '/locations/lewisville': typeof LocationsLewisvilleRoute
-  '/locations/mckinney': typeof LocationsMckinneyRoute
-  '/locations/mesquite': typeof LocationsMesquiteRoute
-  '/locations/plano': typeof LocationsPlanoRoute
-  '/locations/richardson': typeof LocationsRichardsonRoute
+  '/locations/$slug': typeof LocationsSlugRoute
   '/services/adas-calibration': typeof ServicesAdasCalibrationRoute
   '/services/back-window-replacement': typeof ServicesBackWindowReplacementRoute
   '/services/classic-car-glass': typeof ServicesClassicCarGlassRoute
@@ -775,16 +703,7 @@ export interface FileRoutesById {
   '/learn/windshield-repair-vs-replacement': typeof LearnWindshieldRepairVsReplacementRoute
   '/learn/windshield-replacement-cost-dallas': typeof LearnWindshieldReplacementCostDallasRoute
   '/learn/windshield-wiper-issues-after-replacement': typeof LearnWindshieldWiperIssuesAfterReplacementRoute
-  '/locations/carrollton': typeof LocationsCarrolltonRoute
-  '/locations/dallas': typeof LocationsDallasRoute
-  '/locations/frisco': typeof LocationsFriscoRoute
-  '/locations/garland': typeof LocationsGarlandRoute
-  '/locations/irving': typeof LocationsIrvingRoute
-  '/locations/lewisville': typeof LocationsLewisvilleRoute
-  '/locations/mckinney': typeof LocationsMckinneyRoute
-  '/locations/mesquite': typeof LocationsMesquiteRoute
-  '/locations/plano': typeof LocationsPlanoRoute
-  '/locations/richardson': typeof LocationsRichardsonRoute
+  '/locations/$slug': typeof LocationsSlugRoute
   '/services/adas-calibration': typeof ServicesAdasCalibrationRoute
   '/services/back-window-replacement': typeof ServicesBackWindowReplacementRoute
   '/services/classic-car-glass': typeof ServicesClassicCarGlassRoute
@@ -865,16 +784,7 @@ export interface FileRouteTypes {
     | '/learn/windshield-repair-vs-replacement'
     | '/learn/windshield-replacement-cost-dallas'
     | '/learn/windshield-wiper-issues-after-replacement'
-    | '/locations/carrollton'
-    | '/locations/dallas'
-    | '/locations/frisco'
-    | '/locations/garland'
-    | '/locations/irving'
-    | '/locations/lewisville'
-    | '/locations/mckinney'
-    | '/locations/mesquite'
-    | '/locations/plano'
-    | '/locations/richardson'
+    | '/locations/$slug'
     | '/services/adas-calibration'
     | '/services/back-window-replacement'
     | '/services/classic-car-glass'
@@ -953,16 +863,7 @@ export interface FileRouteTypes {
     | '/learn/windshield-repair-vs-replacement'
     | '/learn/windshield-replacement-cost-dallas'
     | '/learn/windshield-wiper-issues-after-replacement'
-    | '/locations/carrollton'
-    | '/locations/dallas'
-    | '/locations/frisco'
-    | '/locations/garland'
-    | '/locations/irving'
-    | '/locations/lewisville'
-    | '/locations/mckinney'
-    | '/locations/mesquite'
-    | '/locations/plano'
-    | '/locations/richardson'
+    | '/locations/$slug'
     | '/services/adas-calibration'
     | '/services/back-window-replacement'
     | '/services/classic-car-glass'
@@ -1041,16 +942,7 @@ export interface FileRouteTypes {
     | '/learn/windshield-repair-vs-replacement'
     | '/learn/windshield-replacement-cost-dallas'
     | '/learn/windshield-wiper-issues-after-replacement'
-    | '/locations/carrollton'
-    | '/locations/dallas'
-    | '/locations/frisco'
-    | '/locations/garland'
-    | '/locations/irving'
-    | '/locations/lewisville'
-    | '/locations/mckinney'
-    | '/locations/mesquite'
-    | '/locations/plano'
-    | '/locations/richardson'
+    | '/locations/$slug'
     | '/services/adas-calibration'
     | '/services/back-window-replacement'
     | '/services/classic-car-glass'
@@ -1130,16 +1022,7 @@ export interface RootRouteChildren {
   LearnWindshieldRepairVsReplacementRoute: typeof LearnWindshieldRepairVsReplacementRoute
   LearnWindshieldReplacementCostDallasRoute: typeof LearnWindshieldReplacementCostDallasRoute
   LearnWindshieldWiperIssuesAfterReplacementRoute: typeof LearnWindshieldWiperIssuesAfterReplacementRoute
-  LocationsCarrolltonRoute: typeof LocationsCarrolltonRoute
-  LocationsDallasRoute: typeof LocationsDallasRoute
-  LocationsFriscoRoute: typeof LocationsFriscoRoute
-  LocationsGarlandRoute: typeof LocationsGarlandRoute
-  LocationsIrvingRoute: typeof LocationsIrvingRoute
-  LocationsLewisvilleRoute: typeof LocationsLewisvilleRoute
-  LocationsMckinneyRoute: typeof LocationsMckinneyRoute
-  LocationsMesquiteRoute: typeof LocationsMesquiteRoute
-  LocationsPlanoRoute: typeof LocationsPlanoRoute
-  LocationsRichardsonRoute: typeof LocationsRichardsonRoute
+  LocationsSlugRoute: typeof LocationsSlugRoute
   ServicesAdasCalibrationRoute: typeof ServicesAdasCalibrationRoute
   ServicesBackWindowReplacementRoute: typeof ServicesBackWindowReplacementRoute
   ServicesClassicCarGlassRoute: typeof ServicesClassicCarGlassRoute
@@ -1329,74 +1212,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServicesAdasCalibrationRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/locations/richardson': {
-      id: '/locations/richardson'
-      path: '/locations/richardson'
-      fullPath: '/locations/richardson'
-      preLoaderRoute: typeof LocationsRichardsonRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/locations/plano': {
-      id: '/locations/plano'
-      path: '/locations/plano'
-      fullPath: '/locations/plano'
-      preLoaderRoute: typeof LocationsPlanoRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/locations/mesquite': {
-      id: '/locations/mesquite'
-      path: '/locations/mesquite'
-      fullPath: '/locations/mesquite'
-      preLoaderRoute: typeof LocationsMesquiteRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/locations/mckinney': {
-      id: '/locations/mckinney'
-      path: '/locations/mckinney'
-      fullPath: '/locations/mckinney'
-      preLoaderRoute: typeof LocationsMckinneyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/locations/lewisville': {
-      id: '/locations/lewisville'
-      path: '/locations/lewisville'
-      fullPath: '/locations/lewisville'
-      preLoaderRoute: typeof LocationsLewisvilleRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/locations/irving': {
-      id: '/locations/irving'
-      path: '/locations/irving'
-      fullPath: '/locations/irving'
-      preLoaderRoute: typeof LocationsIrvingRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/locations/garland': {
-      id: '/locations/garland'
-      path: '/locations/garland'
-      fullPath: '/locations/garland'
-      preLoaderRoute: typeof LocationsGarlandRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/locations/frisco': {
-      id: '/locations/frisco'
-      path: '/locations/frisco'
-      fullPath: '/locations/frisco'
-      preLoaderRoute: typeof LocationsFriscoRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/locations/dallas': {
-      id: '/locations/dallas'
-      path: '/locations/dallas'
-      fullPath: '/locations/dallas'
-      preLoaderRoute: typeof LocationsDallasRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/locations/carrollton': {
-      id: '/locations/carrollton'
-      path: '/locations/carrollton'
-      fullPath: '/locations/carrollton'
-      preLoaderRoute: typeof LocationsCarrolltonRouteImport
+    '/locations/$slug': {
+      id: '/locations/$slug'
+      path: '/locations/$slug'
+      fullPath: '/locations/$slug'
+      preLoaderRoute: typeof LocationsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/learn/windshield-wiper-issues-after-replacement': {
@@ -1836,16 +1656,7 @@ const rootRouteChildren: RootRouteChildren = {
     LearnWindshieldReplacementCostDallasRoute,
   LearnWindshieldWiperIssuesAfterReplacementRoute:
     LearnWindshieldWiperIssuesAfterReplacementRoute,
-  LocationsCarrolltonRoute: LocationsCarrolltonRoute,
-  LocationsDallasRoute: LocationsDallasRoute,
-  LocationsFriscoRoute: LocationsFriscoRoute,
-  LocationsGarlandRoute: LocationsGarlandRoute,
-  LocationsIrvingRoute: LocationsIrvingRoute,
-  LocationsLewisvilleRoute: LocationsLewisvilleRoute,
-  LocationsMckinneyRoute: LocationsMckinneyRoute,
-  LocationsMesquiteRoute: LocationsMesquiteRoute,
-  LocationsPlanoRoute: LocationsPlanoRoute,
-  LocationsRichardsonRoute: LocationsRichardsonRoute,
+  LocationsSlugRoute: LocationsSlugRoute,
   ServicesAdasCalibrationRoute: ServicesAdasCalibrationRoute,
   ServicesBackWindowReplacementRoute: ServicesBackWindowReplacementRoute,
   ServicesClassicCarGlassRoute: ServicesClassicCarGlassRoute,
