@@ -22,7 +22,7 @@ const TEL = `tel:${siteConfig.phone.tel}`;
 const SMS = `sms:${siteConfig.phone.tel}`;
 
 const SERVICE_DESCRIPTION =
-  "Windshield chip and crack repair across DFW — Dallas, Plano, Frisco, Garland, Irving. Mobile service, insurance often helps depending on policy. Call or text (972) 833-8883.";
+  `Windshield chip and crack repair across DFW — Dallas, Plano, Frisco, Garland, Irving. Mobile service, insurance often helps depending on policy. Call or text ${PHONE}.`;
 
 const FAQS = [
   {

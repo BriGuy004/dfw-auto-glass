@@ -22,7 +22,7 @@ const TEL = `tel:${siteConfig.phone.tel}`;
 const SMS = `sms:${siteConfig.phone.tel}`;
 
 const SERVICE_DESCRIPTION =
-  "Windshield replacement across DFW — Dallas, Plano, Frisco, Garland, Irving. Mobile service, ADAS recalibration when your vehicle requires it. Call or text (972) 833-8883.";
+  `Windshield replacement across DFW — Dallas, Plano, Frisco, Garland, Irving. Mobile service, ADAS recalibration when your vehicle requires it. Call or text ${PHONE}.`;
 
 const FAQS = [
   {

@@ -22,7 +22,7 @@ const TEL = `tel:${siteConfig.phone.tel}`;
 const SMS = `sms:${siteConfig.phone.tel}`;
 
 const SERVICE_DESCRIPTION =
-  "Same-day windshield replacement, repair, and ADAS recalibration across DFW. Mobile service to your home or workplace, often within 2-4 hours. Call (972) 833-8883.";
+  `Same-day windshield replacement, repair, and ADAS recalibration across DFW. Mobile service to your home or workplace, often within 2-4 hours. Call ${PHONE}.`;
 
 const FAQS = [
   {

@@ -99,7 +99,7 @@ const FAQS = [
   {
     question: "How fast can someone come out in Lewisville?",
     answer:
-      "Same-day mobile service is available for many Lewisville addresses, depending on the vehicle, glass availability, and what time you call. Calls before mid-morning have the most flexibility for same-day scheduling. Call (972) 833-8883 and we will tell you what your specific job looks like.",
+      `Same-day mobile service is available for many Lewisville addresses, depending on the vehicle, glass availability, and what time you call. Calls before mid-morning have the most flexibility for same-day scheduling. Call ${PHONE} and we will tell you what your specific job looks like.`,
   },
   {
     question: "Do you service Old Town Lewisville and the Lake Lewisville area?",
@@ -119,7 +119,7 @@ const FAQS = [
   {
     question: "Do you do same-day service in Lewisville?",
     answer:
-      "For common vehicles and common glass, yes — same-day mobile service is the default rather than an upcharge. Specialty vehicles, older cars, and ADAS-heavy newer models sometimes need parts ordered, which can add a day. Call (972) 833-8883 and we will tell you whether your vehicle is a same-day candidate.",
+      `For common vehicles and common glass, yes — same-day mobile service is the default rather than an upcharge. Specialty vehicles, older cars, and ADAS-heavy newer models sometimes need parts ordered, which can add a day. Call ${PHONE} and we will tell you whether your vehicle is a same-day candidate.`,
   },
   {
     question: "Are auto glass operators in Lewisville licensed and insured?",
@@ -134,7 +134,7 @@ const FAQS = [
 ];
 
 const DESCRIPTION =
-  "Mobile auto glass service in Lewisville, TX — Old Town Lewisville, Lakeside, Vista Ridge, Castle Hills. Windshield replacement and repair at your home or office. Call or text (972) 833-8883.";
+  `Mobile auto glass service in Lewisville, TX — Old Town Lewisville, Lakeside, Vista Ridge, Castle Hills. Windshield replacement and repair at your home or office. Call or text ${PHONE}.`;
 
 export const Route = createFileRoute("/locations/lewisville")({
   component: LocationPage,

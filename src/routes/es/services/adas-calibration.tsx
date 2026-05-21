@@ -22,7 +22,7 @@ const TEL = `tel:${siteConfig.phone.tel}`;
 const SMS = `sms:${siteConfig.phone.tel}`;
 
 const SERVICE_DESCRIPTION =
-  "Recalibración ADAS después del reemplazo de parabrisas en todo DFW — Dallas, Plano, Frisco, Garland, Irving. Asistente de carril, frenado automático, control de crucero adaptivo. Llame o envíe un mensaje al (972) 833-8883.";
+  `Recalibración ADAS después del reemplazo de parabrisas en todo DFW — Dallas, Plano, Frisco, Garland, Irving. Asistente de carril, frenado automático, control de crucero adaptivo. Llame o envíe un mensaje al ${PHONE}.`;
 
 const FAQS = [
   {

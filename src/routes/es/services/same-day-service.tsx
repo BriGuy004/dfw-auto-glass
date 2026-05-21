@@ -22,7 +22,7 @@ const TEL = `tel:${siteConfig.phone.tel}`;
 const SMS = `sms:${siteConfig.phone.tel}`;
 
 const SERVICE_DESCRIPTION =
-  "Reemplazo de parabrisas, reparación y recalibración ADAS el mismo día en todo DFW. Servicio móvil a su casa o lugar de trabajo, frecuentemente en 2 a 4 horas. Llame al (972) 833-8883.";
+  `Reemplazo de parabrisas, reparación y recalibración ADAS el mismo día en todo DFW. Servicio móvil a su casa o lugar de trabajo, frecuentemente en 2 a 4 horas. Llame al ${PHONE}.`;
 
 const FAQS = [
   {

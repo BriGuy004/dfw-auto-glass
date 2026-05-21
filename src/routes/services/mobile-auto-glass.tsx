@@ -22,7 +22,7 @@ const TEL = `tel:${siteConfig.phone.tel}`;
 const SMS = `sms:${siteConfig.phone.tel}`;
 
 const SERVICE_DESCRIPTION =
-  "Mobile auto glass service to your home, office, or driveway across Dallas, Plano, Frisco, Garland, Irving. Same-day in many cases. Call or text (972) 833-8883.";
+  `Mobile auto glass service to your home, office, or driveway across Dallas, Plano, Frisco, Garland, Irving. Same-day in many cases. Call or text ${PHONE}.`;
 
 const FAQS = [
   {

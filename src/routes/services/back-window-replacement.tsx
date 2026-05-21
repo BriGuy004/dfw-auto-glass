@@ -22,7 +22,7 @@ const TEL = `tel:${siteConfig.phone.tel}`;
 const SMS = `sms:${siteConfig.phone.tel}`;
 
 const SERVICE_DESCRIPTION =
-  "Rear window replacement across DFW. Defroster, antenna, and backup camera connections reconnected. Mobile service to your home or workplace. Call (972) 833-8883.";
+  `Rear window replacement across DFW. Defroster, antenna, and backup camera connections reconnected. Mobile service to your home or workplace. Call ${PHONE}.`;
 
 const FAQS = [
   {

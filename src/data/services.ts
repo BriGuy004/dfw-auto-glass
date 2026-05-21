@@ -1,3 +1,5 @@
+import { siteConfig } from "@/config/site";
+
 export interface ServiceData {
   slug: string;
   name: string;
@@ -55,7 +57,7 @@ export const services: ServiceData[] = [
     h1: "Rear Window Replacement in Dallas-Fort Worth",
     title: "Rear Window Replacement in Dallas-Fort Worth",
     description:
-      "Rear window replacement across DFW. Defroster, antenna, and backup camera connections reconnected. Mobile service to your home or workplace. Call (972) 833-8883.",
+      `Rear window replacement across DFW. Defroster, antenna, and backup camera connections reconnected. Mobile service to your home or workplace. Call ${siteConfig.phone.display}.`,
     excerpt: "Rear window shattered? We replace it with proper defroster grid reconnection.",
     placeholder: false,
   },
@@ -101,7 +103,7 @@ export const services: ServiceData[] = [
     h1: "Same-Day Auto Glass Service in Dallas-Fort Worth",
     title: "Same-Day Auto Glass Service in Dallas-Fort Worth",
     description:
-      "Same-day windshield replacement, repair, and ADAS recalibration across DFW. Mobile service to your home or workplace, often within 2-4 hours. Call (972) 833-8883.",
+      `Same-day windshield replacement, repair, and ADAS recalibration across DFW. Mobile service to your home or workplace, often within 2-4 hours. Call ${siteConfig.phone.display}.`,
     excerpt: "Cracked windshield this morning? We can have it replaced this afternoon.",
     placeholder: false,
   },

@@ -22,7 +22,7 @@ const TEL = `tel:${siteConfig.phone.tel}`;
 const SMS = `sms:${siteConfig.phone.tel}`;
 
 const SERVICE_DESCRIPTION =
-  "Reemplazo de ventana trasera en todo DFW. Reconexión de desempañador, antena y cámara de reversa. Servicio móvil a su casa o lugar de trabajo. Llame al (972) 833-8883.";
+  `Reemplazo de ventana trasera en todo DFW. Reconexión de desempañador, antena y cámara de reversa. Servicio móvil a su casa o lugar de trabajo. Llame al ${PHONE}.`;
 
 const FAQS = [
   {

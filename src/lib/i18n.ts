@@ -77,7 +77,7 @@ export const T = {
     form_first_name: "First name",
     form_last_name: "Last name",
     form_phone: "Phone",
-    form_phone_placeholder: "(972) 833-8883",
+    form_phone_placeholder: siteConfig.phone.display,
     form_vehicle: "Vehicle",
     form_vehicle_placeholder: "Year, Make, Model (e.g. 2018 Honda Civic)",
     form_zip: "ZIP code",
@@ -135,7 +135,7 @@ export const T = {
     form_first_name: "Nombre",
     form_last_name: "Apellido",
     form_phone: "Teléfono",
-    form_phone_placeholder: "(972) 833-8883",
+    form_phone_placeholder: siteConfig.phone.display,
     form_vehicle: "Vehículo",
     form_vehicle_placeholder:
       "Año, Marca, Modelo (ej. 2018 Honda Civic)",

@@ -34,12 +34,12 @@ const INTRO1 =
   "McKinney se sitúa donde la US-75 (Central Expressway) se encuentra con la US-380 (University Drive), con el Sam Rayburn Tollway (SH-121) cargando tráfico este-oeste por el borde sur y la SH-5 (McDonald Street) corriendo por el núcleo histórico. La construcción constante a lo largo de la US-380 mientras McKinney se expande al oeste, combinada con el tráfico pesado de pasajeros y carga en la US-75 que sube desde Plano y Allen, produce el flujo constante de daño por desechos voladores que impulsa la mayoría del trabajo de astillas y grietas para los conductores de McKinney.";
 
 const INTRO2 =
-  "La temporada de granizo corre de marzo a junio en todo el Condado de Collin, y McKinney se ubica dentro del tramo más activo del cinturón de granizo del Norte de Texas — una sola supercélula puede dañar parabrisas en Stonebridge Ranch y Craig Ranch en una tarde. El calor del verano de junio a septiembre empuja las temperaturas del pavimento más allá de 150°F, lo suficiente para convertir una astilla pequeña en una grieta de extremo a extremo en horas. La combinación mantiene la demanda constante tanto para reparación móvil de astillas como para reemplazo completo de parabrisas, con opciones asistidas por seguro y de pago en efectivo ambas comunes en el mercado de McKinney. Llame al (972) 833-8883 para confirmar la cobertura de su dirección.";
+  `La temporada de granizo corre de marzo a junio en todo el Condado de Collin, y McKinney se ubica dentro del tramo más activo del cinturón de granizo del Norte de Texas — una sola supercélula puede dañar parabrisas en Stonebridge Ranch y Craig Ranch en una tarde. El calor del verano de junio a septiembre empuja las temperaturas del pavimento más allá de 150°F, lo suficiente para convertir una astilla pequeña en una grieta de extremo a extremo en horas. La combinación mantiene la demanda constante tanto para reparación móvil de astillas como para reemplazo completo de parabrisas, con opciones asistidas por seguro y de pago en efectivo ambas comunes en el mercado de McKinney. Llame al ${siteConfig.phone.display} para confirmar la cobertura de su dirección.`;
 
 const FAQS = standardCityFaqs("McKinney");
 
 const DESCRIPTION =
-  "Servicio móvil de vidrio automotriz en McKinney, TX — Historic Downtown McKinney, Stonebridge Ranch, Adriatica Village, Craig Ranch. Reemplazo y reparación de parabrisas en su casa u oficina. Llame o envíe un mensaje al (972) 833-8883.";
+  `Servicio móvil de vidrio automotriz en McKinney, TX — Historic Downtown McKinney, Stonebridge Ranch, Adriatica Village, Craig Ranch. Reemplazo y reparación de parabrisas en su casa u oficina. Llame o envíe un mensaje al ${siteConfig.phone.display}.`;
 
 export const Route = createFileRoute("/es/locations/mckinney")({
   component: LocationPage,
