@@ -28,11 +28,20 @@ export function buildLocalBusinessSchema() {
       },
       geoRadius: "50000",
     },
+    address: {
+      "@type": "PostalAddress",
+      // Service-area business: no streetAddress, but LocalBusiness requires
+      // an address. Populate locality/region/country for the metro center.
+      addressLocality: "Dallas",
+      addressRegion: "TX",
+      addressCountry: "US",
+    },
     areaServed: siteConfig.cities.map((c) => ({
       "@type": "City",
       name: `${c.name}, TX`,
     })),
-    sameAs: [] as string[],
+    // `sameAs` intentionally omitted until real profile URLs (GBP, Yelp,
+    // Facebook) exist — an empty array is noise.
   };
 }
 

@@ -12,7 +12,7 @@ export interface CityConfig {
 
 export const siteConfig = {
   domain: 'https://windshieldprosdallas.com',
-  brandName: 'Dallas Windshield and Auto Glass Pros',
+  brandName: 'Dallas Auto Glass Pros',
   brandShort: 'Dallas Auto Glass Pros',
   tagline: 'Same-day windshield replacement & repair across Dallas-Fort Worth',
   description: 'Cracked windshield in Dallas? Get same-day windshield replacement and repair across DFW. Mobile service, ADAS calibration, no insurance required. Free quotes.',

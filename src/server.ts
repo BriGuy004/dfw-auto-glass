@@ -26,6 +26,22 @@ function brandedErrorResponse(): Response {
   });
 }
 
+// Enforce HTTPS for a year, including subdomains. Cloudflare already serves
+// the site over HTTPS; this tells browsers to never attempt HTTP again.
+const HSTS_VALUE = "max-age=31536000; includeSubDomains; preload";
+
+function withSecurityHeaders(response: Response): Response {
+  // Response headers from the SSR handler are immutable, so rebuild the
+  // response with a mutable Headers copy plus HSTS.
+  const headers = new Headers(response.headers);
+  headers.set("Strict-Transport-Security", HSTS_VALUE);
+  return new Response(response.body, {
+    status: response.status,
+    statusText: response.statusText,
+    headers,
+  });
+}
+
 function isCatastrophicSsrErrorBody(body: string, responseStatus: number): boolean {
   let payload: unknown;
   try {
@@ -71,21 +87,23 @@ export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     const url = new URL(request.url);
     if (url.pathname === "/sitemap.xml") {
-      return new Response(buildSitemapXml(), {
-        headers: {
-          "content-type": "application/xml; charset=utf-8",
-          "cache-control": "public, max-age=3600",
-        },
-      });
+      return withSecurityHeaders(
+        new Response(buildSitemapXml(), {
+          headers: {
+            "content-type": "application/xml; charset=utf-8",
+            "cache-control": "public, max-age=3600",
+          },
+        }),
+      );
     }
 
     try {
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
-      return await normalizeCatastrophicSsrResponse(response);
+      return withSecurityHeaders(await normalizeCatastrophicSsrResponse(response));
     } catch (error) {
       console.error(error);
-      return brandedErrorResponse();
+      return withSecurityHeaders(brandedErrorResponse());
     }
   },
 };

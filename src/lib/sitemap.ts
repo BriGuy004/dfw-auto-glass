@@ -42,11 +42,15 @@ export function buildSitemapXml(): string {
       priority: 0.7,
       changefreq: "monthly" as const,
     })),
-    ...learnArticles.map((a) => ({
-      path: `/learn/${a.slug}`,
-      priority: 0.6,
-      changefreq: "monthly" as const,
-    })),
+    // Placeholder articles are noindexed until written — keep them out of the
+    // sitemap so it never advertises a noindex URL.
+    ...learnArticles
+      .filter((a) => !a.placeholder)
+      .map((a) => ({
+        path: `/learn/${a.slug}`,
+        priority: 0.6,
+        changefreq: "monthly" as const,
+      })),
   ];
 
   // Each English entry becomes two <url> blocks (English + Spanish) with
